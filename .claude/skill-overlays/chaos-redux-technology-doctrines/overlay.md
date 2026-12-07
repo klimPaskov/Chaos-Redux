@@ -45,3 +45,6 @@ The `CLAUDE.md` coding, constants, dynamic-effect, and localisation rules apply 
 
 The test country scans `global.technology` dynamically (the only documented runtime database array), so a plain technology needs no registration. A special project, equipment type, sub-unit, or doctrine does: see `docs/testing/chaosx_test_country.md`.
 
+### Previews
+
+Chaos Redux has no `.tools/preview/preview.py` and no `hoi4-project-rules` skill, so there is no preview gallery to record into. Show the candidate or render to the user directly and name what it is (generated, concept or rendered map data). A checked `hoi4.tech_render` folder render is still the evidence for a new or reshaped technology folder.

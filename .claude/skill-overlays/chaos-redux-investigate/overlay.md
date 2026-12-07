@@ -4,4 +4,4 @@ description: Use for any Chaos Redux bug, regression, or crash the user describe
 
 ### In HOI4 Investigate
 
-Chaos Redux has no `hoi4-live-playtest` skill. Its only live-testing skill is `chaos-redux-debug-playtest`, and it runs only when the user names it.
+Chaos Redux has no `hoi4-live-playtest` skill and records no in-game testing answer. Its only live-testing skill is `chaos-redux-debug-playtest`, and it runs only when the user names it, so rung 5 comes only from a log the user supplied or from that user-invoked run.
