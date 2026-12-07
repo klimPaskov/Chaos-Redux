@@ -1,11 +1,15 @@
 ---
 name: hoi4-imagegen
-description: Make Hearts of Iron IV graphical assets (40 families: focus, ideas, decisions, technology and event pictures, flags, portraits, counters and more) with the hoi4-imagegen MCP. Use for any new or replaced mod art that is generated or processed rather than hand-drawn. Covers plan, generate, process, validate, preview, review and install.
+description: Use when making or replacing Hearts of Iron IV mod art in any of the 40 families with the hoi4-imagegen MCP, from plan and generate to process, validate, preview, review and install.
 ---
 
 # hoi4-imagegen
 
-Use the `hoi4_imagegen` MCP (tools `hoi4.image_*`). It owns canvas sizes, alpha, margins, DDS or TGA export, naming, versions and provenance, and it runs the processing of every family itself: the report card with its fixed shadow, the achievement triplet, the advisor card from the kit template, the portrait crop with the bundled YuNet detector, the flag ladder, the focus `_shine` sprite, frame strips, and a flat opaque picture for the opaque families. Do not build a second image pipeline, do not run the kit's Python tools by hand for an asset the tool makes, and do not write DDS files or sprite names by hand. HOI4 Mod Setup installs the binary and the project MCP entry. `hoi4-feature-assets` keeps the source rules, naming and handoff rules this loop follows.
+Use the `hoi4_imagegen` MCP (tools `hoi4.image_*`). It owns canvas sizes, alpha, margins, DDS or TGA export, naming, versions and provenance, and it runs the processing of every family itself: the report card with its fixed shadow, the achievement triplet, the advisor card from the kit template, the portrait crop with the bundled YuNet detector, the flag ladder, the focus `_shine` sprite, frame strips, and a flat opaque picture for the opaque families. Do not build a second image pipeline, do not run the kit's Python tools by hand for an asset the tool makes, and do not write DDS files or sprite names by hand. HOI4 Agentic Setup installs the binary and the project MCP entry. `hoi4-feature-assets` keeps the source rules, naming and handoff rules this loop follows.
+
+## Previews
+
+Record each candidate you show as a `generated` preview (a concept as `concept`) with `.tools/preview/preview.py`, so the user sees its kind and the project gallery keeps it: `hoi4-project-rules/references/previews.md`.
 
 ## Tools
 * `hoi4.image_status`, `hoi4.image_families` (the catalogue: every family's measured spec, the mod's override, its style sources), `hoi4.image_references`.
@@ -25,7 +29,8 @@ Use the `hoi4_imagegen` MCP (tools `hoi4.image_*`). It owns canvas sizes, alpha,
 * Animation beyond a frame strip: `hoi4-frame-animation`. 3D models, rigs and exports: `hoi4-3d-model-pipeline`. Bring a finished frame strip under the ledger with `hoi4.image_process` and `import`.
 * Sourced and user-provided art of one of the 40 families is not generated, but it is imported with `hoi4.image_process` (a required `family`) so its crop, validation, review and install run under the same ledger. An image of another family's size, or the pixels of an installed asset of another family, is refused.
 * Real people. `hoi4-feature-assets` section 21 decides first: a grounded real identity uses an attributed source, imported through `hoi4.image_process`, never a generated likeness. Only wholly fictional identities are generated. Providers may refuse or treat differently images of real people, and the project may forbid a category outright.
-* Art that is not an asset family has no route here, for example the single reference image of the 3D pipeline.
+* Art that is not an asset family has no route here. The 3D-ready picture of a Tripo model is made in Tripo's own Image tool, as step 1 of `docs/3d-units.md` says, never with this skill.
+* A concept picture of a whole surface is a design target, not an asset (`hoi4-feature-assets`, generated source art and review). Generate it with the group tool of the nearest family (for a window, `hoi4.image_interface` with `gui_texture`) and the capture of the current state as a `geometry_anchor` reference, name it as a concept, and stop at the raw candidate: never process, review or install it.
 
 ## Providers
 * The ChatGPT login is the default local provider once you have run `hoi4-imagegen login` (a browser sign-in and a one-time risk note). Every image runs on gpt-6-luna at high reasoning effort, and the route refuses a response whose model or effort differs. The backend's own image tool chooses the quality and size, which the route cannot force, so check the pixels. It calls an undocumented backend that OpenAI does not support for other tools, and it is never part of a hosted deployment.
@@ -60,7 +65,7 @@ Use the `hoi4_imagegen` MCP (tools `hoi4.image_*`). It owns canvas sizes, alpha,
 * Focus icons have a paired `_shine` sprite in vanilla. The handoff includes one, marked "pattern observed, game behaviour untested". Do not claim it is required.
 * No text in art. Generated text is always wrong.
 * In-game appearance is user-operated evidence this tool cannot give. Say "installed", not "verified in game".
-* Never start Hearts of Iron IV to check an asset. List exactly what the user should look at in game.
+* Check an asset in game only as the recorded in-game testing answer allows (`hoi4-live-playtest`); otherwise list exactly what the user should look at in game.
 
 ## Examples
 `examples/` (in the hoi4-imagegen repository) has five focus icons with shine sprites from one style, a national spirit set, a report and a news picture, a three-size flag, and a refinement edit.

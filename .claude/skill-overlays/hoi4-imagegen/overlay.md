@@ -13,3 +13,11 @@ Chaos Redux settled three canvases that differ from vanilla, in its own `.tools/
 ### In When not to use it
 
 In Chaos Redux the real-person rule is the Portrait source-mode gate in `chaos-redux-event-assets` (`references/portrait-production.md`), which decides before any generation.
+
+### Live testing and previews
+
+Chaos Redux records no in-game testing answer and has no `hoi4-live-playtest` skill. Agents never launch Hearts of Iron IV on their own initiative; a live test runs only through `chaos-redux-debug-playtest` when the user invokes it or asks for one (AGENTS.md). Otherwise list exactly what the user should check in game.
+
+Chaos Redux has no `.tools/preview/preview.py` and no `hoi4-project-rules` skill, so there is no preview gallery to record into. Show the candidate or render to the user directly and name what it is (generated, concept or rendered map data).
+
+The kit's `docs/3d-units.md` is not part of Chaos Redux; 3D work, including the Tripo reference picture, follows `chaos-redux-3d-model-pipeline`.

@@ -23,3 +23,9 @@ The `CLAUDE.md` coding, constants, dynamic-effect, and localisation rules apply 
 3. Earned commander traits are appended rows that leave vanilla rows unchanged, and are credited once per completed order (`docs/systems/cbrn_warfare/cbrn_commander_progression.md`).
 4. Advisor cards, scientist cards, and leader cards that the CBRN systems use are listed in `docs/systems/cbrn_warfare/cbrn_historical_advisors.md` and `cbrn_defensive_advisor_cards_manifest_2026-09-27.md`.
 5. Keep a docs file for the mechanic with its portrait sprite names, `.gfx` file, and icons. (Chaos Redux wording differs from the kit)
+
+### Live testing and ideologies
+
+Chaos Redux records no in-game testing answer and has no `hoi4-live-playtest` skill. Agents never launch Hearts of Iron IV on their own initiative; a live test runs only through `chaos-redux-debug-playtest` when the user invokes it or asks for one (AGENTS.md). Otherwise list exactly what the user should check in game.
+
+Chaos Redux has no `hoi4-ideologies` skill. Ideology, party and popularity definitions in `common/ideologies/` follow vanilla precedent and the game's documentation directly.
