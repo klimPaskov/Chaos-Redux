@@ -22,7 +22,7 @@ Do not add this skill to `AGENTS.md`, `chaos-redux-subagents`, completion-audit 
 ### 1. Capability gate and live-tool routing
 
 Route live work by the intended game process. On Linux, use Clausewitz-MCP when the exact ELF build is covered by a reviewed table and the matching lease is held, using only tools currently marked `verified` by `clausewitz_linux_tool_status`. On Windows, HOI4 Live Tools remains the default. It is also the Linux fallback only when its connected route actually reaches the intended Linux process; otherwise report that live access is unavailable.
-HOI4 Live Tools is registered in this repository's `.mcp.json` (Claude Code) and `.codex/config.toml` as `hoi4-live`; its tools appear as `hoi4_status`, `hoi4_launch`, `hoi4_load`, and so on (Claude Code lists them as `mcp__hoi4-live__*`). Its source and docs are at `C:\Users\klimp\Documents\Projects\hoi4-live-tools` (`docs/tools.md` lists every argument); a machine without that checkout installs the release with HOI4 Mod Setup or `python install.py`.
+HOI4 Live Tools is registered in this repository's `.mcp.json` (Claude Code) and `.codex/config.toml` as `hoi4-live`; its tools appear as `hoi4_status`, `hoi4_launch`, `hoi4_load`, and so on (Claude Code lists them as `mcp__hoi4-live__*`). Its source and docs are at `C:\Users\klimp\Documents\Projects\hoi4-live-tools` (`docs/tools.md` lists every argument); a machine without that checkout installs the release with HOI4 Agentic Setup or `python install.py`.
 
 Before starting, verify the chosen route:
 
