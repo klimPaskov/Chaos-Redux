@@ -139,7 +139,7 @@ Reference classes: **A** active instructions (`CLAUDE.md`, skills, agents, `docs
 | Tool | Purpose | Refs | Result | Action | Reason |
 |---|---|---|---|---|---|
 | `gfx/gfx.py`, `test_gfx.py` | Alpha, size, counter, DDS, defringe, sheets | A (own README), H (2,600+ handoffs) | tests pass | **Improve** | Add `sprites`, `flags`, binary checks and `profiles.json` |
-| `live_testing/clausewitz_linux.py` and test | WSL MCP bridge | A | not run | **Keep** | Required runtime adapter; its `/home/klim/...` WSL paths stay as adapter configuration (D13) |
+| `live_testing/` bridge and test | retired external live-testing bridge | A | not run | **Removed** | Retired with the external live-testing option; HOI4 Live Tools is the live route |
 | `3d_pipeline/**` | Meshy, Blender, PDX and texture pipeline | A | not run | **Keep**; document test command | 29 `unittest` tests have no documented run command; it carries three more Clausewitz readers |
 | skill `chaos-redux-event-assets/tools/convert_to_dds.py` | Canonical BGRA DDS writer | A (19 refs), Imp | not run | **Keep** | Single canonical writer |
 | skill `tools/create_advisor_icon.py` | Advisor card compositor | A | not run | **Improve** | Has its own `write_bgra_dds` at line 802; delegate to the canonical writer |
@@ -178,7 +178,7 @@ An unreferenced passing test is not dead; it gains a README index row and stays.
 
 ### 2.6 Documentation gaps
 
-`.tools/README.md` requires every tool to be documented, but omits `check_planning_identifiers`, `check_structural_indentation`, `report_colour_audit`, `build_event016_transit_state_catalog`, both Mengele audits, every `test_*.py`, and the `tests/`, `validation/`, `gfx/` and `live_testing/` folders.
+`.tools/README.md` requires every tool to be documented, but omits `check_planning_identifiers`, `check_structural_indentation`, `report_colour_audit`, `build_event016_transit_state_catalog`, both Mengele audits, every `test_*.py`, and the `tests/`, `validation/` and `gfx/` folders.
 No active document says how to run the maintained tests; the cleanup skill says only "run any touched `.tools/test_*`".
 
 ## 3. Where deterministic automation belongs
@@ -333,7 +333,7 @@ Exceptions must be written as a file-level or line-level suppression with a reas
   formables/               generate_formable_state_puzzle_runtime.mjs*
   events/                  event-scoped static validators that are still maintained (Event 006, 028, 033)*
   tests/                   all maintained regression tests: tests/events/<id>/, tests/systems/<system>/, tests/fixtures/
-  sync/  wiki/  live_testing/  3d_pipeline/   unchanged
+  sync/  wiki/  3d_pipeline/   unchanged
 ```
 
 Rows marked `*` follow the keep actions in section 2; the two Mengele audits are retired (D12) and do not move.
@@ -458,7 +458,7 @@ Each entry gives the question, the decision, and the evidence it rests on.
   - `validate_033_acid_rain.py` found a real defect. The workbook row says the rain exposes "the inhabited states in its path"; the in-game `acid_rain.event_details.description` says "the inhabited states registered at formation". The workbook row is corrected to match the localisation through `chaos-redux-xlsx`, the CSVs are re-exported, and the validator is kept.
   - `validate_028_availability.py` is outdated. `chaosx.nr28.8` gained an `immediate` block that only calls `asteroid_incoming_refresh_board_ready`, from the deliberate target-board change of 4 October. The assertion is relaxed to allow exactly that refresh call; the rest of the validator is kept.
   - `audit_mengele_conventional_incident_contract.mjs` and `audit_mengele_project_adapter_contract.mjs` are retired to `.tmp/archive/` (recoverable from Git history). Each embeds its own script interpreter that breaks whenever source uses a trigger it does not model, here `request_is_deployment`. Active references in `common/**/*.md` are updated in the same commit.
-- **D13 Machine-specific paths.** Decision: tools read the game directory from the `HOI4_GAME_DIR` environment variable, defaulting to `C:/Program Files (x86)/Steam/steamapps/common/Hearts of Iron IV`. This covers the two main audits, `3d_pipeline/review/provider_intake.py` and the two Event 012 JS tests, and the generic package port reuses it. `live_testing/clausewitz_linux.py` keeps its WSL paths, which belong to its runtime adapter configuration.
+- **D13 Machine-specific paths.** Decision: tools read the game directory from the `HOI4_GAME_DIR` environment variable, defaulting to `C:/Program Files (x86)/Steam/steamapps/common/Hearts of Iron IV`. This covers the two main audits, `3d_pipeline/review/provider_intake.py` and the two Event 012 JS tests, and the generic package port reuses it.
 
 ## 13. Implementation record
 

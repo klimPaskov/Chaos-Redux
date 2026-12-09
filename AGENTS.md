@@ -52,7 +52,7 @@ Skills are authored in `.claude/skills/<name>/SKILL.md`, which is canonical. `.a
 - The `chaos-redux-*` system skills combine engine guidance with the Chaos Redux files and registrations for that system. The generic `hoi4-*` versions belong to the Agentic HOI4 Modding package, not to this repository.
 - Every character portrait uses `chaos-redux-event-assets` and `chaosx_portrait_creator`, as section 8 describes. The user alone runs RunPod for grounded HOI4-style finals, and the agent never operates it.
 - A named event that introduces a dedicated scripted GUI or mechanic window uses `chaosx_event_ui_worker`, which follows `chaos-redux-scripted-gui` and the MCP retry limits below. Never route the shared event log, event-details framework, settings UI, super-event framework, shared registries or unrelated existing UIs to it.
-- Use `chaos-redux-debug-playtest` only when the user explicitly invokes live testing. Windows runs use the HOI4 Live Tools MCP (`hoi4-live`: launch, load a save, advance time, inspect state, diff saves with `chaos-redux-save-inspection`). Linux runs prefer Clausewitz-MCP when the exact ELF build has a reviewed table and the matching WSL lease is held; use only tools marked verified, and use HOI4 Live Tools as a fallback only when it reaches that same Linux process. Reuse a matching running game and loaded save where available; do not use raw desktop control.
+- Use `chaos-redux-debug-playtest` only when the user explicitly invokes live testing. It plays the game through the HOI4 Live Tools MCP (`hoi4-live`: launch, load a save, advance time, inspect state, diff saves with `chaos-redux-save-inspection`) instead of raw desktop control, and reuses the running game and loaded save.
 
 ### HOI4 MCP
 

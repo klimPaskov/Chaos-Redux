@@ -1,19 +1,13 @@
 ---
 name: chaos-redux-debug-playtest
-description: Explicit-invocation-only Chaos Redux live QA workflow. Use only when the user names this skill or explicitly authorizes autonomous live testing, through HOI4 Live Tools or the verified Clausewitz-MCP Linux route, to repair fresh Chaos Redux errors, restart until clean, play bounded test cases, exercise events and project UI, capture screenshots, fix confirmed defects, and verify the fixes in game. Never use as part of the normal Chaos Redux workflow unless explicitly invoked.
+description: Explicit-invocation-only Chaos Redux live QA workflow. Use only when the user names this skill or explicitly authorizes autonomous live testing, through HOI4 Live Tools, to repair fresh Chaos Redux errors, restart until clean, play bounded test cases, exercise events and project UI, capture screenshots, fix confirmed defects, and verify the fixes in game. Never use as part of the normal Chaos Redux workflow unless explicitly invoked.
 ---
 
 # Chaos Redux Autonomous Debug Playtest
 
-Use this skill only after the user explicitly invokes it or explicitly asks for autonomous Chaos Redux live testing. Windows runs use the HOI4 Live Tools MCP server (`hoi4-live`). Linux runs prefer Clausewitz-MCP for the Linux game when its exact ELF build is covered by a reviewed table and the matching WSL lease is owned.
+Use this skill only after the user explicitly invokes it or explicitly asks for autonomous Chaos Redux live testing. Live game testing uses the HOI4 Live Tools MCP server (`hoi4-live`).
 
-For an explicitly requested isolated Linux/WSL run, follow [Clausewitz-MCP Linux testing](../../../docs/testing/clausewitz_mcp_linux.md) before using the project-local `clausewitz_linux` adapter or its opt-in launcher.
-That route requires the matching WSL game lease and a verified compatible ELF build; an exposed tool list or successful installation does not establish memory-layout compatibility.
-If Clausewitz-MCP is unavailable or fails its build gate, HOI4 Live Tools is the fallback only when it can reach the intended game process; a Windows installation result does not validate Linux gameplay.
-For an explicitly authorized Linux version change, first check Steam's advertised branches; a version named in native offsets does not establish that a matching beta is available.
-Before changing the shared install, notify the capture board, wait for a free lease and no running Linux game, then hold the lease through backup, installation, build verification, and testing; follow the Linux guide for branch evidence and rollback limits.
-Keep Windows HOI4 and the Windows desktop untouched during Linux runs, never take another job's game lease, and report refused or unavailable capabilities separately from observed game results.
-The Linux routing preference does not authorize autonomous testing outside the user's requested scope.
+Never take another job's game lease, and report refused or unavailable capabilities separately from observed game results.
 
 Do not add this skill to `AGENTS.md`, `chaos-redux-subagents`, completion-audit routing, event implementation routing, or any default workflow unless the user separately requests that integration. Normal coding agents must not use this skill merely because a feature needs validation.
 
@@ -21,37 +15,18 @@ Do not add this skill to `AGENTS.md`, `chaos-redux-subagents`, completion-audit 
 
 ### 1. Capability gate and live-tool routing
 
-Route live work by the intended game process. On Linux, use Clausewitz-MCP when the exact ELF build is covered by a reviewed table and the matching lease is held, using only tools currently marked `verified` by `clausewitz_linux_tool_status`. On Windows, HOI4 Live Tools remains the default. It is also the Linux fallback only when its connected route actually reaches the intended Linux process; otherwise report that live access is unavailable.
+Route live work through HOI4 Live Tools (`hoi4-live`). If its connected route does not reach the intended game process, report that live access is unavailable.
 HOI4 Live Tools is registered in this repository's `.mcp.json` (Claude Code) and `.codex/config.toml` as `hoi4-live`; its tools appear as `hoi4_status`, `hoi4_launch`, `hoi4_load`, and so on (Claude Code lists them as `mcp__hoi4-live__*`). Its source and docs are at `C:\Users\klimp\Documents\Projects\hoi4-live-tools` (`docs/tools.md` lists every argument); a machine without that checkout installs the release with HOI4 Agentic Setup or `python install.py`.
 
 Before starting, verify the chosen route:
 
 - For HOI4 Live Tools, confirm its tools are listed and `hoi4_status` answers with the intended process, window, playset, mode, lock holder, recent saves, and date; confirm the repository is editable and logs are readable through `hoi4_logs`.
-- For Clausewitz-MCP, follow the Linux sequence below; build support alone does not verify every tool or campaign operation.
-- For either route, confirm the loaded playset contains the Chaos Redux build under test; a frozen QA snapshot (`Chaos Redux QA`) does not show the repository's edits, so record which one is loaded and never edit `dlc_load.json` yourself (only `hoi4_telemetry` does, with a backup).
+- Confirm the loaded playset contains the Chaos Redux build under test; a frozen QA snapshot (`Chaos Redux QA`) does not show the repository's edits, so record which one is loaded and never edit `dlc_load.json` yourself (only `hoi4_telemetry` does, with a backup).
 
-If the preferred route is unavailable, try the fallback only if it reaches the same intended game process and has the needed capability. If neither route is connected to that process, stop with a blocked report that says which route is unavailable. Do not use raw desktop automation under this skill.
+If HOI4 Live Tools is unavailable or does not reach the intended game process, stop with a blocked report that says so. Do not use raw desktop automation under this skill.
 
-#### Linux launch and per-tool gate
 
-1. Read the Linux testing document's current port status and launch/lease procedure, distinguishing historical results from current evidence.
-2. Run `clausewitz_linux_preflight` and record the exact ELF Build ID, selected table, adapter/upstream revision, and intended process; unknown builds must be refused before memory access.
-3. Read the capture board and acquire the free WSL lease exclusively for this job, following the document; never replace another job's lease.
-4. Launch through `records/cx/wsl_hoi4_launcher.sh clausewitz-start` on the private display, with the documented job environment and content/cache revision, or reuse this job's matching running process.
-5. Inspect `clausewitz_linux_tool_status` for the selected build and retain its result and live schemas; call only tools marked `verified`, within their evidenced scope and prerequisites, using server-qualified names because `hoi4_status` and `hoi4_screenshot` overlap other servers.
-6. Confirm an active campaign through a supported route connected to that same Linux process before campaign tests; Clausewitz-MCP has no save-load/new-game UI tool.
-7. If an active campaign cannot be loaded through that route or a supported same-process HOI4 Live Tools fallback, stop and record campaign, variable, event, and UI results as unverified with the blocker; another Windows game or an inspected but unloaded save does not validate Linux gameplay.
-8. On exit or failure, stop only the owned Linux process through the launcher, verify settings restoration, and release only this job's matching lease after the process stops, following the document.
-
-The 1.19.3 profile for ELF Build ID `a4971c9e8ac9a6f2487dea109e01f9839ee59db7` uses `/home/klim/tools/Clausewitz-MCP-ports/1.19.3/runtime_table_1193.json`, with upstream pinned at `97c85437081904d5ad07bae1623ec58d1c0a5b9e`.
-Its bounded live evidence covers `hoi4_status`, `hoi4_debug_read_memory`, `hoi4_debug_list_commands`, and `hoi4_screenshot`.
-`hoi4_debug_console` returned `version`, but a front-end `get_var` probe faulted without an active campaign; campaign variable/event dispatch remains unverified, as do `hoi4_script_variable` and other untested game tools.
-Use the current tool-status endpoint rather than treating this evidence summary as an allowlist or permission to retry an unverified call.
-
-The Windows sequences and feature protocols below apply on Linux only through verified equivalents that reach the owned Linux process.
-Do not infer a Linux capability from the HOI4 Live Tools map or bypass the tool-status gate to complete a protocol.
-
-The following tool map covers HOI4 Live Tools on Windows and any explicitly selected fallback session:
+The following tool map covers HOI4 Live Tools:
 
 | Step | HOI4 Live Tools |
 | --- | --- |
@@ -89,7 +64,7 @@ Loading a save costs one to three minutes, saving about one, a restart several. 
 
 ### 2. Default Chaos Redux configuration
 
-Use these Windows defaults; Linux launch, logs, settings restoration, and lease cleanup follow the Linux document and sequence above:
+Use these defaults:
 
 ```text
 logs (read through hoi4_logs; the server resolves the active folder):
@@ -134,7 +109,7 @@ For catalog coverage:
 At the start of each invocation, read:
 
 - `AGENTS.md`
-- this skill (the HOI4 Live Tools map is below; the Linux Clausewitz procedure is in `docs/testing/clausewitz_mcp_linux.md`; `docs/tools.md` lists Live Tools arguments)
+- this skill (the HOI4 Live Tools map is below; `docs/tools.md` lists Live Tools arguments)
 - the task brief, accepted spec, plan, handoff, issue report, and implementation files for the test scope
 - the relevant system skills for every surface that may be patched
 
@@ -178,7 +153,7 @@ Preserve unrelated uncommitted changes. Do not reset or clean the repository. Be
 
 ### 6. Launch and clean-start gate
 
-Use this Windows startup sequence; Linux uses the launch and per-tool gate above, followed by only the supported same-process checks:
+Use this startup sequence:
 
 1. Record the current repository commit, branch, changed files, and test scope.
 2. `hoi4_status`. A game that is already running with the right playset and was started after the last change to launch-read content is reused: its launch-time errors are `hoi4_logs since=launch`. Otherwise `hoi4_shutdown confirm=true` (when running) and continue.
@@ -275,7 +250,7 @@ A cold-start `error.log` with thousands of lines usually has a few roots. Fix th
 
 For each batch of attributable errors from one launch:
 
-Use the following Windows calls on Windows; on Linux, stop/relaunch through the owned WSL launcher and perform only checks supported by verified same-process tools.
+Use the following calls:
 
 1. Save the full fresh lines, repeated counts, file paths, line numbers when present, and the screenshot state.
 2. Close HOI4 with `hoi4_shutdown confirm=true`.
@@ -744,7 +719,7 @@ A scoped Chaos Redux autonomous run is complete only when:
 
 - the game was launched through the OS-appropriate launch route above, and the playset and build loaded were recorded
 - the active log directory was verified by freshness
-- Windows: the desktop lock was released and the game was left paused on the map; Linux: the owned process was stopped, settings restoration verified, and its matching WSL lease released
+- the desktop lock was released and the game was left paused on the map
 - Chaos Redux was visibly loaded
 - startup and country-map entry produced no new attributable blocking error
 - the primary country and test mode were recorded
