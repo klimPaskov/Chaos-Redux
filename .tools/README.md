@@ -36,7 +36,6 @@ Before retiring a tool, search its filename, module name, output signatures, and
 | `sync/` | Agent, skill-link, instruction and read-limit synchronizers, the engine-skill generator and the generator registry (`sync/README.md`) |
 | `kit_skills/` | Pinned snapshot of the Agentic HOI4 Modding Kit skills that the engine-system skills are generated from; changed only by `sync/refresh_kit_skills.py` |
 | `wiki/` | Offline wiki snapshot tools, copied from the kit; the snapshot is pinned by `kit_wiki.json` and checked by `sync/kit_wiki.py` |
-| `live_testing/` | Linux Clausewitz MCP bridge |
 | `3d_pipeline/` | Shared 3D model infrastructure, with its own tests and README |
 | `kit_3d/` | Pinned snapshot of the kit's 3D unit tools: `check_unit_files.py` (holes, winding, fused body parts, per-frame stretch and ground contact from the exported bytes, against limits measured on vanilla units), `review_unit.py` (contact sheets for the independent visual review, and the recorded verdict) and `repair_unit.py` (free Blender repair of winding and fused parts). Changed only by `sync/refresh_kit_3d.py --kit <kit> --commit <revision>`; `sync/refresh_kit_3d.py --check` refuses local edits. Change the tools in the kit, then refresh |
 | `tests/` | Every maintained regression test, their shared JS helpers (`tests/lib/`) and fixtures |
@@ -80,7 +79,7 @@ Every maintained regression test lives in `tests/`: Python `test_*.py` and `vali
 The folder is flat because the tests import each other by module name across event and system families (the national policy and humanitarian tests reuse the Event 035 parser, for example).
 `python -B .tools/check.py full --only tests` runs every file the way its author ran it; `python -B -m unittest discover -s .tools/tests -p "test_*.py"` runs the Python tests through standard discovery (613 cases on 25 October 2026, including five plain-assert scripts that run their checks on import).
 Tests write evidence only under `.tmp/`, create that folder themselves, and write nothing when imported.
-`gfx/test_gfx.py`, `3d_pipeline/tests/` and `live_testing/test_clausewitz_linux.py` stay beside the packages they test.
+`gfx/test_gfx.py` and `3d_pipeline/tests/` stay beside the packages they test.
 Tools that read the installed game take its folder through `lib/game.py`: `HOI4_GAME_DIR`, then the machine-local `.tools/local_settings.json` (gitignored; `python -B .tools/check.py doctor --save-game-dir <folder>` writes it), then the Steam libraries on the machine. They exit `2` with that advice when the game is not there.
 On a new machine, run `python -B .tools/check.py setup`: it installs the Python packages (into `.tools/.venv` when the system Python is externally managed, and `check.py` then relaunches inside it), adds the machine-local `.gitignore` entries, runs the synchronizers, adopts pre-existing tool files into the quality baseline and ends with the `doctor` report. `python -B .tools/check.py doctor` alone writes nothing and lists every missing requirement of a `full` run with its fix. `python -B .tools/quality.py --adopt` records the quality findings of Python files that have no baseline entries yet (pre-existing tools when the tooling is first installed in a mod) and never relaxes a recorded file.
 
