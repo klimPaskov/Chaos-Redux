@@ -34,7 +34,7 @@ Before opening a pull request or pushing, run the read-only repository checks fr
 python -B .tools/check.py full
 ```
 
-It needs Python 3.9 or newer with Pillow, NumPy, SciPy and openpyxl, Node.js, and the installed game; set `HOI4_GAME_DIR` if Hearts of Iron IV is not in the default Steam folder.
+It needs Python 3.10 or newer with Pillow, NumPy, SciPy and openpyxl, Node.js, and the installed game; set `HOI4_GAME_DIR` if Hearts of Iron IV is not in the default Steam folder.
 It must exit `0`, or every remaining error must be explained in the pull request or push notes.
 During work, `python -B .tools/check.py quick` checks only what your changed files can affect; [`.tools/README.md`](.tools/README.md) explains every check and its limits.
 These checks cover file integrity, references and syntax; they do not replace testing the mod in game.

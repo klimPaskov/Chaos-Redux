@@ -26,6 +26,8 @@ PYTHON_MODULES = (
 )
 INSTALL_REQUIREMENTS = "python -m pip install -r .tools/requirements.txt"
 IGNORED_PATHS = (".tmp/", ".tools/local_settings.json")
+MIN_PYTHON = (3, 10)
+PATH_SUFFIXES = (".js", ".mjs", ".cjs", ".py", ".cmd", ".bat", ".exe", ".ps1", ".sh")
 
 
 class Item(NamedTuple):
@@ -38,8 +40,8 @@ class Item(NamedTuple):
 
 def python_items() -> List[Item]:
 	version = sys.version_info
-	items = [Item("python", version >= (3, 9), True, f"{version.major}.{version.minor}.{version.micro} at {sys.executable}",
-		"install Python 3.9 or newer")]
+	items = [Item("python", version >= MIN_PYTHON, True, f"{version.major}.{version.minor}.{version.micro} at {sys.executable}",
+		f"install Python {MIN_PYTHON[0]}.{MIN_PYTHON[1]} or newer (the tests use `Path.write_text(newline=)`)")]
 	for module, package, used_by in PYTHON_MODULES:
 		present = importlib.util.find_spec(module) is not None
 		items.append(Item(package, present, True, f"needed by the {used_by}", INSTALL_REQUIREMENTS))
@@ -68,8 +70,54 @@ def mcp_item(repo_root: Path) -> Item:
 		return Item("HOI4 Agent Tools", False, False, "no hoi4_agent_tools server in .mcp.json (changed-file script validation)",
 			"install it with HOI4 Mod Setup or `python .tools/mcp/bootstrap_hoi4_agent_tools.py`")
 	found = shutil.which(command) or (command if Path(command).is_file() else None)
-	return Item("HOI4 Agent Tools", found is not None, False, found or f"`{command}` not found (changed-file script validation)",
-		"install it with HOI4 Mod Setup or `python .tools/mcp/bootstrap_hoi4_agent_tools.py`")
+	if found is None:
+		return Item("HOI4 Agent Tools", False, False, f"`{command}` not found (changed-file script validation)",
+			"install it with HOI4 Mod Setup or `python .tools/mcp/bootstrap_hoi4_agent_tools.py`")
+	missing = missing_server_paths(servers["hoi4_agent_tools"])
+	if missing:
+		return Item("HOI4 Agent Tools", False, False, f"server path missing: {', '.join(missing)} (changed-file script validation)",
+			"reinstall it with HOI4 Mod Setup, or point `.mcp.json` at the installed runtime")
+	return Item("HOI4 Agent Tools", True, False, found, "")
+
+
+def missing_server_paths(server: object) -> List[str]:
+	"""Absolute paths a `.mcp.json` server names (program, script arguments, cwd) that do not exist on this machine.
+
+	A path counts when it is absolute here and is the command, the cwd, or an argument ending in a script or
+	program suffix; paths for another system (a Linux path under `wsl.exe` on Windows) are not absolute here.
+	"""
+	if not isinstance(server, dict):
+		return []
+	candidates = []
+	command = str(server.get("command", ""))
+	if Path(command).is_absolute():
+		candidates.append(command)
+	args = server.get("args", [])
+	for arg in args if isinstance(args, list) else []:
+		text = str(arg)
+		if Path(text).is_absolute() and text.lower().endswith(PATH_SUFFIXES):
+			candidates.append(text)
+	cwd = server.get("cwd")
+	if isinstance(cwd, str) and Path(cwd).is_absolute():
+		candidates.append(cwd)
+	return [path for path in candidates if not Path(path).exists()]
+
+
+def mcp_paths_item(repo_root: Path) -> Item:
+	"""Every server in `.mcp.json`: the program, script and cwd paths it names exist; the servers are not started."""
+	try:
+		servers = json.loads((repo_root / ".mcp.json").read_text(encoding="utf-8")).get("mcpServers", {})
+	except (OSError, ValueError, AttributeError):
+		return Item("MCP server paths", True, False, "no readable .mcp.json", "")
+	broken = []
+	for name, server in (servers.items() if isinstance(servers, dict) else []):
+		missing = missing_server_paths(server)
+		if missing:
+			broken.append(f"{name}: {', '.join(missing)}")
+	if broken:
+		return Item("MCP server paths", False, False, "; ".join(broken),
+			"reinstall the server, or correct its path in `.mcp.json`")
+	return Item("MCP server paths", True, False, f"{len(servers)} server(s) in .mcp.json", "")
 
 
 def server_config_path(repo_root: Path) -> Path:
@@ -132,7 +180,7 @@ def run(repo_root: Path, extra: Sequence[Item] = (), save_game_dir: Optional[Pat
 	items = [*python_items(), game_item(),
 		executable_item("git", True, "changed-file detection", "install Git"),
 		executable_item("uvx", False, "ruff and mypy for the quality check", "install uv: https://docs.astral.sh/uv/"),
-		mcp_item(repo_root), workspace_item(repo_root), ignore_item(repo_root), *extra]
+		mcp_item(repo_root), mcp_paths_item(repo_root), workspace_item(repo_root), ignore_item(repo_root), *extra]
 	for item in items:
 		state = "ok" if item.ok else ("MISSING" if item.required else "optional")
 		line = f"{state:8s} {item.name}: {item.detail}"

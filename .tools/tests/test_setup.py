@@ -105,3 +105,44 @@ class Workspace(unittest.TestCase):
 
 if __name__ == "__main__":
 	unittest.main()
+
+
+class McpPaths(unittest.TestCase):
+	def setUp(self):
+		self.temp = tempfile.TemporaryDirectory()
+		self.addCleanup(self.temp.cleanup)
+		self.root = Path(self.temp.name)
+		self.script = self.root / "runtime" / "stdio.js"
+		self.script.parent.mkdir()
+		self.script.write_text("", encoding="utf-8")
+
+	def write_config(self, script: Path) -> None:
+		servers = {"hoi4_agent_tools": {"command": sys.executable, "args": [script.as_posix()], "cwd": self.root.as_posix()},
+			"other": {"command": "wsl.exe", "args": ["--exec", "relative/tool.py"]}}
+		(self.root / ".mcp.json").write_text(json.dumps({"mcpServers": servers}), encoding="utf-8")
+
+	def test_existing_script_passes(self):
+		self.write_config(self.script)
+		self.assertTrue(doctor.mcp_item(self.root).ok)
+		self.assertTrue(doctor.mcp_paths_item(self.root).ok)
+
+	def test_deleted_runtime_script_fails_although_the_program_exists(self):
+		gone = self.root / "runtime-old" / "stdio.js"
+		self.write_config(gone)
+		item = doctor.mcp_item(self.root)
+		self.assertFalse(item.ok)
+		self.assertIn("stdio.js", item.detail)
+		paths = doctor.mcp_paths_item(self.root)
+		self.assertFalse(paths.ok)
+		self.assertIn("hoi4_agent_tools", paths.detail)
+
+
+class PythonVersion(unittest.TestCase):
+	def test_minimum_is_310(self):
+		self.assertEqual(doctor.MIN_PYTHON, (3, 10))
+		from collections import namedtuple
+		version = namedtuple("version_info", "major minor micro")
+		with patch.object(sys, "version_info", version(3, 9, 12)):
+			self.assertFalse(doctor.python_items()[0].ok)
+		with patch.object(sys, "version_info", version(3, 10, 0)):
+			self.assertTrue(doctor.python_items()[0].ok)
