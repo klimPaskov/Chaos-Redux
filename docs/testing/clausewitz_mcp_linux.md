@@ -1,5 +1,7 @@
 # Clausewitz-MCP for the isolated Linux game
 
+Disposition: `superseded` by HOI4 Live Tools for live game testing (decision D-290); WSL runs are hands-off loads only (D-385: launch, let it tick, read `error.log` and the finished records), and no adapter tables are ported to 1.20.3.
+
 Clausewitz-MCP is the preferred live route for the Linux HOI4 process; HOI4 Live Tools is a fallback only when it reaches that same WSL process.
 The adapter selects a reviewed table by ELF GNU Build ID, refuses unknown builds before memory access, and requires the job's exclusive `/tmp/hoi4_wsl.lock` lease for live tools.
 The 1.19.3 table is partial: tools outside its per-build allowlist are blocked and must remain unverified until their addresses and calling conventions are derived.
