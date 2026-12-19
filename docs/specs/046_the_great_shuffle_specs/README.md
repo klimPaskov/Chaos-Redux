@@ -114,3 +114,11 @@ Pass 1, consistency and cleanup:
 Pass 2, design improvement:
 - Rescaled the direct Chaos bands from up to `+35` per firing to up to `+10`, so a repeatable event no longer outpaces a first nuclear use (`10`) or a major war declaration (`5`) on every firing.
 - Cut the report's global summary from seven counts (families, rejected families, countries, states, units, adapters, capability) to one sentence naming the domains that changed; the counts drive no decision.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, decision icons, achievement icons.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `matrices/046_acceptance_scenarios.md`, and the weighted scenarios in `matrices/046_probability_scenario_matrix.md` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.
+- The line in `matrices/046_source_review_manifest.md` that records a render, tool or test as unavailable, pending or placeholder and the matching lines in `quality/046_spec_completion_checklist.md` is superseded by this section.

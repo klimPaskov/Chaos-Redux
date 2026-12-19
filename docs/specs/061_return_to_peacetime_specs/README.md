@@ -127,3 +127,10 @@ The implementation prompt requires all of those surfaces to be completed before 
 - Restore Mobilisation Law and Restore Conscription now state why they exist: the event halves War Support, which usually leaves a country below the ordinary requirement for the law it lost. For lost ranks only, both replace the War Support gate with a Readiness gate at the ordinary political power cost, and a country that already meets the ordinary requirement is pointed to the normal law screen. Without this, the two decisions either duplicated the law screen or were strictly worse than it.
 - Restore Conscription no longer also requires War Support, which made the Readiness gate redundant.
 - Subagent instructions use the Claude-first wording.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, decision icons, idea icons, achievement icons.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `quality/061_return_to_peacetime_acceptance_matrix.md`, and the weighted scenarios in `research/061_return_to_peacetime_ai_probability_scenarios.md` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.

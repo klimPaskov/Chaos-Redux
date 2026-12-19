@@ -76,3 +76,11 @@ The guardian and relocation escort designate existing funded formations. Relay r
 The historical source-reading claim is limited to the supplied corpus and its recorded snapshot. It does not establish current repository state, current acceptance, or live execution. The installed game, Workshop/local mods, Windows reference images and whole public repository were not fully inspected at that time. Native model production, portrait acquisition, final audio audition, game implementation and campaign testing were not performed. Consult current owner skills and source before future work.
 
 The historical package reported no catalog, production-code or source-asset changes. Its proposed connections to 158/162 are not accepted implementation obligations until the parent accepts scope. Do not treat its former statements as current registry findings.
+
+## Tooling as of 19 December 2026
+
+- Report scenes, news scenes, the three super-event scenes, decision icons, idea icons, the twelve achievement icons, brood flags and unit counters are produced with the hoi4-imagegen MCP (hoi4.image_* tools), and the screening portrait pool and character portraits go through the portrait route.
+- The dedicated screening window is checked with HOI4 Agent Tools GUI renders, and events and effects are checked with event renders and hoi4.script_validate.
+- Scenario and mechanic tests replace manual playtests for the acceptance evidence in Part 10 and the release matrix in `119_mistresses_spec_part_13_achievements_validation.md`.
+- The Cadre, Line and Siege units and the Mother model use the 3D pipeline with their counters and sourced audio.
+- The unavailable tool rows in `119_mistresses_execution_map.md` lines 81 to 90 and the rendering limit in `119_mistresses_spec_part_9_interfaces_information.md` line 223 are superseded by this section.

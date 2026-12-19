@@ -66,3 +66,11 @@ The full repository and installed game were not exhaustively read. The installed
 | G06 | All consumed assets and states, sourced identities and licensed audio, real skeletal work, researched final text and final achievement attribution |
 
 The focus and decision reviews closed their identified design findings after correction. The mandatory improvement-loop review found no remaining missing-design blocker and recommended ending expansion. Its accepted closure is recorded in the review disposition. These gates remain explicit implementation work and are not certified by the completed planning pass.
+
+## Tooling as of 19 December 2026
+
+- Report scenes, news scenes, the four super-event scenes, decision icons, institution ideas, the nineteen achievement icons, country flags and unit counters are produced with the hoi4-imagegen MCP (hoi4.image_* tools), and portraits go through the portrait route.
+- The underground panel, coalition board and radical-contest view are checked with HOI4 Agent Tools GUI renders, and events and effects are checked with event renders and hoi4.script_validate.
+- Scenario and mechanic tests replace manual playtests for the production gates G01 to G06 and the verification scenario groups in `110_imro_integration_handoff.md`.
+- The Komitadji unit and its held items use the 3D pipeline with its counter and sourced audio handoffs.
+- The tooling availability statements in `110_imro_integration_handoff.md` line 148 and lines 164 to 172 are superseded by this section.

@@ -77,3 +77,10 @@ Disposition of the changes below: promoted into an accepted spec.
 - Replaced the 90-row heading inventory in the requirement coverage with a semantic reconciliation against the brief, which closes G01 for the brief.
 - Updated the route, decision, tuning, Chaos and ownership matrices, the asset manifest (Dominion identities, defeat image), and scenarios A05, A06 and A46–A54.
 - Rewrote the prompts for the current Claude workflow (`CLAUDE.md`, `.claude/skills` links, subagents through `chaos-redux-subagents`, user-owned live testing) and removed Codex-specific and project-source-protocol instructions.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons are produced by the hoi4-imagegen MCP (hoi4.image_* tools) for these families: event picture, super-event picture, decision icon, idea icon, focus icon, achievement icon, flag for the Dominion identities, and unit counter for the demon unit families; portraits go through the portrait route.
+- The spec has no dedicated scripted GUI, so events, decisions and the shared focus tree are checked with HOI4 Agent Tools event renders and hoi4.script_validate.
+- Scenario and mechanic tests replace manual playtests for the 54 scenarios in matrices/090_acceptance_scenarios.md and for gates G09 and G10 in this README.
+- The demon combat families (Part 08, Part 12) use the 3D pipeline for model, rig, skeletal actions, counter and sourced sound.

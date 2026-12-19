@@ -120,3 +120,11 @@ The plan was expanded through those reviews. No required gameplay path was silen
 ## Historical package verification record
 
 The final package has 28 files, comprising 26 Markdown documents and two JSON reading manifests. It includes thirteen numbered parts, six separate prompts and 97 named future acceptance scenarios. The goal prompt contains 3998 characters, including its final newline. Local Markdown links, UTF-8 decoding, code-fence pairing, required prompt presence and scenario-ID uniqueness were checked before delivery. The final archive was checked for one intended top-level folder, valid compressed entries and byte equality with every authored file. These document and archive checks are separate from the unexecuted gameplay and native validation work.
+
+## Tooling as of 19 December 2026
+
+- Report, news and the two super-event pictures, decision and idea icons, achievement icons, country flags and the founder and route portraits are produced through the hoi4-imagegen MCP (hoi4.image_* tools), with portraits following the portrait route.
+- Events, decisions and the founder and client focus trees are checked with HOI4 Agent Tools event renders and hoi4.script_validate, because the spec adds no dedicated scripted GUI.
+- Scenario and mechanic tests replace manual playtests for the 97 named acceptance fixtures in 13_acceptance_and_validation.md, covering sections A to E.
+- The spec uses ordinary unit families and existing counters, so it needs no 3D pipeline work.
+- The statement in this README that installed game, map, vanilla and tool evidence was unavailable, and the non-execution record in mcp_usage_map.md, are superseded by this section.

@@ -28,3 +28,11 @@ Event status remains To Be Reworked; no gameplay, art, workbook or in-game valid
 - Rewrote this README as a reading order and authority summary, removing repeated delivery and reading-coverage narration that the companion plans already record.
 - Replaced Codex-specific subagent instructions (`fork_turns`, goal field) in the goal, coding and asset prompts with the repository's current subagent routing.
 - Pass 2 review retained the design: the event's identity is one clear physical change resolved through native naval play, and adding response decisions or an event currency would be busywork on top of ordinary minesweeping.
+
+## Tooling as of 19 December 2026
+
+- The report picture e088_report_global_mines and the two 64 by 64 achievement subjects with their states are produced through the hoi4-imagegen MCP (hoi4.image_* tools) as the event picture and achievement icon families.
+- The event and its report are checked with HOI4 Agent Tools event renders and hoi4.script_validate, because the spec has no scripted window.
+- Scenario and mechanic tests replace in-game playtests for the global mine coverage, cap and clearance acceptance items in the plans folder and for the two observation requirements in part 5.
+- The spec has no units or models, so it needs no 3D pipeline work.
+- The README line stating that no gameplay, art, workbook or in-game validation exists is superseded by this section for how art and tests are produced.

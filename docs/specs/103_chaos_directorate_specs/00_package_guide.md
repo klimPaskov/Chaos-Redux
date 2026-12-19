@@ -87,3 +87,11 @@ Basis: the 10 October 2026 spec audit under the user's planning-package brief.
 - Pass 2: the absorption choice between fast exploitation and restoration lives only in the Reconstruction action, and the role-emphasis choice only in Production priority. Focus percentages were tied to named consumers, and the Combined arsenal coordination focus group now raises concurrent emphases to two instead of repeating the choice. Spirit stages must name one consumer.
 - Pass 2: added Part 09's counterplay table (starve the foothold, keep one state, contest the crossing, deny the yield, answer the special arsenal, close the Chaos gate) with acceptance cases P14, P15 and W12 and AI scenarios in Part 08.
 - Preserved unchanged: the catalog identity, ID 19, SCN-033 with key 4.375, slot and audio 124, CXT reuse, the 10 October relaunch decision, one active or provisional boss, ordinary terminal-conflict gates, the eight focus families, three spirit slots, eight achievements and all numeric anchors not named above.
+
+## Tooling as of 19 December 2026
+
+- The flag set, the institutional portrait (portrait route), focus icons, the three spirit icons, decision and category icons, two news pictures, the terminal super-event picture and the eight achievement triplets are produced with the hoi4-imagegen MCP and the portrait route.
+- The compact objective display and its native actions are checked with HOI4 Agent Tools scripted GUI renders and `hoi4.script_validate`, and the events, decisions and focus tree are checked with event and focus renders.
+- Scenario and mechanic tests replace manual playtests for the acceptance matrix in `13_validation_and_acceptance_matrix.md` (U, P and W cases including P12, P14, P15 and W12) and for the Part 08 probability scenarios.
+- The spec reuses existing unit families and adds no new model or counter, so no 3D pipeline work is needed unless an owner integration gap in Part 10 is accepted.
+- The renderless fallback at `10_presentation_and_assets.md` line 100 and `12_implementation_and_integration_contracts.md` line 101 is superseded by this section, because GUI renders are available.

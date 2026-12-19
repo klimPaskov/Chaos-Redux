@@ -64,3 +64,11 @@ The source-reading protocol was not found in the searched locations.
 No actual subagent, independent improvement-loop audit, HOI4 MCP probability audit, native transaction prototype, final asset production, final localisation or game test was performed.
 Abstract design checks and document integrity checks have narrower scopes recorded in the validation report.
 The status must not be promoted to implementation complete on the strength of these documents alone.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons are produced with the hoi4-imagegen MCP (hoi4.image_* tools): two report event pictures (A01, A02), three news pictures (A03 to A05), the category picture, five decision icons, the Industrial Reserve cost icon and four achievement icons (A06 to A16 in the asset prompt).
+- Event renders and hoi4.script_validate check the founding report, the result news and the decision categories, because the design uses native decision categories and no dedicated scripted GUI window.
+- Scenario and mechanic tests replace manual playtests for the acceptance cases in the coding prompt, the achievement prompt and docs/plans/092_greenland_sale_plans/092_greenland_sale_validation_matrix.md.
+- The design adds no units and no models, so it needs no 3D pipeline work.
+- The statement at line 64 of this file that no HOI4 MCP probability audit, final asset production or game test was performed describes the planning pass and is superseded by this section.

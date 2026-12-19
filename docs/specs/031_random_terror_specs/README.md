@@ -191,3 +191,11 @@ Pass 2, design improvement:
 - Turned the hostage response into one choice on the hostage report (negotiate, prepare a rescue, storm at once) instead of a wider decision set.
 - Replaced the four-phase terminal campaign with objective-driven beats and condensed the defeat aftermath to a few consequential choices.
 - Condensed the six government AI profiles in Part 9 into one table and added a Chaos feedback balance scenario.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, super-event picture, decision icons, idea icons, achievement icons, portraits, flags, focus icons.
+- Character portraits follow the portrait route (`hoi4.image_portrait` for fictional subjects, the sourced-placeholder route for grounded subjects), and each flag follows `hoi4.image_flag`.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `031_random_terror_spec_part_13_documentation_catalog_and_acceptance.md`, and the weighted scenarios in `031_random_terror_ai_scenario_matrix.md` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.

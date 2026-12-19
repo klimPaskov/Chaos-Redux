@@ -119,3 +119,11 @@ Follow current AGENTS.md for proportionate verification and the shared retry lim
 
 The current catalog status remains To Be Reworked. Later status classification follows the current event skill and explicit user approval rules rather than an unavailable optional check or pending user testing.
 - 2026-10-10 spec audit: pass 2 incomplete. Design, handoff and validation files were reconciled; the research files were not re-read.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons are produced with the hoi4-imagegen MCP (hoi4.image_* tools): the opening report and incident event pictures, the global news picture, three super-event pictures, decision icons, idea icons, focus icons, eight achievement icons, the Lenin and joined-leader portraits through the portrait route, country and faction flags, and eight bespoke unit counters.
+- Event and super-event registrations are checked with HOI4 Agent Tools renders and hoi4.script_validate, and the Event Details and super-event month-selector additions use its GUI renders, because the design adds no dedicated scripted GUI window.
+- Scenario and mechanic tests replace manual playtests for the opening, country, army, endgame and presentation scenario rows (the O, C, A, E and P identifiers) in validation/acceptance_scenarios.md.
+- The eight army families use the 3D pipeline for models, skeletal actions, sourced unit sound and bespoke counters.
+- The statement in implementation_handoffs/feasibility_and_mcp_map.md line 5 that no live rendering or connected MCP result exists is superseded by this section.

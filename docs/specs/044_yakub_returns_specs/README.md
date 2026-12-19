@@ -74,3 +74,11 @@ Acceptance claims lacking an explicit original user or parent decision remain un
 The user-authorized 2026-10-07 central allocation reserves `SCN-023` / raw `23` for Yakubite Uprising, superseding the original `SCN-015` proposal.
 The [shared identifier registry](../shared_identifier_registry.md) records this identity reservation; it does not approve scenario content or register gameplay.
 Historical processing and planning-review records retain their original proposal as evidence.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, super-event picture, decision icons, idea icons, achievement icons, portraits, flags, focus icons.
+- Character portraits follow the portrait route (`hoi4.image_portrait` for fictional subjects, the sourced-placeholder route for grounded subjects), and each flag follows `hoi4.image_flag`.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `quality/044_yakub_returns_acceptance_criteria.md`, and the weighted scenarios in `matrices/044_yakub_returns_probability_scenarios.md` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.

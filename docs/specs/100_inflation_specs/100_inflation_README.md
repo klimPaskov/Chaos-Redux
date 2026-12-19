@@ -85,3 +85,10 @@ That keeps the per-day rates of Part 2 and the balance examples, at the price of
 - Part 7: causes are shown by name with their native lever, never as point contributions.
 - Part 6: added a section stating which shared systems the event deliberately leaves to their owners, and the famine coupling (severe inflation raises Import Food cost and slows Food Reserve refill through a read-only band trigger), accepted by the orchestrator the same day.
 - Replaced the remaining Codex-specific image-generation wording with the `gptimage` MCP route and trimmed asset-prompt passages that restated `chaos-redux-event-assets` (portrait lifecycle, DDS byte checks).
+
+## Tooling as of 19 December 2026
+
+- The ten report pictures, fourteen decision icons, nine crisis and adjustment idea icons and six achievement triplets are produced with the hoi4-imagegen MCP (hoi4.image_* tools), and the category picture and icon follow the same route.
+- Events, the native category and the missions are checked with HOI4 Agent Tools event renders and hoi4.script_validate, and the spec has no scripted GUI.
+- Scenario and mechanic tests replace manual playtests for scenarios 1 to 7 in `100_inflation_balance_examples.md` and the balance review in Part 8.
+- The spec adds no units, so it needs no 3D pipeline work.

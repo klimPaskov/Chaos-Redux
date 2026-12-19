@@ -84,3 +84,11 @@ The balance numbers are proposed design anchors and the future evidence gates ar
 The source reading was not shortened through unread duplicate substitution or unrecovered truncation.
 The accepted design was not simplified to obtain a quicker output.
 Broad expansion stopped after the mandatory improvement review found the event complete as a planning handoff and additional systems unnecessary.
+
+## Tooling as of 19 December 2026
+
+- The 37 image and icon subjects (five report pictures, two news pictures, one super-event picture, fifteen decision icons, one category icon, four mission icons, three idea icons and six achievement subjects) are produced through the hoi4-imagegen MCP (hoi4.image_* tools).
+- The event-owned dossier window is checked with HOI4 Agent Tools GUI renders, and events, missions and Tasks script are checked with hoi4.script_validate.
+- Scenario and mechanic tests replace manual playtests for the cases in 113_the_partition_acceptance_matrix.md and the synthetic pools in 113_the_partition_probability_scenarios.md.
+- The spec has no units, so it needs no 3D pipeline work.
+- The lines 79 and 80 of this guide stating that installed game documentation, native visual references and the HOI4 event, GUI, map and probability tool routes were unavailable are superseded by this section.

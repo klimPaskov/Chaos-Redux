@@ -101,3 +101,11 @@ Unavailable optional observations limit claims, while missing requested behavior
 The local packaging checks cover links, required files, action and achievement counts, numerical consistency, the goal length, source-ledger totals and archive integrity.
 The manifest records the final packaged files and their SHA256 hashes.
 The fifty-nine gameplay acceptance cases remain unrun until the appropriate future evidence exists.
+
+## Tooling as of 19 December 2026
+
+- The twelve report, six news and three super-event pictures, twenty decision icons, the idea icon variants, the category icon, the management window skin and glyph families and the eighteen achievement states are produced through the hoi4-imagegen MCP (hoi4.image_* tools) as inventoried in part 7 section 6.
+- The event-owned management window is checked with HOI4 Agent Tools GUI renders and hoi4.script_validate, including the paused-update and state fixtures in part 7.
+- Scenario and mechanic tests replace manual playtests for the fifty-nine P0 and P1 cases in 124_sun_moves_away_acceptance_matrix.md, and map and combat capability probes for whole-map darkness and all-hour night combat are run as scenario tests.
+- The spec adds no units, so it needs no 3D pipeline work.
+- The statement in this README that installed game references were unavailable, and the line 233 note in 124_sun_moves_away_spec_part_7_presentation.md that unavailable MCP previews restrict visual claims, are superseded by this section.

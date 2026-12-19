@@ -59,3 +59,11 @@ The package is a full planning handoff. Its numerical examples, source consisten
 - Added an Occupation Revolt connection to Part 5: a conquered deposit state can carry added unrest pressure for its revolt owner, a revolt that takes the state suspends direct access like any other loss of control, and suppression uses the occupier's ordinary repression and condemnation consequences. Accepted and queued.
 - Prompts now use the repository's self-contained-prompt rule instead of Codex spawning syntax, and skill links point at the tracked `.claude/skills/` location.
 - Pass 2 review otherwise retained the design: two public values, an armor promise measured as an effective outcome, three finite agreement families and a bounded Chaos map.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons are produced by the hoi4-imagegen MCP (hoi4.image_* tools) for the report event pictures, news pictures, the Super-Alloy super-event picture, the 64x64 direct and foreign idea icons, the 32x32 decision and mission icons, the category picture and the eight achievement triplets.
+- Events and the ordinary decision category are checked with HOI4 Agent Tools event renders and hoi4.script_validate, because the spec uses no scripted GUI.
+- Scenario and mechanic tests replace manual playtests for the 50 acceptance cases A01 to A50 and the 15 AI scenarios in 098_new_ore_spec_part_9_balance_and_acceptance.md.
+- The spec has no units, so it needs no 3D pipeline work.
+- The unresolved state-marker and category canvases in 098_new_ore_spec_part_6_presentation_and_assets.md line 122 are resolved by hoi4.image_families, which reports each family's measured canvas, and that line is superseded by this section.

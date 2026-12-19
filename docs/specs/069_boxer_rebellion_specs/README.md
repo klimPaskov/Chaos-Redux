@@ -110,3 +110,11 @@ The reservation does not approve broader design or implement content.
 - Action families fall from 46 to 42. Suppress, Tolerate, and Support became three stances of one D01 policy decision; narrowing and expanding a mandate became one D32 Revise the mandate decision; and reparation installments pay automatically on their due date instead of through a D40 button, with D41 moratorium kept for a payer who cannot pay. Each merged pair was the same choice split across several buttons, and a scheduled payment held no decision.
 - The Boxer country records its origin with an event-owned flag instead of the shared special-country classification, because every special Chaos country is excluded from Famine and Migration by `humanitarian_country_is_valid`; the old instruction would have contradicted the package's own rule that the Boxer government keeps civilian consequences.
 - The obsolete ZIP placement section is removed. Subagent instructions use the Claude-first wording.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, super-event picture, decision icons, idea icons, achievement icons, portraits, flags, focus icons.
+- Character portraits follow the portrait route (`hoi4.image_portrait` for fictional subjects, the sourced-placeholder route for grounded subjects), and each flag follows `hoi4.image_flag`.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `069_boxer_rebellion_spec_part_16_implementation_and_acceptance.md`, and the weighted scenarios in `069_boxer_rebellion_spec_part_11_ai_and_balance.md` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.

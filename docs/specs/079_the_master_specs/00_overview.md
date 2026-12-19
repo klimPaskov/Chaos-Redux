@@ -58,3 +58,11 @@ Basis: 10 Oct 2026 spec audit under the user's planning-package brief.
 - Cut three incidents whose alternatives were empty or cosmetic (funding disclosure, officer objection, budget review), leaving three reactions with genuine choices (Part 06).
 - Added a famine connection: Public works can become a relief shipment delivered through the famine owner when a target state is starving (Parts 04 and 16).
 - Shortened the blocking-coalition timing rules, consolidated discount and Chaos rules into their Part 15 homes, and replaced tool and workflow narration in Parts 10 to 12 with outcome requirements and skill links.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, decision icons, idea icons, achievement icons, flags.
+- Flags follow `hoi4.image_flag` with the family's processing and validation.
+- The event-owned scripted GUI is checked with HOI4 Agent Tools GUI renders at the supported resolutions plus script validation on every changed `.gui`, `.gfx` and script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `09_worked_campaigns.md`, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.

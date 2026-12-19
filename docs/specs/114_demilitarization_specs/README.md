@@ -52,3 +52,11 @@ Implementation still needs proof of true-land adjacency, exact army preservation
 Historical supplied catalog CSV observations and their 114/124 conflict remain in the source appendix unchanged. The identity migration is recorded in the shared registry. The current Peace-context discrepancy is a separate implementation concern.
 
 This is a complete specification and implementation handoff. It does not establish a working game implementation or justify changing the catalog to Playable.
+
+## Tooling as of 19 December 2026
+
+- The 22 asset subjects in 114_demilitarization_presentation.md (two news, four report, one category picture, icons, three spirit icons and five achievement subjects) are produced through the hoi4-imagegen MCP (hoi4.image_* tools).
+- The events, ordinary decision category and spirit family are checked with HOI4 Agent Tools event renders and hoi4.script_validate, because the spec has no scripted window.
+- Scenario and mechanic tests replace manual playtests for the eight gates and concrete acceptance cases in 114_demilitarization_validation_and_handoff.md and for the AI chooser scenarios in 114_demilitarization_world_interactions.md.
+- The spec adds no units and needs no 3D pipeline work, because desertion acts on existing divisions.
+- The statements in 114_demilitarization_research_and_sources.md line 138 and 114_demilitarization_validation_and_handoff.md line 161 that no HOI4 MCP tool was exposed are superseded by this section.

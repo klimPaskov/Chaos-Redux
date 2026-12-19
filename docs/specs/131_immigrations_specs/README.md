@@ -62,3 +62,11 @@ The original planning pass fully read 152 supplied text files, recorded in the i
 - The preserved brief was renamed from `131_immigrations_source_brief.md` to `131_immigrations_original_brief.md` to follow the Gandhi precedent. Its content is unchanged.
 - The source coverage ledger is historical evidence and is in `docs/plans/131_immigrations_plans/imported_review/`, unchanged.
 - The import review, with the per-member disposition table, is `docs/plans/131_immigrations_plans/subagent_handoffs/import_review_2026-10-24.md`.
+
+## Tooling as of 19 December 2026
+
+- The single report picture is resolved by reuse of the existing migration report images or by one picture produced with the hoi4-imagegen MCP (hoi4.image_* tools).
+- Events and effects are checked with HOI4 Agent Tools event renders and hoi4.script_validate, and the spec uses the existing Migration panel instead of a new scripted GUI.
+- Scenario and mechanic tests replace manual playtests for the cases V01 to V36 and the probability review scenarios in `131_immigrations_validation_matrix.md`.
+- The statement that the routes are not run in `131_immigrations_implementation_routes.md` line 63 is superseded by this section.
+- The spec adds no units, so it needs no 3D pipeline work.

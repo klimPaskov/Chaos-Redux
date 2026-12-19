@@ -83,3 +83,11 @@ Implementation must follow the current repository instructions and verify any so
 
 Current workflow and routing rules live in the canonical repository skills; check those files before any future execution because imported prompts can become stale.
 [events](../../../.claude/skills/chaos-redux-events/SKILL.md), [planning](../../../.claude/skills/chaos-redux-event-planning/SKILL.md), [subagents](../../../.claude/skills/chaos-redux-subagents/SKILL.md), [assets](../../../.claude/skills/chaos-redux-event-assets/SKILL.md), [probability](../../../.claude/skills/chaos-redux-ai-strategies/SKILL.md).
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons are produced with the hoi4-imagegen MCP (hoi4.image_* tools): three report event pictures (ART-01 to ART-03), four idea icons (IDEA-01 to IDEA-04), decision and category icons and four achievement icons (ACH-01 to ACH-04).
+- Event renders and hoi4.script_validate check the root report, petitions, offers and unrest reports, because the design adds no dedicated scripted GUI window.
+- Scenario and mechanic tests replace manual playtests for the scenario families in 117_autonomy_spec_part_8_achievements_and_acceptance.md and the evidence matrix in 117_autonomy_integration_handoff.md.
+- The design adds no units or models, so it needs no 3D pipeline work.
+- The statements at line 73 of this file and line 225 of 117_autonomy_integration_handoff.md that HOI4 rendering, validation tools and MCP tools were unavailable are superseded by this section.

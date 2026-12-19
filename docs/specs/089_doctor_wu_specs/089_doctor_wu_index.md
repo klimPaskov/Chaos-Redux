@@ -74,3 +74,11 @@ Read the coding prompt and final source register first, resolve required owner a
 - Rewrote the index header: it now states the implementation status and the user decisions to keep, and drops the delivery-stage and word-count narration (`DW-089-FINAL`, `DW-089-S8`, per-part "Unchanged Stage 8 source" labels remain in the table for provenance).
 - Corrected the goal prompt's stated length, which disagreed with the file and with the 7 Oct audit handoff.
 - **Not done:** the planned consolidation of the repeated per-item contracts in Parts 6 to 12 into one shared-rules section. The reviewing agent stopped inside Part 9 because restating that material at length was not possible for it, and a partial rewrite would have dropped mechanics. The repeated contracts it identified are the four-cost rule, "research completion grants no stock, people or unit", strongest-contribution replacement, owner-applies-the-result, capture yields only what was present, formation renaming does not renew entitlements, the three-to-five action and six-action ceiling, the proposed-values disclaimer, zero Chaos for activation and logging, and the Part 7 finite-cohort identity. Each appears dozens of times and is the main reduction opportunity for a later pass.
+
+## Tooling as of 19 December 2026
+
+- Event pictures, news pictures, the three super-event pictures SE01 to SE03, decision icons, institution idea icons, the twenty achievement icons, flags and unit counters are produced with the hoi4-imagegen MCP (hoi4.image_* tools), and portraits go through the portrait route.
+- The two animation families in Part 19 are built from real frames with the hoi4-imagegen animation tools, and events and effects are checked with HOI4 Agent Tools event renders and hoi4.script_validate.
+- The baseline surface is an ordinary decision category, so GUI renders apply only if a dedicated event-owned window is authorised.
+- Scenario and mechanic tests replace manual playtests for ACH01 to ACH20 and the campaign validation surfaces in `presentation/089_doctor_wu_spec_part_20_achievements_and_campaign_validation.md`.
+- The ten unit identities UW01 to UW10 in Part 19 use the 3D pipeline with their counters and sourced audio.

@@ -139,3 +139,10 @@ Use current route discovery and the active prompts for any later authorized impl
 
 - The player report shows the local leader, the traits that leader received, and one worldwide count. Pool size, worldwide trait totals, the Evolution label, and partial-saturation counters left the report and Event Details because they describe the generator rather than anything the player can act on.
 - Acceptance rows, the goal prompt, and the surface map follow the shorter report. Subagent instructions use the Claude-first wording.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, achievement icons.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `quality/065_random_trait_acceptance_matrix.md`, and the weighted scenarios in `quality/065_random_trait_probability_scenario_matrix.md` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.

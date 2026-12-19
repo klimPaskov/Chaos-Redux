@@ -47,3 +47,10 @@ The companion plans keep that evidence; nothing in this package claims an implem
 
 - Exhausted upgrade rolls now convert to one permanent operative slot each, replacing five probability-weighted conversion families with 90-day clocks; the temporary-lifetime rules now cover only the Evolution II specialty and the Evolution III suite (Part 2, Parts 3 and 4, acceptance matrix, coding prompt). Basis: 10 Oct 2026 spec audit under the user's planning-package brief.
 - Removed Codex-specific `fork_turns` and goal-field wording from the prompts and condensed the planning-session evidence narrative.
+
+## Tooling as of 19 December 2026
+
+- The report picture and the consolidated modifier icon are produced with the hoi4-imagegen MCP (`hoi4.image_picture` for the 210 x 176 event picture, `hoi4.image_icon` for the idea icon), and the two achievement subjects use the achievement-icon family.
+- The country award report, the national modifier and the native agency screen are checked with HOI4 Agent Tools event renders and `hoi4.script_validate` on every changed script file; the spec has no scripted GUI, so no GUI renders apply.
+- Scenario and mechanic tests replace manual playtests for the acceptance matrix `083_agency_upgrade_acceptance_matrix.md` (U01 to U15, R01 to R06, B01 to B03 and the C-series cluster cases), including the package-boundary cases at 199/200, 399/400 and 599/600 Chaos.
+- The spec has no units or models, so no 3D pipeline work is needed.

@@ -63,3 +63,11 @@ Names, flags and map pieces are prepared engine-compatible resources selected fr
 - Removed the obsolete planning-package structure check (`validation/package_check_report.json`) and refreshed `package_manifest.json` for the current files.
 - Replaced Codex-specific `collaboration.spawn_agent` and `fork_turns` wording in the coding prompt with the repository's subagent routing, and condensed the source-reading disclosure.
 - Pass 2 review retained the design: claims follow owned frontiers, integration uses native Compliance, and each Evolution changes reach, starting Compliance or core timing rather than adding a new meter.
+
+## Tooling as of 19 December 2026
+
+- Six report pictures, four news pictures, seven decision icon families, the confidence icon, eight achievement icon families and the prepared dynamic flags are produced through the hoi4-imagegen MCP (hoi4.image_* tools) as listed in 086_world_claims_asset_briefs.md.
+- The exact-state puzzle pages embedded in the decision categories are checked with HOI4 Agent Tools GUI renders, and all script is checked with hoi4.script_validate.
+- Scenario and mechanic tests replace manual playtests for the 60 engine scenarios in validation/acceptance_matrix.md and the cases in 086_world_claims_ai_scenario_matrix.md.
+- The spec has no units, so it needs no 3D pipeline work.
+- The statement in this README that the 22 September draft ran no specialist or HOI4 tool is superseded by this section.

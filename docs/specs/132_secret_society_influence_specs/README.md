@@ -24,3 +24,11 @@ The catalog status remains Unavailable until the parent completes the registry a
 | [Goal prompt](132_secret_society_influence_goal_prompt.md) | Compact orientation within the 3,500 to 4,000 character budget |
 
 Implementation plans, the imported planning-pass research record and the import review live under [docs/plans/132_secret_society_influence_plans/](../../plans/132_secret_society_influence_plans/).
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons are produced by the hoi4-imagegen MCP (hoi4.image_* tools) for the six report scene families, two news scene families, idea, decision, mission and category icons, the category picture, the claimant focus icons and the six achievement triplets.
+- A portrait is requested only for an actual missing consumer, through the portrait route.
+- Events and the native decision presentation are checked with HOI4 Agent Tools event renders and hoi4.script_validate, because the spec has no scripted GUI.
+- Scenario and mechanic tests replace manual playtests for the named validation situations in 132_secret_society_influence_spec_part_5_ai_chaos_and_balance.md and the scenarios in 132_secret_society_influence_implementation_maps.md.
+- The spec adds no units, so it needs no 3D pipeline work.

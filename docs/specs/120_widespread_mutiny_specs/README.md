@@ -45,3 +45,11 @@ Future implementation plans, audit follow-ups and working handoffs belong in `do
 The historical planning author considered the planning task complete. The requested real formations, local ceasefires and three integrations remain proposals in this imported design. Native identity and full-state transfer of selected existing divisions, nonfatal partial personnel operations and protected returns, enforceable sector ceasefire against human orders, limited settlements, resource reservations and player-control handoffs require future implementation evidence if accepted. The historic claim about missing 114 and 116 runtime adapters must be checked against current source before use.
 
 The historical author states that no simplification was accepted, no IDs or tags were allocated, and no runtime assets, gameplay or workbook were edited. The formulas were checked as design arithmetic; HOI4 MCP execution and live-game testing did not occur. These are historical package claims, not current source findings or approval. The coding prompt must be reconciled with current identity, source and authorization before future implementation.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons are produced with the hoi4-imagegen MCP (hoi4.image_* tools): six report event pictures, three news pictures, one super-event picture (457 by 328), decision, category and value icons, command and administration idea icons, focus icons, four achievement icons, the institutional council portrait through the portrait route and the council and route flags (Part 7 asset table).
+- Event renders, focus tree renders and hoi4.script_validate check the refusal, response and council events and the council focus architecture, because the design adds no dedicated scripted GUI window.
+- Scenario and mechanic tests replace manual playtests for the B, E and I acceptance matrices (B01 to I18) in 120_widespread_mutiny_spec_part_8_achievements_acceptance.md and the scenarios in 120_widespread_mutiny_probability_scenarios.md.
+- The council keeps ordinary conventional units, so the spec needs no 3D pipeline work.
+- The statements at line 9 of 120_widespread_mutiny_spec_part_6_ai_balance.md and in 120_widespread_mutiny_probability_scenarios.md line 237 that no MCP probability run or engine simulation exists are superseded by this section.

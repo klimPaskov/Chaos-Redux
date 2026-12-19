@@ -110,3 +110,10 @@ Basis: 10 Oct 2026 spec audit under the user's planning-package brief.
 - Removed duplication and stale process content: the achievement prompt no longer copies Part 18, and the prompts drop the absent companion report, `.agents` paths and runtime-specific spawning syntax.
   Completion rules now match the repository policy for unavailable tools and specialists.
 - Deleted `package_manifest.json`, a hash inventory with no remaining consumer.
+
+## Tooling as of 19 December 2026
+
+- All 91 static outputs of the Part 16 inventory are produced with the hoi4-imagegen MCP: sixteen report pictures, six news pictures, four super-event pictures, twelve category pictures, three idea icons, fourteen decision icons and the 36 achievement states.
+- Events, decisions and the SCN-032 scenario are checked with HOI4 Agent Tools event renders and `hoi4.script_validate`; the spec has no scripted GUI, so no GUI renders apply, and the global Darkness presentation is verified through its chosen consumer once Part 7 selects one.
+- Scenario and mechanic tests replace manual playtests for the fifty acceptance cases A01 onward in Part 15 and for the Part 12 scenario intensity profiles, and `hoi4.probability_analyze` covers the Part 15 AI anchors.
+- The spec adds no units, so no 3D pipeline work is needed.

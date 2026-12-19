@@ -128,3 +128,11 @@ None touches a recorded user decision.
 - Pass 2: scenarios W18 and W19 cover live-owner timing and the reward consumer gate.
 - Basis for all design changes: 10 Oct 2026 spec audit under the user's planning-package brief.
 - 2026-10-10 spec audit: pass 2 incomplete. The revision log above lists the changes that landed; the remaining checks were not finished.
+
+## Tooling as of 19 December 2026
+
+- The six mission icons, the category icon, the six report pictures, the two outcome idea icons and the seven achievement triplets are produced with the hoi4-imagegen MCP (hoi4.image_* tools).
+- The native mission, category and reports are checked with HOI4 Agent Tools event renders and hoi4.script_validate, and the spec has no scripted GUI.
+- Scenario and mechanic tests replace manual playtests for the gates V01 to V25 in `101_tasks_validation_and_evidence.md` and the weighted scenarios W01 to W19 in `101_tasks_usage_maps.md`.
+- The rendered-presentation fallback in `101_tasks_validation_and_evidence.md` line 121 and `101_tasks_spec_part_7_presentation_and_achievements.md` line 117 is superseded by this section, because mission, category and event renders are available.
+- The spec adds no units, so it needs no 3D pipeline work.

@@ -101,3 +101,11 @@ Exact zero occupation income must be proved under the installed engine's stackin
 The user's acceptance of Gandhi 122 is established. The authorized Cossacks 112/catalog migration is recorded in the current registry. This identity acceptance does not approve the package's gameplay design. Final presentation IDs, achievement backend details, DLC delivery branches, portraits and licensed recordings require their own current evidence.
 
 These limits are written into the specification as concrete acceptance conditions. They are not silently replaced by weaker mechanics.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons are produced by the hoi4-imagegen MCP (hoi4.image_* tools) for these families: event picture, news picture, super-event picture (ART-S01 to ART-S03), decision icon, idea icon (three families), focus icon, achievement icon (twelve), flag and portrait through the portrait route.
+- The spec has no scripted GUI, so events, decisions and the League category are checked with HOI4 Agent Tools event renders and hoi4.script_validate.
+- Scenario and mechanic tests replace manual playtests for the forty-eight acceptance scenarios in 122_gandhi_spec_part_13_implementation_validation.md and the near-miss cases in Part 12.
+- The row 'Render tool is unavailable but source checks pass' at line 261 of 122_gandhi_spec_part_12_achievements.md is superseded by this section, because renders are available through HOI4 Agent Tools.
+- The spec needs no 3D pipeline work because national forces reuse existing models and counters.

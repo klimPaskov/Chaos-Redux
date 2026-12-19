@@ -77,3 +77,11 @@ These are user-authorized identifier reservations, not broader design approval o
 - The Migration and Famine rows in the shared-system boundary table now describe the current runtime: every special Chaos country, including every ZIN arrival, takes its states out of both systems, and captures send front flight from the former owner's neighbouring states. The old rows promised evacuation and settlement demand inside ZIN states, which the runtime cannot deliver without a deliberate exception, now an open question.
 - The generated `068_zin_reader.html`, a 75,000-word combined copy of the eighteen numbered documents, is removed. It duplicated every source document and could only drift from them; the numbered Markdown files are the source.
 - Subagent instructions use the Claude-first wording.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, super-event picture, decision icons, idea icons, achievement icons, portraits, flags, focus icons, unit counters.
+- Character portraits follow the portrait route (`hoi4.image_portrait` for fictional subjects, the sourced-placeholder route for grounded subjects), and each flag follows `hoi4.image_flag`.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `068_zin_16_ai_balance_and_acceptance.md`, and the weighted scenarios in `registries/068_zin_acceptance_cases.json` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The custom units use the 3D pipeline (Meshy generation, Blender assembly and export, reimport checks) with sourced audio and bespoke vanilla-green counters from the `hoi4.image_unit` family.

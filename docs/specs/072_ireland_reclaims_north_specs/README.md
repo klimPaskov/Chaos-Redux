@@ -91,3 +91,11 @@ The [verification report](handoff/072_ireland_reclaims_north_plans/validation/07
 - The one-off `install_spec_package.py` installer and its instructions are removed because the package is installed and the installer had no other consumer. `validate_package.py` stays as the package's own consistency check.
 - The README describes where the package and its future plans live instead of ZIP archive placement. Subagent instructions use the Claude-first wording.
 - The design was already disciplined (two public values with explicit per-commitment contributions, a three-spirit budget, and a proven-settlement gate) and is otherwise unchanged.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, super-event picture, decision icons, idea icons, achievement icons, portraits, flags, focus icons.
+- Character portraits follow the portrait route (`hoi4.image_portrait` for fictional subjects, the sourced-placeholder route for grounded subjects), and each flag follows `hoi4.image_flag`.
+- The event-owned scripted GUI is checked with HOI4 Agent Tools GUI renders at the supported resolutions plus script validation on every changed `.gui`, `.gfx` and script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `specs/presentation/072_formable_gui.md`, and the weighted scenarios in `handoff/072_ireland_reclaims_north_plans/validation/072_probability_scenarios.md` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.

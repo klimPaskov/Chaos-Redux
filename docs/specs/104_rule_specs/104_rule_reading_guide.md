@@ -75,3 +75,11 @@ The original planning record reports all 132 supplied text-file copies read acro
 Repeated archive copies were read separately.
 Clipped read attempts were recovered in full before being credited.
 Installed engine documents, runtime validation, generated assets, and a certified implementation are not claimed.
+
+## Tooling as of 19 December 2026
+
+- The report picture ART104-01 and the three achievement triplets ART104-02 to ART104-10 are produced with the hoi4-imagegen MCP (hoi4.image_* tools).
+- Events, effects and the native rule writer are checked with HOI4 Agent Tools event renders and hoi4.script_validate, and the spec has no scripted GUI.
+- Scenario and mechanic tests replace manual playtests for the N, S, E, L, C and V groups in `104_rule_validation_matrix.md`, starting with the native proof cases N01 to N03.
+- The unavailable-route statements in `104_rule_native_feasibility.md` line 6 and the fallback wording in `104_rule_validation_matrix.md` lines 160 and 181 are superseded by this section.
+- The spec adds no units, so it needs no 3D pipeline work.

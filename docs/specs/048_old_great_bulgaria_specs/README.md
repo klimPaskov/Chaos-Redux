@@ -154,3 +154,11 @@ Pass 2, design improvement:
 - Settled the open "candidate one-shot Chaos" rows: Event 048 owns no Chaos source, because a formation award would count the same conquests twice.
 - Gave the integration choice a real cost in shared systems: military-first pacification uses a harsher occupation law that the famine owner already reads, while civil administration and autonomy avoid it; conquest refugees come from the existing capture adapter.
 - Recorded two loose ends (Event 045 dependency, undefined containment alignment) as open questions.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, super-event picture, decision icons, idea icons, achievement icons, portraits, flags, focus icons.
+- Character portraits follow the portrait route (`hoi4.image_portrait` for fictional subjects, the sourced-placeholder route for grounded subjects), and each flag follows `hoi4.image_flag`.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `quality/048_old_great_bulgaria_design_acceptance.md`, and the weighted scenarios in `matrices/048_old_great_bulgaria_ai_scenarios.md` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.

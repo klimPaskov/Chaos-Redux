@@ -119,3 +119,11 @@ All supplied project files, all three supplied CSV exports, and every TOML defin
 Category animation is `unresolved`: the master prompt calls it optional, while the asset and goal prompts request a frame package and the asset specification supplies a frame plan.
 The implementation parent must record the acceptance basis and whether it is required before producing or omitting it.
 Retain the static category picture and the unique frame plan; this audit does not approve an animation fallback or removal.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, super-event picture, decision icons, idea icons, achievement icons.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `22_validation_and_acceptance_scenarios.md`, and the weighted scenarios in `14_ai_strategy_and_probability_scenarios.md` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.
+- The line in `quality/package_validation.md` that records a render, tool or test as unavailable, pending or placeholder and the matching lines in `quality/simplifications_omissions_and_blockers.md` is superseded by this section.

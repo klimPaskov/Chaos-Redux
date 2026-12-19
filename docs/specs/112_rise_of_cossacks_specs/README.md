@@ -115,3 +115,11 @@ External source access was not uniformly complete, with partial articles, abstra
 
 Exact current map geometry, installed tags and character ownership, native unit preservation, occupied-state warfare, factory conversion, shared helper reconciliation, real asset sources, licensed recordings and final runtime behavior remain required implementation gates.
 The prompts require full coverage and explicit reporting of blocked, simplified, merged or replaced content before a later implementation can be called complete.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons are produced by the hoi4-imagegen MCP (hoi4.image_* tools) for the 18 report subjects, six news scenes, three super-event scenes, 18 decision icons, nine spirit icons, 24 achievement states, 83 flag bindings and the focus outputs, with the five portraits following the portrait route.
+- The two meters and the selected-set territorial puzzle are checked with HOI4 Agent Tools scripted GUI renders, and events and scripts are checked with event renders and hoi4.script_validate.
+- Scenario and mechanic tests replace manual playtests for the V01 to V14 fixtures in Part 11, the F-series cases in Part 03, the evolution cases in Part 07 and the 54 cross-domain cases in implementation_usage_maps.md.
+- The two articulated model entities for the mounted host and infantry visuals use the 3D pipeline with its sound handoffs.
+- The instruction in 112_rise_of_cossacks_spec_part_12_presentation_and_assets.md line 85 to review source and geometry locally when a GUI route is unavailable is superseded by this section, because GUI renders are available.

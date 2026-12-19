@@ -81,3 +81,10 @@ The original reading record and subagent execution status are in `00_source_and_
 - The vague famine and migration note became a concrete proposed package: a smuggled food lot that only appears when Import Food is blocked and delivers through the famine owner's relief completion.
 - Event-owned Chaos is rescaled from a positive lifetime 40 to 16, with reversals scaled to match, because a smuggling network that moves existing goods outweighed four first nuclear detonations.
 - The README no longer repeats the original planning environment's runtime failure; that record stays in `00_source_and_research_record.md`. Subagent instructions use the Claude-first wording.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, decision icons, idea icons, achievement icons.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `10_implementation_acceptance_and_validation.md`, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.

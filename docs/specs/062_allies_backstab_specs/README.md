@@ -81,3 +81,11 @@ The original planning environment had no repository, wiki, vanilla files, MCP, o
 - Pool the Emergency Reserves is removed. It rebuilt ordinary lend-lease as a separate decision with its own cooldown and floors; the Expelled Governments Liaison now grants mutual military access and co-victims share equipment through lend-lease.
 - The category header shows four items (role, Crisis Cohesion stage, principal mission, linked opponent); the exact cohesion value, next threshold, and side leader move into the role line or tooltip.
 - The README's planning-environment limitations are shortened to a pointer to the source review. Subagent instructions use the Claude-first wording.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, super-event picture, decision icons, idea icons, achievement icons.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `quality/062_allies_backstab_acceptance_scenarios.md`, and the weighted scenarios in `quality/062_allies_backstab_probability_scenarios.md` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.
+- The line in `research/062_allies_backstab_source_review.md` that records a render, tool or test as unavailable, pending or placeholder is superseded by this section.

@@ -66,3 +66,10 @@ Names for packages, helpers, events, files, sprites, and engineering states in t
 - `mm_b19` and `mm_ii11` now open famine the way the current famine owner allows: reserves are emptied and a starting stage is committed through a Hunger Lines-style scenario seam, after which famine moves one stage at a time. The old wording asked for an immediate severe incident, which the stage hold rules forbid.
 - The famine adapter section records the current owner facts (one adapter per cause, the Food Crisis modifier already charges Stability and War Support, the player's real food decisions), so Event 53 adds no duplicate famine penalty.
 - The implementation order names the first playable tranche: eleven direct or gateway packages at baseline that need no new owner system, with every new-owner package reserved until its owner exists. This keeps the equal-ballot rule while making the event shippable without twelve new crisis owners.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, achievement icons.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `quality/validation_scenarios.md`, and the weighted scenarios in `quality/probability_scenarios.md` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.

@@ -113,3 +113,10 @@ The specification is complete as a planning handoff. It has not implemented or l
 
 - Event-owned Chaos is rescaled to the Chaos Meter: first wave +2 to +5 (was +5 to +12), repeat waves +1, Defense in Depth +1 to +3, Fortress States +2 to +5, Fortress World +4 to +8 (was +10 to +20), cluster convergence +1 to +2. Forts kill no one and slow wars, yet Fortress World alone outweighed a first nuclear detonation (10). Lifetime direct Chaos is now about 16 instead of about 38.
 - Subagent instructions use the Claude-first wording.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, decision icons, idea icons, achievement icons.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `matrices/acceptance_criteria.md`, and the weighted scenarios in `matrices/ai_probability_scenario_matrix.md` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.

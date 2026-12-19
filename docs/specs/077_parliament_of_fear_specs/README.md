@@ -106,3 +106,12 @@ The 22 standalone reference tests passed. They check only a small planning abstr
 
 - Reviewed against the current shared systems. The three readouts each drive a decision (Paranoia sets incident pressure, governing support decides the 51-seat majority, filled seats is the 80-seat recovery target), the Chaos ledger is bounded with matching containment reversals, and incidents are gated by a pressure-sensitive hazard and case limit, so no design change was needed.
 - Subagent instructions use the Claude-first wording.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, super-event picture, decision icons, idea icons, achievement icons, portraits.
+- Character portraits follow the portrait route (`hoi4.image_portrait` for fictional subjects, the sourced-placeholder route for grounded subjects).
+- The event-owned scripted GUI is checked with HOI4 Agent Tools GUI renders at the supported resolutions plus script validation on every changed `.gui`, `.gfx` and script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `supporting_material/077_validation_guide.md`, and the weighted scenarios in `supporting_material/077_probability_scenarios.csv` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.
+- The line in `implementation_handoff/077_parent_design_review.md` that records a render, tool or test as unavailable, pending or placeholder and the matching lines in `supporting_material/077_asset_manifest_notes.md` is superseded by this section.

@@ -56,3 +56,10 @@ Pass 2, design improvement:
 - The header shows the stage, the latest cause, and the missing proof for the next stage; the raw number is no longer a headline value.
 - Settled the two "candidate" Chaos rows: Event 045 owns no Chaos source, since violations and settlements already move the shared war and Deaths sources.
 - Made the famine and migration link concrete through the existing capture adapter, local war evidence, and port blockade proof, so the corridor and capital-rail missions carry humanitarian stakes.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, super-event picture, decision icons, achievement icons.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `quality/045_third_balkan_war_acceptance_criteria.md`, and the weighted scenarios in `quality/045_third_balkan_war_probability_scenarios.md` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.

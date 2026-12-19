@@ -78,3 +78,10 @@ The package contains the planning design handoff. Final player-facing localisati
 
 - The Liberation Pact drops its Observer tier. Observers had no rights and only led to partner status, so a newly independent or uncertain state now starts as a partner, which already carries no automatic war obligation. This removes one membership state and its admit decision.
 - Subagent instructions use the Claude-first wording.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, decision icons, idea icons, achievement icons.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `quality/063_subjects_break_free_acceptance_matrix.md`, and the weighted scenarios in `quality/063_subjects_break_free_probability_scenarios.md` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.

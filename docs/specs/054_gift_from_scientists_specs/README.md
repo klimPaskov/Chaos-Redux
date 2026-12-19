@@ -89,3 +89,11 @@ This is a planning package. It contains no gameplay implementation, generated as
 - Recipient receipts keep only the firing identity, granted technology identities, and registered provider identities, which are the fields later consumers read; rejection counts and pool data move to development logging.
 - Acceptance criteria and the coding prompt match the shorter report.
 - Subagent instructions use the Claude-first wording; the two Event 60 interaction choices are recorded above with a recommendation.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, decision icons, achievement icons.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `quality/054_gift_from_scientists_acceptance_criteria.md`, and the weighted scenarios in `matrices/054_gift_from_scientists_probability_scenarios.md` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.
+- The line in `quality/054_gift_from_scientists_acceptance_criteria.md` that records a render, tool or test as unavailable, pending or placeholder is superseded by this section.

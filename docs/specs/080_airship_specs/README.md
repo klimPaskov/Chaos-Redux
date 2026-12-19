@@ -51,3 +51,10 @@ Basis: 10 Oct 2026 spec audit under the user's planning-package brief.
 ## Open questions
 
 - The 084 Peace Movement package still describes Airship boarding as removing people from their origin state (its Part 10 world-denominator paragraph and acceptance case QA59). Under the boarding-group model that proof gate is satisfied automatically; the 084 owner should simplify those lines.
+
+## Tooling as of 19 December 2026
+
+- Event pictures, news pictures, the Flying City super-event picture, decision icons, idea icons and the eight achievement icons are produced with the hoi4-imagegen MCP (hoi4.image_* tools) in the family that matches each consumer.
+- The event-owned `airship_scripted_gui` window is checked with HOI4 Agent Tools GUI renders, and the events and effects are checked with event renders and hoi4.script_validate.
+- Scenario and mechanic tests replace manual playtests for the functional fixtures V01 to V64 and the probability groups P01 to P16 in `080_airship_validation_matrix.md`.
+- The spec adds no units or 3D models, so it needs no 3D pipeline work.

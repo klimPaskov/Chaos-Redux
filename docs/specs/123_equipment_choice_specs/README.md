@@ -68,3 +68,10 @@ This is a complete planning package.
 It does not claim gameplay implementation, generated assets, final localisation, catalog mutation, MCP success, or live engine validation.
 All requested core content and both evolutions remain present.
 The package avoids silent substitutions and records its technical limits explicitly.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons are produced by the hoi4-imagegen MCP (hoi4.image_* tools) for these families: event picture (EC-ART-01 to EC-ART-03), category picture, decision icon (EC-ICON-01 to EC-ICON-10), idea icon (EC-IDEA-01 to EC-IDEA-03) and achievement icon (EC-ACH-01 to EC-ACH-03).
+- The spec has no scripted GUI, so the category decisions and reports are checked with HOI4 Agent Tools event renders and hoi4.script_validate.
+- Scenario and mechanic tests replace manual playtests for cases EC-A01 onward in 123_equipment_choice_acceptance_and_validation.md.
+- The spec needs no 3D pipeline work because Part 5 certifies no unit models and adds none.

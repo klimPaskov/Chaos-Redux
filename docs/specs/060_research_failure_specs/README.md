@@ -110,3 +110,11 @@ It does not modify gameplay scripts, assets, localisation, or the authoritative 
 - Starting Scientific Capacity and Archive Recovery bands rise at baseline (Capacity 35 to 45, Archive 15 to 25) and Evolution I and II, while Evolution III is unchanged. This is a Minor Repeatable event at Chaos level 1 that can hit a player more than once; starting in the three-fifths-slower band plus technology regression left the evolutions little room to escalate.
 - Secondary incidents are capped at two per crisis, each at most once, and only incidents whose cause is present can fire. Seven incident types without a budget would turn a long reconstruction into popup churn.
 - The README no longer repeats the original planning environment's subagent failure; the quality report keeps it. Subagent instructions use the Claude-first wording.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, decision icons, achievement icons.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `matrices/060_research_failure_acceptance_scenarios.md`, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.
+- The line in `quality/060_research_failure_design_review_and_blockers.md` that records a render, tool or test as unavailable, pending or placeholder is superseded by this section.

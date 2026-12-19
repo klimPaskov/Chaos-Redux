@@ -113,3 +113,10 @@ Pass 1, consistency and cleanup:
 Pass 2, design improvement:
 - Replaced the long food-exemption negotiation with one concrete link: coalition members stop being eligible donors for Famine's Import Food at Pressure 40, a food exemption is one concession term, and refusing it during famine counts as relief obstruction.
 - Cut the target header from seven items to four (Pressure with stage and direction, the most urgent exposure, the coalition member that matters most, the active route or mission); response effects stay in their own tooltips.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, decision icons, idea icons, achievement icons.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `matrices/050_acceptance_scenarios.md`, and the weighted scenarios in `matrices/050_probability_scenario_matrix.md` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.

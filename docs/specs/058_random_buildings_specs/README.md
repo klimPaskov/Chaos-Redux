@@ -50,3 +50,10 @@ The specification is complete as a design package. It is not an implementation c
 
 - A randomly placed concentration camp always arrives as an empty, dormant site with no responsible actor; responsibility begins only if the controller puts it into use through the camp owner's decisions, and the controller can demolish it instead. This prevents the event from assigning atrocity responsibility to a government that never chose it and gives the result a real decision.
 - Subagent instructions use the Claude-first wording.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, achievement icons.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `quality/058_random_buildings_acceptance_matrix.md`, and the weighted scenarios in `quality/058_random_buildings_probability_scenarios.md` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.

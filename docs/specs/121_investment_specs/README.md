@@ -50,3 +50,11 @@ Extract the single `121_investment_specs` folder under `docs/specs/`. The result
 Some links intentionally point from that installed location to the repository's current `.claude/skills/` files. They resolve in the project checkout rather than inside this standalone archive. All package-internal links resolve within this folder.
 
 This is a planning deliverable. It contains authored rules, source-grounded integration requirements and analytical checks. It does not contain implemented event scripts, finished art or final player-facing localisation. No HOI4 MCP service, installed-game validation, native interface render or live game ran in this session. Part 8 names the required future checks and finite fallbacks without making user live testing a completion gate.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons are produced with the hoi4-imagegen MCP (hoi4.image_* tools): five report event pictures (R01 to R05), two news pictures, the category icon and picture, nine decision icons, three mission icons, three idea icons and five achievement icons (the 39 planned DDS outputs in Part 5).
+- Event renders and hoi4.script_validate check the charter, incident and consequence events and the decision categories, because Part 5 specifies summaries and site rows without a dedicated window.
+- Scenario and mechanic tests replace manual playtests for the named scenarios (AI-, COST- and the other families) in 6.8 of 121_investment_spec_part_6_ai_and_validation.md.
+- The design adds no units or models, so it needs no 3D pipeline work.
+- The statements at line 15 of 121_investment_spec_part_5_presentation_and_achievements.md and line 120 of 121_investment_sources_and_review.md that no HOI4 MCP, GUI render or art production ran are superseded by this section.

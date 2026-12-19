@@ -128,3 +128,10 @@ The installed vanilla documentation now documents `add_collaboration` and `set_c
 - Flat Parts 3 and 5: a harsh occupation now defers the Evolution II handover and Evolution IV readiness offer until the occupier relaxes it, tying the collaborator dividend to the famine, camp and condemnation consequences of brutal rule.
 - Replaced Codex-specific spawning wording and `.agents/skills/` links in both asset prompts and the flat goal prompt with the self-contained-prompt rule and `.claude/skills/` paths.
 - Recorded the proposal to select the flat variant; the orchestrator accepted it the same day, the nested variant is superseded, and four nested contributions were ported into flat Parts 1, 5, 6 and 10.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons are produced by the hoi4-imagegen MCP (hoi4.image_* tools) for these families: event picture (five report scenes) and achievement icon (six); the flat design has no news picture, super-event picture, portrait, flag or counter.
+- The flat design has no scripted GUI, so events and reports are checked with HOI4 Agent Tools event renders and hoi4.script_validate.
+- Scenario and mechanic tests replace manual playtests for the behavior acceptance and difficult cases in 097_collaboration_spec_part_10_acceptance.md and the Part 7 score examples.
+- The spec needs no 3D pipeline work because collaboration is native and adds no units.

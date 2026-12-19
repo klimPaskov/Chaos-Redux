@@ -102,3 +102,11 @@ Population geography, casualty coefficients and several physical behaviours are 
 - Marked the source-reading ledger and package-verification JSON as historical provenance that implementation does not need to read, and folded the long reading-completeness narration into four lines pointing at the source-authority file.
 - Replaced the Codex-specific `fork_turns` instruction in the execution maps with the repository's self-contained-prompt rule, and pointed every skill link at the tracked `.claude/skills/` location instead of the ignored `.agents/skills/` copy.
 - Pass 2 review retained the design: two public values (local intensity and estimated exposed civilians), five response families, three missions, and hidden material, dose and turn weights. The storm's consequences run through the existing mask, migration, famine, Air Cleanliness, cost and repair owners rather than new ledgers.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons are produced by the hoi4-imagegen MCP (hoi4.image_* tools) for these families: event picture, news picture, super-event picture (SC099_S1 World of Dust), decision icon, achievement icon and the map overlay textures described in Part 08.
+- The attached response display of about 880 by 560 pixels and the weather map layers are checked with HOI4 Agent Tools GUI renders at the supported resolutions and hoi4.script_validate.
+- Scenario and mechanic tests replace manual playtests for 099_sandstorm_balance_scenarios.md and the campaign tests in 099_sandstorm_part_09_achievements_and_campaign_tests.md.
+- 099_sandstorm_part_08_presentation_and_asset_direction.md line 125 treats the native animated overlay as possibly unavailable and is superseded by this section, which makes animated overlay renders checkable.
+- The spec needs no 3D pipeline work because Part 08 keeps existing unit counters and adds no models.

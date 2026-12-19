@@ -65,3 +65,11 @@ They are not final event descriptions, option strings, decision titles, achievem
 The writing assignment must create those after the mechanics and actual consumers are wired.
 
 The package is a planning deliverable. Its historical mathematics and source review do not establish native GUI behavior, installed-engine syntax, portrait clearance, multiplayer synchronization or save persistence. The implementation maps describe useful evidence routes, subject to current source review and available tools. The archived review records document their authors' earlier planning dispositions only; they do not establish current implementation, current tool availability or blanket user acceptance.
+
+## Tooling as of 19 December 2026
+
+- The 80 or more wrestler portraits go through the portrait route (grounded identities get an attributed source placeholder until the user supplies the HOI4-style final), and the report, news, decision, recognition-idea and achievement art uses the hoi4-imagegen MCP families for event pictures, news pictures, decision icons, idea icons and achievement icons.
+- The bracket window is checked with HOI4 Agent Tools scripted GUI renders across its states and resolutions, and every changed script file with `hoi4.script_validate`.
+- Scenario and mechanic tests replace manual playtests for the fixtures V01 onward in `11 - Requirements and Validation Matrix.md`, the Part 05 acceptance states and the named balance fixtures in `06 - AI and Probability Handoff.md`.
+- The result reveal is a real frame sequence built with the frame-animation route, and the spec adds no units or 3D models, so no 3D pipeline work is needed.
+- The renderless fallback at `09 - Implementation, Subagent and MCP Usage Maps.md` line 99 and the unavailable-frame note at `05 - Wrestling Tournament Bracket and Portrait Handoff.md` line 168 are superseded by this section.

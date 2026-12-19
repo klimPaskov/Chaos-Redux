@@ -78,3 +78,11 @@ It does not claim that Event 66 has been implemented, tested in HOI4, added to t
 
 - The famine provider now has two defined cards, Food Reserves and Hunger, with concrete owner operations that respect famine's one-stage-at-a-time rules. Food Security and Relief Access are not cards because they are derived values, and migration exposes no card because its values come from real cohorts. The earlier wording allowed abundance to jump a famine stage directly, which the current famine owner forbids.
 - Subagent instructions use the Claude-first wording.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, decision icons, idea icons, achievement icons.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `specs/066_abundance_spec_part_9_acceptance_criteria.md`, and the weighted scenarios in `research/066_abundance_probability_scenario_matrix.md` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.
+- The line in `quality/066_abundance_specialist_review_matrix.md` that records a render, tool or test as unavailable, pending or placeholder is superseded by this section.

@@ -72,3 +72,10 @@ Pass 1, consistency and cleanup:
 Pass 2, design improvement:
 - Consolidated the response menu from 21 actions to 14 by merging true duplicates: Assign Medical Evacuation Priority and Repair the Medical Corridor became Open the Medical Corridor; Emergency Medical Mobilization became the once-per-episode emergency scale of Expand Field Hospitals; Inspect Allied Formations folded into Exchange Field Medical Reports; Separate Coalition Camps folded into Establish Quarantine Camps; Restrict Allied Access folded into Restrict Military Access; and Close Military Ports, Protect Civilian Transport Hubs, and the duplicate War Plague district isolation became the War Plague scope of Isolate the Military District.
   Each merged pair repeated the same cost and the same effect under two names in different phases.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, decision icons, idea icons, achievement icons.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `quality/041_disease_in_divisions_acceptance_criteria.md`, and the weighted scenarios in `quality/041_disease_in_divisions_ai_probability_scenarios.md` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.

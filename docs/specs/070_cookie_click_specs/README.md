@@ -128,3 +128,12 @@ The user-authorized reservation does not approve broader design, implement conte
 - The feeding cycle is seven in-game days instead of one, with the opening target at 60 clicks, a 4,000-click ceiling, and the Level divisor lowered so yearly Level pacing is unchanged. An in-game day passes in about a second, so the daily cycle forced the player to pause and click every day; the formulas, rewards, hunger, and bites now apply per cycle, and each payout is a meaningful weekly event instead of 365 small ones.
 - The Empire's humanitarian accounting now matches the runtime: every special Chaos country is outside Famine and Migration, so Empire states leave both systems and conquest sends front flight from neighbouring states. Converted administrations that keep human civilians stay outside the special classification so their famine and migration continue.
 - The README no longer tells the reader to extract ZIP files and records that the companion plans package was never imported.
+
+## Tooling as of 19 December 2026
+
+- Event pictures, news pictures, the three super-event pictures, decision icons, idea icons, focus icons, technology icons, achievement icons, flags and unit counters are produced through the hoi4-imagegen MCP (hoi4.image_* tools) using the families listed in part 17.
+- Character portraits for the monster, advisors and commanders go through the portrait route (hoi4.image_portrait and the chaosx_portrait_creator handoff).
+- The Cookie window, events, decisions and focus tree are checked with HOI4 Agent Tools GUI renders and hoi4.script_validate, including the visual acceptance scenes in part 5.
+- Scenario and mechanic tests cover the manual scenarios in part 12 and the AI and probability scenarios in part 16, replacing manual playtests.
+- The eight unit families with their models, animations and sound use the 3D pipeline (chaos-redux-3d-model-pipeline) as part 17 describes.
+- The statement in README.md lines 88 to 91 that installed-game documentation, the workbook and asset templates were not reviewed is superseded by this section.

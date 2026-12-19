@@ -71,3 +71,10 @@ Historical research informed the deception and counterintelligence design. The r
 - Each repeat firing creates a fresh incident with fresh targets, archive composition, duration, exploiters, risks, and recovery state.
 - The event never gives untracked permanent intelligence.
 - The source of the breach remains unresolved.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, decision icons, idea icons, achievement icons.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `quality/052_intel_leaked_acceptance_criteria.md`, and the weighted scenarios in `matrices/052_intel_leaked_ai_probability_scenarios.md` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.

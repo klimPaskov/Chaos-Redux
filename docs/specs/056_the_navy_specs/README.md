@@ -61,3 +61,11 @@ This package defines the full event design and implementation acceptance criteri
 - The Famine connection now states the useful direction as well as the forbidden one: a convoy or escort package can break an island blockade famine through Famine's existing convoy and escort test, with no new Event 56 effect. The AI prefers Full Commissioning for such a package when an owned state is under blockade famine, so the AI uses the gift where it matters most.
 - Event-owned Chaos is rescaled from a lifetime 38 to 15 (+2, +2, +4, +6, +1). Fleets delivered to friendly ports kill no one, and the old impossible-package milestone alone outweighed a first nuclear detonation; the wars the fleets enable already pay through the shared sources.
 - Subagent instructions use the Claude-first wording; historical runtime-blocker notes in `quality/` are unchanged records.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, achievement icons.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `specs/056_the_navy_spec_part_8_acceptance_criteria.md`, and the weighted scenarios in `quality/ai_probability_scenario_matrix.md` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.
+- The line in `quality/spec_coverage_matrix.md` that records a render, tool or test as unavailable, pending or placeholder is superseded by this section.

@@ -125,3 +125,11 @@ The source reading manifest records the original inputs; no independent improvem
 
 - Concessions are demand outcomes only. The ten concession packages already formed the demand pool, so keeping them as standing decisions as well gave each concession two entry points and roughly doubled the category; the government's own initiative stays in command-use and counterweight decisions.
 - The README drops the obsolete zip-extraction instructions and the original environment's connector failures, which the quality records keep. Subagent instructions use the Claude-first wording.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, super-event picture, decision icons, idea icons, achievement icons, portraits, flags, focus icons.
+- Character portraits follow the portrait route (`hoi4.image_portrait` for fictional subjects, the sourced-placeholder route for grounded subjects), and each flag follows `hoi4.image_flag`.
+- The event-owned scripted GUI is checked with HOI4 Agent Tools GUI renders at the supported resolutions plus script validation on every changed `.gui`, `.gfx` and script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `specs/067_generalissimo_spec_part_9_acceptance_and_limits.md`, and the weighted scenarios in `handoffs/067_generalissimo_probability_scenario_matrix.md` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.

@@ -78,3 +78,11 @@ The terminal route is public and event-owned. It follows the shared world-end co
 The design package is complete as a planning handoff. Every supplied project Markdown, TOML, catalog CSV, and extracted subagent definition was read in full.
 
 The required `chaosx_improvement_loop_planner` subagent could not be spawned in this ChatGPT environment because no subagent execution tool was available. The package includes a manual depth and anti-bloat review without treating it as equivalent to the mandated project subagent pass. The implementation runtime should run that subagent before treating the event goal as near complete.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, super-event picture, decision icons, idea icons, achievement icons, portraits, focus icons.
+- Character portraits follow the portrait route (`hoi4.image_portrait` for fictional subjects, the sourced-placeholder route for grounded subjects).
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `quality/049_doomsday_acceptance_matrix.md`, and the weighted scenarios in `quality/049_doomsday_probability_scenarios.md` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.

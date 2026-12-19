@@ -84,3 +84,11 @@ The native direct setter has repository precedent and offline documentation supp
 Event 101's actual runtime interface, useful pre-wipe fuel-demand measurement, real delivered-oil measurement, conversion units, and native timer behavior were not verified. Each Tasks route and the Tasks-dependent achievement remains an implementation dependency until those requirements are met. The core wipe is independently specified, and partial implementation must be reported honestly.
 
 HOI4 MCP tools and an installed game environment were unavailable in this session. No gameplay source, live workbook, final localisation, or runtime asset was produced. No HOI4 process was launched. The package defines the required source, native, MCP, visual, and later user-run game evidence without presenting the plan as a tested implementation.
+
+## Tooling as of 19 December 2026
+
+- The depot scene is produced once with the hoi4-imagegen MCP and processed into the 210 x 176 event picture (`hoi4.image_picture`) and the 397 x 153 black-and-white news picture, and the single achievement uses the achievement-icon family.
+- The event, the Event 101 task hooks and the report are checked with HOI4 Agent Tools event renders and `hoi4.script_validate`; the spec has no scripted GUI, so no GUI renders apply.
+- Scenario and mechanic tests replace manual playtests for the campaign coverage and Tasks boundary cases in `109_fuel_crisis_spec_part_5_acceptance.md` and the achievement gates in Part 4.
+- The spec adds no units, so no 3D pipeline work is needed.
+- The statements that HOI4 MCP tools and live-game validation were unavailable at README line 86 and `109_fuel_crisis_implementation_handoff.md` line 230 describe the original planning session and are superseded by this section.

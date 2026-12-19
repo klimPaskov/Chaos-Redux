@@ -98,3 +98,10 @@ Basis: 10 Oct 2026 spec audit under the user's planning-package brief.
 - Retired process-only acceptance items QA88, QA89, QA95, and QA96 (tool runs and review gates, not game behavior); 92 scenarios remain.
 - Replaced Codex-specific spawning instructions and mandatory-tool gates in every prompt and the AI matrix with the `chaos-redux-subagents` routing and the repository's MCP and completion rules; linked canonical `.claude/skills/` paths; agents no longer run live acceptance tests, which belong to the user.
 - Cut repeated status disclaimers, planning-session narration, and duplicated asset and audio rules; Part 13 and the prompts now link to the asset register and 3D briefs as the canonical homes.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons are produced by the hoi4-imagegen MCP (hoi4.image_* tools) for the event, news and super-event pictures, spirit, focus and decision icons, the 16 achievements (48 states), flags, unit counters and portraits through the portrait route, as listed in the asset register.
+- Events and decision categories are checked with HOI4 Agent Tools event renders and hoi4.script_validate, because the design uses native categories and no scripted GUI.
+- Scenario and mechanic tests replace manual playtests for the 92 checks in 084_the_peace_movement_acceptance_scenarios.md and the 32 AI scenarios in the AI matrix.
+- The four firearm units in 084_the_peace_movement_3d_model_briefs.md use the 3D pipeline with its sound and counter handoffs.

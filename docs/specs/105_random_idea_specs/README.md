@@ -139,3 +139,11 @@ No final art was generated for this planning-only deliverable.
 
 The package does not simplify the user's pool, substitute approximate achievement predicates, or claim unverified engine behavior as established capability.
 The remaining implementation gates are fully mapped in the technical and acceptance files.
+
+## Tooling as of 19 December 2026
+
+- The single report photograph (210 x 176 event picture) and the two achievement subjects are produced with the hoi4-imagegen MCP through `hoi4.image_picture` and the achievement-icon family; the spec needs no icon per idea, no decision icon and no super-event picture.
+- Events and the report are checked with HOI4 Agent Tools event renders and `hoi4.script_validate`; the spec has no scripted GUI, so no GUI renders apply.
+- Scenario and mechanic tests replace manual playtests for the named scenarios in `105_random_idea_acceptance_and_usage_maps.md` (for example `e105_native_discovery`, `e105_external_mod_addition`, `e105_loaded_dlc` and `e105_hidden_empty`), with the actual-source probability calculations run through `hoi4.probability_analyze`.
+- The spec adds no units, so no 3D pipeline work is needed.
+- The limits listed under Honest limits in this README (lines 135 to 137) describe the original planning session and are superseded by this section, because HOI4 Agent Tools and the installed documentation are available.

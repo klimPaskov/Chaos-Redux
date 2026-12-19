@@ -87,3 +87,12 @@ The design, handoff prompts, source records, and planning diagrams are delivered
 - Event-owned Chaos is rescaled to the Chaos Meter: the root shock is +5, +7, +9, or +12 by tier (was +10 to +25), later milestones +2 to +5, and reversals -3. A restoration with a strong army is a regional shock, while the wars and annexations it leads to already pay through shared sources.
 - The obsolete extraction instruction is removed. Subagent instructions use the Claude-first wording; the historical package-validation record is unchanged.
 - The design itself was already disciplined (one meter plus guard capacity, qualitative satrapy states, a shared completion rule for map, focuses, and achievements) and is otherwise unchanged.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, super-event picture, decision icons, idea icons, achievement icons, portraits, flags, focus icons, unit counters.
+- Character portraits follow the portrait route (`hoi4.image_portrait` for fictional subjects, the sourced-placeholder route for grounded subjects), and each flag follows `hoi4.image_flag`.
+- The event-owned scripted GUI is checked with HOI4 Agent Tools GUI renders at the supported resolutions plus script validation on every changed `.gui`, `.gfx` and script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `071_persia_spec_part_18_integration_and_acceptance.md`, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The custom units use the 3D pipeline (Meshy generation, Blender assembly and export, reimport checks) with sourced audio and bespoke vanilla-green counters from the `hoi4.image_unit` family.
+- The line in `071_persia_parent_review.md` that records a render, tool or test as unavailable, pending or placeholder is superseded by this section.

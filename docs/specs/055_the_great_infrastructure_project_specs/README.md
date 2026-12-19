@@ -54,3 +54,10 @@ The design stops at a complete national and multinational project system. Focus 
 - Completed projects show four statuses (Operational, Strained, Disrupted, Severed) with one cause each; Dormant and Under repair stay internal because they duplicate Severed and the repair mission.
 - Famine and Migration integration now names concrete effects instead of a menu of possibilities: an Operational route is the proven relief corridor that Famine's blockade test looks for, lowers transport pressure in connected states, lets Import Food pay trains instead of convoys, and makes Evacuate Civilians treat the route as safe. This makes a relief railway a real answer to hunger.
 - Subagent instructions use the Claude-first wording.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, decision icons, idea icons, achievement icons.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `specs/055_the_great_infrastructure_project_spec_part_10_acceptance_criteria.md`, and the weighted scenarios in `quality/055_the_great_infrastructure_project_probability_scenario_matrix.md` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.

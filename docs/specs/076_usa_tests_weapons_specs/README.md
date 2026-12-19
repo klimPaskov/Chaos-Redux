@@ -57,3 +57,10 @@ No supplied subagent was executed. No HOI4 MCP analysis, game run, asset product
 - Part 08 gains a Hunger and flight section: tests reach Famine and Migration through the shared nuclear, bombing, and fallout transactions, the victim answers with its ordinary food and evacuation decisions, and foreign relief delivered through Famine's relief route is what lowers Domestic Hostility. The package previously had no famine or migration consequence for repeatedly bombed and irradiated towns.
 - Part 07 names the concrete biological owner seam: a sibling of the prototype field-test seed (`field_test_release`) with a foreign-trial source, instead of an unspecified outbreak request. Biological attacks moved to native raids on 8 October 2026, but a coerced test has no attack route, so the lifecycle seed is the right entry.
 - Subagent instructions use the Claude-first wording.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, super-event picture, decision icons, idea icons, achievement icons.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `integration/19_acceptance_scenarios.md`, and the weighted scenarios in `integration/13_ai_and_tuning.md` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.

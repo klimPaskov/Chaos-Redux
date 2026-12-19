@@ -37,3 +37,11 @@ The goal prompt is bounded to 4,000 characters including its final newline. It i
 - Condensed the README: removed the archive install instructions and the 5 October reading and execution narrative (kept in the companion plans), and the stale claim that the Doctor Wu and Deal with the Devil owner packages were unavailable; Part 7 already links both.
 - Replaced the goal prompt's Codex-specific `fork_turns` wording with the repository's subagent routing.
 - Pass 2 review retained the design: one loss rule widened by evolutions, a finite four-response aftermath with real opportunity costs, and no duplicated penalties or Deaths credit for disappearances.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons are produced with the hoi4-imagegen MCP (hoi4.image_* tools): four report event pictures, one news picture, the population super-event picture (457 by 328), four response decision icons, the aftermath category icon, the recovery-status idea icon and four achievement icons (Part 8 visual families and Part 9).
+- Event and super-event renders and hoi4.script_validate check the report, the news and the population milestone, because the design adds no dedicated scripted GUI window.
+- Scenario and mechanic tests replace manual playtests for the acceptance examples in 094_half_gone_spec_part_10_balance_and_acceptance.md and the matrix in docs/plans/094_half_gone_plans/094_half_gone_probability_and_validation_matrix.md.
+- The design adds no units, models or flags, so it needs no 3D pipeline work.
+- The statement at line 80 of 094_half_gone_spec_part_8_presentation_and_assets.md that no finished image, audio file or in-game visual approval exists is superseded by this section for image and render production.

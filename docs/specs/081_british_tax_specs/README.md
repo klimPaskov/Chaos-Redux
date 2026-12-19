@@ -50,3 +50,11 @@ Basis: 10 Oct 2026 spec audit under the user's planning-package brief.
 - The three intermediate 90-day consolidation missions were removed: a stage advances when its third project completes, and only the final settlement remains as a separate mission. The baseline route drops from about five to about four and a half years (Parts 2, 3, 7 to 10, prompts).
 - Added a famine connection: Britain can grant a 180-day consumer-goods remission to a taxpayer with a starving state, a real revenue-versus-goodwill choice (Parts 4, 6, 8).
 - Removed archive-era session narration from the README, research notes, and prompts, replaced Codex-specific spawning instructions with the project subagent workflow, and regenerated `PACKAGE_MANIFEST.json`.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons are produced by the hoi4-imagegen MCP (hoi4.image_* tools) for the event pictures (R01 to R12), news pictures (N01 to N04), the super-event picture SE01, idea icons, decision icons and the eight achievement icon triplets.
+- Report, news and super-event events are checked with HOI4 Agent Tools event renders and hoi4.script_validate, and the spec uses native decision categories, so it needs no scripted GUI renders.
+- Scenario and mechanic tests replace manual playtests for the scenario matrix in Part 8 and the acceptance stories in Part 10.
+- The spec has no units, so it needs no 3D pipeline work.
+- The statement in 081_british_tax_spec_part_8_ai_and_balance.md line 7 that probability evaluation is unavailable is superseded by this section, because hoi4.probability_analyze evaluates the Part 8 scenario targets.

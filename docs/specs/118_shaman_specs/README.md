@@ -118,3 +118,11 @@ Prior completion-review conclusions describe the package at assembly time and do
 
 Current workflow and routing rules live in the canonical repository skills; check those files before any future execution because imported prompts can become stale.
 [events](../../../.claude/skills/chaos-redux-events/SKILL.md), [planning](../../../.claude/skills/chaos-redux-event-planning/SKILL.md), [subagents](../../../.claude/skills/chaos-redux-subagents/SKILL.md), [assets](../../../.claude/skills/chaos-redux-event-assets/SKILL.md), [decisions](../../../.claude/skills/chaos-redux-decisions-missions/SKILL.md), [map](../../../.claude/skills/chaos-redux-map-states/SKILL.md), [probability](../../../.claude/skills/chaos-redux-ai-strategies/SKILL.md).
+
+## Tooling as of 19 December 2026
+
+- The eight report scenes (RPT-R1 to R6, RPT-VISION, RPT-SETBACK), the six category crops, the six decision icons, the three modifier badges and the four achievement triplets are produced with the hoi4-imagegen MCP (`hoi4.image_picture`, `hoi4.image_icon`), and the category crops are derived from the approved report sources after the category consumer size is checked.
+- Events and the native staged decision flow are checked with HOI4 Agent Tools event renders and `hoi4.script_validate`; the spec has no scripted GUI window, so no GUI renders apply.
+- Scenario and mechanic tests replace manual playtests for the cases V01 onward in `118_shaman_acceptance_matrix.md` and for P01 to P12 through `hoi4.probability_analyze`, using the exact calculations in `118_shaman_probability_calculations.json` as the baseline.
+- The spec adds no units, so no 3D pipeline work is needed.
+- The statements that installed documentation and the MTTH adapter were unavailable at `118_shaman_probability_analysis.md` line 89 are superseded by this section.

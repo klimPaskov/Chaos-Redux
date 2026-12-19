@@ -75,3 +75,11 @@ Its proposed balance and engine-sensitive mappings are not validated.
 - Replaced the stale Event 61 placeholder note with the actual Return to Peacetime inverse-pressure contract (Part 7).
 - Condensed the README status and planning-session narrative, and removed Codex-specific `fork_turns` instructions from the goal and coding prompts.
 - Pass 2 review otherwise retained the design: War Support is the only support value, the two extreme laws have asymmetric exits, and every number drives a reversal decision.
+
+## Tooling as of 19 December 2026
+
+- The four report pictures, two law icons, two reversal icons and nine achievement-state outputs are produced through the hoi4-imagegen MCP (hoi4.image_* tools) as the event picture, decision icon and achievement icon families.
+- The event reports, decisions and achievements are checked with HOI4 Agent Tools event renders and hoi4.script_validate, because the spec has no dedicated scripted window.
+- Scenario and mechanic tests replace manual playtests for the 81 planned cases in 082_law_upgrade_acceptance_matrix.md and the AI cases in 082_law_upgrade_probability_scenarios.md.
+- The spec has no units, so it needs no 3D pipeline work.
+- The line in this README stating that the original delivery ran no HOI4 tools and that the arithmetic checks test none of the integration cases is superseded by this section.

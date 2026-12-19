@@ -68,3 +68,11 @@ Retain the recorded user requirements; separately record acceptance of author-ad
 
 - The settlement rules now state how the existing Famine and Migration owners weigh on the direct rule, khanate, and tributary choice: conquest causes ordinary war flight, harsh extraction occupation feeds Famine, and a directly ruled hungry region counts toward the empire's own Food Crisis penalty while a khanate carries its own. No new Event 073 mechanic is added; the existing systems give the settlement choice a cost the player can see.
 - The rest of the package was already proportionate: two meters with distinct roles, conditions shown as states rather than more meters, and bounded rewards. It is otherwise unchanged apart from Claude-first subagent wording and skill links.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, super-event picture, decision icons, idea icons, achievement icons, portraits, flags, focus icons, unit counters.
+- Character portraits follow the portrait route (`hoi4.image_portrait` for fictional subjects, the sourced-placeholder route for grounded subjects), and each flag follows `hoi4.image_flag`.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items recorded in the spec parts, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The custom units use the 3D pipeline (Meshy generation, Blender assembly and export, reimport checks) with sourced audio and bespoke vanilla-green counters from the `hoi4.image_unit` family.

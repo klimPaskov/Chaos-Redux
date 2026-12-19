@@ -103,3 +103,11 @@ Pass 2, design improvement:
   Before, the spec only hoped ordinary famine and migration would notice the damage, which neither system does without an explicit owner request.
 - Kept every adapter request free of a second population debit and free of new player-facing values; the player responds through the existing Famine and Migration categories.
 - Recorded a direct-hit choice as a proposal only, because the accepted direction excludes a BOOM management layer.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, achievement icons.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `047_boom_acceptance_matrix.md`, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.
+- The line in `047_boom_source_reading_ledger.md` that records a render, tool or test as unavailable, pending or placeholder is superseded by this section.

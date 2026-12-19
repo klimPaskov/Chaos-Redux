@@ -66,3 +66,10 @@ Basis: 10 Oct 2026 spec audit under the user's planning-package brief.
 - Trimmed the acceptance scenarios to the new design (removed ledger interface and catalog-revision cases) and removed process narration from the research notes and prompts; prompts now use `.claude` skill paths and the repository policy for unavailable tools and specialists.
 - Deleted `087_military_madness_source_reading_manifest.json`, `087_military_madness_document_checks.md`, `087_military_madness_review_and_agent_assignments.md`, `087_military_madness_asset_manifest.json` and `087_military_madness_package_manifest.json`.
   They held planning-session reading evidence, historical document checks, unexecuted role assignments duplicated by the coding prompt, an asset list duplicated by Part 6, and a hash inventory with no consumer.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons are produced by the hoi4-imagegen MCP (hoi4.image_* tools) for the four report event pictures, the single spirit idea icon and the three achievement icon triplets.
+- Events are checked with HOI4 Agent Tools event renders and hoi4.script_validate, and the spec adds no scripted GUI, so no GUI renders are needed.
+- Scenario and mechanic tests replace manual playtests for the probability cases P01 to P22, lifecycle cases L01 to L21 and safety cases S01 onward in 087_military_madness_acceptance_and_probability_scenarios.md.
+- The spec adds no units, so it needs no 3D pipeline work.

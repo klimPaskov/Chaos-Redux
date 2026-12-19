@@ -166,3 +166,12 @@ No supplied source file was skipped or read only through a truncated preview. Th
 The named project subagents did not execute in this chat because the outer Codex bridge returned gateway errors. The prompt package preserves the required specialist work as explicit, context-complete tasks. The separate Windows repository, offline Paradox wiki snapshot, installed vanilla files, HOI4 MCP runtime, Meshy, Blender, and live game were unavailable in this environment. Their required checks remain implementation gates.
 
 No intentional design truncation was used. Exact state IDs, final tag tokens, raw unit values, final localisation, quotes, audio choices, and engine-specific lock mechanisms remain open because deciding them without the required local evidence would be guesswork.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, super-event picture, decision icons, idea icons, achievement icons, portraits, flags, focus icons, unit counters.
+- Character portraits follow the portrait route (`hoi4.image_portrait` for fictional subjects, the sourced-placeholder route for grounded subjects), and each flag follows `hoi4.image_flag`.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `matrices/043_acceptance_scenarios.md`, and the weighted scenarios in `matrices/043_probability_scenario_matrix.md` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The custom units use the 3D pipeline (Meshy generation, Blender assembly and export, reimport checks) with sourced audio and bespoke vanilla-green counters from the `hoi4.image_unit` family.
+- The line in `README.md` that records a render, tool or test as unavailable, pending or placeholder is superseded by this section.

@@ -131,3 +131,11 @@ Pass 2, design improvement:
 - Simplified the special-payload integration record to the states players act on.
 - Added proposed humanitarian links (migration flight from populated-state strikes, famine transport pressure from logistics strikes) as `unresolved` connections with owner-side APIs named.
 - Listed ceremonial or duplicated surfaces (incident inspection, human payload policy, separate site security) as open questions instead of silently changing accepted behaviour.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, decision icons, idea icons, achievement icons.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `032_missiles_acceptance_criteria.md`, and the weighted scenarios in `032_missiles_probability_scenario_matrix.md` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.
+- The line in `032_missiles_source_review.md` that records a render, tool or test as unavailable, pending or placeholder and the matching lines in `032_missiles_coding_prompt.md`, `032_missiles_decision_mission_prompt.md` is superseded by this section.

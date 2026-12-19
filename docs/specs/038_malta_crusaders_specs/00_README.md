@@ -119,3 +119,12 @@ Deferred to a later pass by the same decision: the custom 3D unit families with 
 
 The planning pack contains no approved fallback. Exact state IDs, exact country carrier decisions, final numerical values, final player-facing wording, final quotes, final music, final images, and final model sources remain implementation-time evidence gates. Those gates are defined precisely so they cannot be filled by guesswork.
 - 2026-10-10 spec audit: pass 2 incomplete. Parts 01 to 28 were tidied and the decision register reconciled; the unchanged files were not re-read.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, super-event picture, decision icons, idea icons, achievement icons, portraits, flags, focus icons, unit counters.
+- Character portraits follow the portrait route (`hoi4.image_portrait` for fictional subjects, the sourced-placeholder route for grounded subjects), and each flag follows `hoi4.image_flag`.
+- The event-owned scripted GUI is checked with HOI4 Agent Tools GUI renders at the supported resolutions plus script validation on every changed `.gui`, `.gfx` and script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `23_acceptance_scenarios.md`, and the weighted scenarios in `validation/probability_scenario_manifest.md` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The custom units use the 3D pipeline (Meshy generation, Blender assembly and export, reimport checks) with sourced audio and bespoke vanilla-green counters from the `hoi4.image_unit` family.
+- The line in `validation/unresolved_implementation_gates.md` that records a render, tool or test as unavailable, pending or placeholder is superseded by this section.

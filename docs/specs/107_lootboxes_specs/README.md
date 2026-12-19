@@ -60,3 +60,11 @@ Do not edit those historical records to make them resemble current findings.
 The archived review disposition reports that its planning-stage improvement review found no open addendum and recommended closing design expansion.
 That historical closure does not approve the expanded mechanics listed above and does not establish current source state.
 Parent review determines which proposals become accepted design or remain queued.
+
+## Tooling as of 19 December 2026
+
+- The four report pictures, the two decision icons, the standard category icon, the four achievement triplets and the chest, rarity and window art rows LB-SHELL-01 to 04, LB-TIER-01 to 05 and LB-UI-01 are produced with the hoi4-imagegen MCP (`hoi4.image_picture`, `hoi4.image_icon`, `hoi4.image_interface` and `hoi4.image_animation`), and the chest and reveal frame sheets follow the frame-animation route with real per-frame source art.
+- The dedicated opening window is checked with HOI4 Agent Tools scripted GUI renders at the Part 04 screen sizes and its states, and every changed script file with `hoi4.script_validate`.
+- Scenario and mechanic tests replace manual playtests for the acceptance fixtures in `06 - Achievements and Validation.md` (access and payment, opening and saving, rewards and probabilities, evolution entry, hidden influence and recovery, AI and presentation, and the achievement fixtures) and for the probability fixtures through `hoi4.probability_analyze`.
+- The spec adds no units or 3D models, so no 3D pipeline work is needed; the physical audio rows LB-AUDIO-01 to 12 follow the licensed-sound route.
+- The renderless fallback at `04 - Lootboxes Opening UI and Audio Handoff.md` line 395 is superseded by this section, because GUI renders are available.

@@ -53,3 +53,10 @@ This package defines design, balance intent, AI scenarios, evolution pacing, pre
 - The one-time activation Chaos gain falls from 15 to 25 to 5 to 10. The old band exceeded a first nuclear detonation (10) for a posture change that kills no one, while every war it encourages is already counted by the shared war, annexation, and Deaths sources. The `docs/plans/059_the_offensive_plans/` handoff still quotes the old band and should follow this spec.
 - Event Details no longer explains takeover and handback mechanics or the absence of direct bonuses; it states that the change affects governments not under player control.
 - Subagent instructions use the Claude-first wording.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, achievement icons.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `matrices/059_the_offensive_acceptance_matrix.md`, and the weighted scenarios in `matrices/059_the_offensive_ai_scenario_matrix.md` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.

@@ -25,3 +25,10 @@ The parent owns final integration and evidence review; the user owns live-game v
 
 - A settled border-war capture now requests the same bounded war-flight pressure and food assessment as a hostile wartime capture, through a migration-owned border-war entry. The shared capture adapter requires a normal war, so without this a border state could change hands with no civilian consequence.
 - The outbreak and broad-spread Chaos grants fall from 5 to 2 and 3, and the per-wave ceiling from 15 to 10. A repeatable wave of limited fights with no normal war should not outweigh a major war declaration on its opening alone; the five-capture chain keeps its 5 because it is a real conquest.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, achievement icons.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items recorded in the spec parts, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.

@@ -77,3 +77,11 @@ Basis: 10 Oct 2026 spec audit under the user's planning-package brief.
 - Proposed a finite proportional cap for the brief's extension rule; the orchestrator accepted it the same day, and Part 1 now releases a hold at compliance or after `7 + ceiling(60 × e)` days, whichever comes first, with the latest release day shown to the player.
 - Repointed owner links from `.agents/skills/` and `AGENTS.md` to `.claude/skills/` and `CLAUDE.md`, fixed the achievement-icon anchor, removed historical tool-availability narration from Parts 5 and 7, rewrote the goal prompt (3,340 characters), and made the prompts hand live-game validation to the user.
 - Reflowed the parts and prompts to one sentence per line; the seven original receipts are unchanged.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons are produced with the hoi4-imagegen MCP (hoi4.image_* tools): two report event pictures, the inspection category icon, two removal action decision icons and three achievement icons (fourteen runtime images in the asset prompt).
+- Event renders and hoi4.script_validate check the lock and release reports and the two optional actions, because Part 6 selects ordinary decision categories and no dedicated scripted GUI window.
+- Scenario and mechanic tests replace manual playtests for the M, L, H, Q, O, U, A, C, D and E scenario rows in 096_divisions_lock_part_8_validation.md and for the G1, G2 and G3 native gates in Part 7.
+- The design adds no units or models, so it needs no 3D pipeline work.
+- The statement at line 73 of 096_divisions_lock_part_6_presentation_achievements.md that no art was generated or visually approved is superseded by this section.

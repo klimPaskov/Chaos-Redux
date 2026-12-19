@@ -95,3 +95,10 @@ Basis: 10 Oct 2026 spec audit under the user's planning-package brief.
 - Replaced Codex-specific spawning and `AGENTS.md` instructions in the prompts with `chaos-redux-subagents` routing and `.claude/skills/` paths; agents no longer run live tests; removed repeated planning-environment disclaimers from the parts.
 - Reflowed the design files and prompts to one sentence per line.
 - Part 15 links the Event 097 Collaboration contract for collaboration governments in the two spheres.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons are produced by the hoi4-imagegen MCP (hoi4.image_* tools) for these families: event picture (six report scenes), news picture (three), super-event picture (Two Crowns, One World), decision icon, idea icon, focus icon and achievement icon; Part 16 adds no portraits, flags or counters.
+- The spec has no scripted GUI, so events and decisions are checked with HOI4 Agent Tools event renders and hoi4.script_validate.
+- Scenario and mechanic tests replace manual playtests for the scenario matrix in Part 13, the lifecycle and acceptance cases in Part 18 and the synthetic suite in 093_treaty_of_tordesillas_restoration_validation_tests.py.
+- The spec needs no 3D pipeline work because Part 16 excludes 3D models and skeletal animation.

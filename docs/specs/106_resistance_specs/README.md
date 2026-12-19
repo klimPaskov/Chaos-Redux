@@ -65,3 +65,10 @@ The parent and the three provided specialist roles fully processed all supplied 
 Repository research was targeted and pinned. It found legacy 095 behavior and several missing 106 shared mappings. The exact zero-resistance adapter, full-map same-tick coverage, native uprising behavior, movement resolution, continuity hooks, 095 force adapter, and final runtime assets still require implementation evidence.
 
 No HOI4 MCP, installed-game, save, or multiplayer test was run in this planning task. The numerical fixtures verify the specified mathematics, and the reviews verify the planning package. They do not replace those later proofs.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons are produced by the hoi4-imagegen MCP (hoi4.image_* tools) for the single report event picture and the two achievement icon triplets (six states).
+- Events are checked with HOI4 Agent Tools event renders and hoi4.script_validate, and the native occupation screen is the only surface, so no scripted GUI renders are needed.
+- Scenario and mechanic tests replace manual playtests for the A, E, V, R, H, S, I, C, T, L, U and P scenario groups in 106_resistance_spec_part_6_acceptance.md and the fixtures in 106_resistance_design_fixtures.json.
+- The spec adds no units, so it needs no 3D pipeline work.

@@ -68,3 +68,11 @@ The included evidence is about what was actually read and checked. No HOI4 MCP t
 The current brief identifies this event as 111 and its former catalog identity as 116. The 24 October 2026 user authorization resolved the catalog identity migration; the shared registry records the current map. Historical exports and evidence retain their observed row labels unchanged.
 
 The editable catalog is `docs/spreadsheets/chaos_redux_events_catalog.xlsx`. CSV files are export-only. The connected repository fetch exposed only a Git LFS pointer for the workbook, so no live workbook cells, formulas, validation or status were inspected or changed. This specification retains the brief's To Be Reworked status and unassigned cluster.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons are produced with the hoi4-imagegen MCP (hoi4.image_* tools): event and news pictures, nine super-event pictures, decision and category icons, focus and idea icons, twenty achievement icons, portraits through the portrait route, six formable flags with sacred variants and unit counters (Part 7 section 5 register).
+- The compact conquest state-puzzle panel and the animated portrait overlay are checked with HOI4 Agent Tools GUI renders at the resolutions in Part 7 section 3, and events and decisions with hoi4.script_validate.
+- Scenario and mechanic tests replace manual playtests for the concrete validation scenarios and delivery gates in 111_this_is_sparta_spec_part_8_implementation_and_ai.md sections 8 and 9, including the Laconia state split and missing-map cases.
+- The baseline and mythic military families use the 3D pipeline for models, skeletal actions, sourced unit sound and counters (Part 7 section 6).
+- The statement at line 64 of this file that no HOI4 MCP tool, native viewer, art generation, Meshy task or Blender operation was performed, and the matching line 48 of 111_this_is_sparta_package_validation.md, are superseded by this section.

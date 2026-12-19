@@ -113,3 +113,11 @@ The package intentionally excludes the supplied source archive, private configur
 - Event-specific Chaos is rescaled: the new front gives +5, +8, +10, or +15 by tier (was +10 to +30) and the territorial milestones +2, +2, and +5, for a maximum of 14 at baseline and 24 at tier III (was 30 and 50). The old values made a landing on an existing war worth up to three first nuclear detonations, while the shared war, occupation, and Deaths sources already count its consequences.
 - The shared-systems section states that the landing is a wartime hostile capture, so war flight and food assessment happen through the existing adapter and the American response is the ordinary Evacuate Civilians decision.
 - Subagent instructions use the Claude-first wording.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, super-event picture, decision icons, achievement icons.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `reference/074_acceptance_matrix.md`, and the weighted scenarios in `reference/074_capability_and_probability_gates.md` are run through the HOI4 probability analyzer, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.
+- The line in `reference/074_capability_and_probability_gates.md` that records a render, tool or test as unavailable, pending or placeholder is superseded by this section.

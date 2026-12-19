@@ -111,3 +111,11 @@ No arbitrary new scenario ID or direct CSV-only edit is supplied here.
 
 - Reviewed against the current shared systems. The design already keeps one Readiness summary based on the weakest required component, bounded one-time Chaos milestones with matching containment reversals, and real stock transfers instead of granted armies, so no design change was needed.
 - The note about the missing review archive is shortened. Subagent instructions use the Claude-first wording.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons come from the hoi4-imagegen MCP, which plans, generates, processes, validates, previews, reviews and installs each asset by family: event picture, news picture, super-event picture, decision icons, idea icons, achievement icons, portraits, flags, focus icons.
+- Character portraits follow the portrait route (`hoi4.image_portrait` for fictional subjects, the sourced-placeholder route for grounded subjects), and each flag follows `hoi4.image_flag`.
+- Events and the ordinary decision surface are checked with HOI4 Agent Tools event and GUI renders plus script validation on every changed script file.
+- Scenario and mechanic tests replace manual playtests for the acceptance items in `playtesting/075_tannu_what_spec_part_21_play_scenarios.md`, covering firing and targeting, evolution transitions, AI choices, Chaos and cluster registration, and cleanup.
+- The spec has no custom units, so the 3D pipeline and unit counters are not used.

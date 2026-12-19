@@ -86,3 +86,10 @@ Basis: 10 Oct 2026 spec audit under the user's planning-package brief.
 - Added validation scenarios V098-V101 and renamed the recovery decision icon to reconstruction.
 - Replaced the twenty per-role assignment files and their status JSON with a single specialist execution map table that keeps each role's Event 095 checks; deleted the skills application matrix, parent consistency review, package-integrity report and results, and the archive-dependent `validate_package.py`, which were historical process evidence with no remaining consumer; regenerated the package manifest.
 - Replaced `AGENTS.md`, `collaboration.spawn_agent` and `fork_turns` instructions in the prompts with `CLAUDE.md`, `.claude/skills/` and `chaos-redux-subagents` routing; agents no longer run live tests, and mandatory-tool gates follow the repository retry rules; the goal prompt is 3,868 characters.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons are produced by the hoi4-imagegen MCP (hoi4.image_* tools) for these families: event picture (six reports), news picture (three), super-event picture (the liberation cascade), decision icon, idea icon, focus icon, achievement icon (six triplets), flag and portrait for activated claimant countries.
+- The spec has no scripted GUI, so events, decisions and missions are checked with HOI4 Agent Tools event renders and hoi4.script_validate.
+- Scenario and mechanic tests replace manual playtests for the 101 scenarios in 095_occupation_revolt_validation_scenarios.md and the acceptance cases in Part 14.
+- The spec needs no 3D pipeline work because it reuses existing national units and adds no new models or counters.

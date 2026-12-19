@@ -65,3 +65,10 @@ The imported ZIP supplied the `116_warlords_specs/` tree. The README records a c
 All 132 supplied text instances, representing 90 distinct complete versions and 2,594,283 representative raw bytes, were fully read by the named team before specification writing. In addition, 42 selected available repository references totaling 1,537,768 raw bytes were fully read at the recorded pinned revision. Recovered clipping and missing external supporting references are documented. This is a team full-read claim, not a claim that the root alone read every byte or that every transitive reference and historical book was read.
 
 No HOI4 runtime or game session was used. The source package was presented as ready for design review. Current parent review is still required before any design is accepted or implementation is authorized. It is not a declaration that the event is playable or ready for a catalog completion status.
+
+## Tooling as of 19 December 2026
+
+- Pictures and icons are produced by the hoi4-imagegen MCP (hoi4.image_* tools) for these families: event picture, news picture, super-event picture, decision icon, idea icon, focus icon, achievement icon (ten), flag for new warlord identities and portrait through the portrait route.
+- The spec has no scripted GUI, so events, decisions and the Command Cohesion surfaces are checked with HOI4 Agent Tools event renders and hoi4.script_validate.
+- Scenario and mechanic tests replace manual playtests for the four scenario profiles in Part 14, the Part 17 acceptance matrix and the twelve sequences in implementation/116_warlords_adversarial_acceptance.md.
+- The spec needs no 3D pipeline work because Part 15 excludes new sub-units, equipment and models.
