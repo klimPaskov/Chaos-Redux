@@ -2,6 +2,17 @@
 
 Status: working plan of the release lead, set 19 December 2026 from the maintainer's brief (release 1 January 2027, phase one repair on 19-20 December, 10 events a day from 20 December evening, trailer built 30 December). Disposition: `accepted and queued` for phase one and the batch order; full depth for all 88 is the maintainer's decision D-392.
 
+## Tool versions
+
+| Tool | Version | Updated |
+|---|---|---|
+| Agentic HOI4 Modding kit (skills, 3D checks, wiki, shared tools) | kit main 64041a6; shared tools from the pinned kit after the refresh | 19 Dec (3d68119378); shared tools 20 Dec morning |
+| HOI4 Agent Tools | 4.22.3, all profiles; 4.23.0 on 20 Dec | 20 Dec morning, `.mcp.json` path |
+| hoi4-imagegen | 0.3.6; 1.0.0 on 20 Dec | 20 Dec morning: release asset checked against its published SHA-256, config change committed alone, one test picture through the art queue |
+| HOI4 game (Windows and WSL) | 1.20.3 | none |
+
+The 20 Dec morning step is one "tools up to date" step by L0, before any lane makes a picture.
+
 ## Arithmetic
 
 | Item | Count | Basis |
