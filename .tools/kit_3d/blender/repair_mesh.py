@@ -12,11 +12,28 @@ Repairs, each optional and run in this order:
   from one side.
 - `bridges`: delete the faces that fuse body parts that move apart (an edge whose two vertices
   follow bones `hops` or more parent steps apart, with neither blending the other's bone, and
-  whose two sides come apart once the faces are gone), then close each opened loop on both sides.
+  whose two sides come apart once the faces are gone), then close each opened loop on both sides. A side smaller than
+  `SPECK_SHARE` of the vertices is a mis-weighted speck, not a part: it takes the weights across its bridge and is not cut.
   Skinning tears such faces into spikes and webs in every clip. A bridge inside one continuous
   skin (the two sides still connect through the rest of the mesh) is kept and reported as a
   weight seam: it needs blended weights, not a cut.
 - `holes`: close open loops of at most `max_hole_edges` edges.
+- `weights`: blend existing weights across each weight seam and each leg seam named in
+  `leg_seam_pairs` (bone pairs found by `lib/pdx_motion.seam_edges`), then keep four influences.
+- `normals`: runs last, after `winding` and `holes`. A stored corner normal that points against its own
+  face (winding flipped the face, the stored normal did not follow) takes the normal of its vertex on the
+  welded copy, the angle-weighted average of the faces that share it, so split UV-seam corners agree.
+  Where that average leans more than `LEAN_DEGREES` from the face (a hard edge, a box corner) the corner
+  takes the face's own normal instead, so the repair never makes a corner STATIC-SHADING counts.
+  Every other corner keeps its imported normal. Bones, weights, UVs and animations are not touched.
+
+A cap takes its winding from the old faces next to it, and old faces are never turned by `holes`: only
+`winding` turns them. A part that cannot be wound one way (the winding repair leaves it as it was) kept
+its faces, but recalculating the whole part around a cap turned some of them and left their stored
+normals pointing backwards (the ZIN Guild Workshop, 0.75 % of its surface, 2026-11-24).
+
+A `Collision` shape (a static model's selection box) is never repaired: it is only made smooth, so it exports its
+8 corners again as vanilla's boxes do.
 
 Every cap vertex is an existing boundary vertex, so caps inherit their neighbours' weights and no
 new weight is invented. Imported corner normals are kept, and cap corners take the cap's face normal.
@@ -24,6 +41,7 @@ A JSON report lists what changed.
 """
 
 import json
+import math
 import sys
 from pathlib import Path
 
@@ -141,6 +159,24 @@ def bridge_edges(bm, weights):
     return found
 
 
+def leg_seam_edges(bm, weights, pairs):
+    """Edges between two legs' bones named in `pairs` whose vertices do not blend each other's bone."""
+
+    wanted = {frozenset(pair) for pair in pairs}
+    found = []
+    for edge in bm.edges:
+        a, b = (weights[v.index] for v in edge.verts)
+        if not a or not b:
+            continue
+        bone_a, bone_b = max(a, key=a.get), max(b, key=b.get)
+        if frozenset((bone_a, bone_b)) not in wanted:
+            continue
+        if max(b.get(bone_a, 0.0), a.get(bone_b, 0.0)) >= 0.1:
+            continue
+        found.append(edge)
+    return found
+
+
 def winding_conflicts(bm):
     """Manifold edges whose two faces walk them the same way: each shows a flipped face."""
 
@@ -164,6 +200,73 @@ def bridge_pairs(edges, weights):
         key = "-".join(sorted(dominant(weights, v) for v in edge.verts))
         pairs[key] = pairs.get(key, 0) + 1
     return pairs
+
+
+# A side of a fusion with fewer than this share of the mesh's vertices (and at least SPECK_MIN of them) is no body part: it is a speck the rig
+# weighted to a far bone, and cutting it off leaves it floating. The Tripo dragon's run 3 kept one triangle by a forefoot, weighted to the neck,
+# that the cut left 2.3% of the height off the body (UNIT-LOOSE-PART, vanilla's parts stay within 2.0%). A Tripo light horse's tail strand
+# lay against its left hock (76 vertices, 0.6% of the mesh): cut off and left on the tail's last bone it swung 15% of the height off the
+# body in the death; bound to the leg it rests on it is hair lying against the hock. A real part the cut is for (an arm pressed into the
+# hips) is several percent of the mesh.
+SPECK_SHARE = 0.01
+SPECK_MIN = 8
+
+
+def _cut_components(bm, bridge_faces):
+    """Union-find over the faces that are not bridge faces: (find, vertex count per root)."""
+
+    parent = {}
+
+    def find(v):
+        parent.setdefault(v, v)
+        while parent[v] is not v:
+            parent[v] = parent[parent[v]]
+            v = parent[v]
+        return v
+
+    for face in bm.faces:
+        if face in bridge_faces:
+            continue
+        verts = list(face.verts)
+        for other in verts[1:]:
+            ra, rb = find(verts[0]), find(other)
+            if ra is not rb:
+                parent[ra] = rb
+    sizes = {}
+    for v in bm.verts:
+        root = find(v)
+        sizes[root] = sizes.get(root, 0) + 1
+    return find, sizes
+
+
+def rebind_specks(obj, bm, bridges):
+    """Give each speck a bridge would cut off (`SPECK_SHARE`) the weights of the vertex across its bridge, so it moves with the part it
+    rests on instead of being cut loose. Returns the number of vertices rebound."""
+
+    bridge_faces = {f for e in bridges for f in e.link_faces}
+    find, sizes = _cut_components(bm, bridge_faces)
+    limit = max(SPECK_MIN, SPECK_SHARE * len(bm.verts))
+    layer = bm.verts.layers.deform.verify()
+    across = {}
+    for edge in bridges:
+        a, b = edge.verts
+        ra, rb = find(a), find(b)
+        if ra is rb:
+            continue
+        for outer, root, other in ((b, ra, rb), (a, rb, ra)):
+            if sizes[root] < limit <= sizes[other]:
+                across.setdefault(root, outer)
+    rebound = 0
+    for root, outer in across.items():
+        source = dict(outer[layer].items())
+        for v in bm.verts:
+            if find(v) is root:
+                deform = v[layer]
+                deform.clear()
+                for group, weight in source.items():
+                    deform[group] = weight
+                rebound += 1
+    return rebound
 
 
 def split_fusions(bm, bridges, weights):
@@ -224,23 +327,50 @@ def cap_loops(bm, edges, max_edges):
     return len(faces)
 
 
+def runs_forward(face, edge):
+    """Whether `face` walks `edge` from its first vertex to its second."""
+
+    for loop in face.loops:
+        if loop.edge is edge:
+            return loop.vert is edge.verts[0]
+    return False
+
+
 def orient_caps(bm, caps):
-    """Make every part that received a cap consistently wound and outward again.
+    """Wind every cap the way the old faces next to it run, without turning any old face.
 
-    Only the connected parts that hold a cap are recalculated; each was consistent before the cut,
-    so its old faces keep their direction and the caps follow them."""
+    Two faces that share an edge are wound alike when they walk it in opposite directions. Caps that
+    touch an old face follow it, the caps of a fan follow those, and a cap group that touches no old
+    face is wound outward on its own."""
 
+    caps = set(caps)
     if not caps:
         return
-    part, frontier = set(caps), list(caps)
+    oriented, frontier = set(), []
+    for face in caps:
+        for edge in face.edges:
+            old = [other for other in edge.link_faces if other not in caps]
+            if len(edge.link_faces) == 2 and len(old) == 1:
+                if runs_forward(face, edge) == runs_forward(old[0], edge):
+                    face.normal_flip()
+                oriented.add(face)
+                frontier.append(face)
+                break
     while frontier:
         face = frontier.pop()
         for edge in face.edges:
+            if len(edge.link_faces) != 2:
+                continue
             for other in edge.link_faces:
-                if other not in part:
-                    part.add(other)
+                if other in caps and other not in oriented:
+                    if runs_forward(other, edge) == runs_forward(face, edge):
+                        other.normal_flip()
+                    oriented.add(other)
                     frontier.append(other)
-    bmesh.ops.recalc_face_normals(bm, faces=list(part))
+    rest = [face for face in caps if face not in oriented]
+    if rest:
+        bmesh.ops.recalc_face_normals(bm, faces=rest)
+    bm.normal_update()
 
 
 def boundary_loops(edges):
@@ -286,8 +416,27 @@ def _split_at_repeats(ring):
     return [simple for simple in out if len(simple) >= 3]
 
 
+def is_collision(obj):
+    """A static model's selection box: the game's `Collision` shader (io_pdx_mesh keeps it on the material)."""
+
+    return "collision" in obj.name.lower() or any(slot.material and str(slot.material.get("shader", "")).lower() == "collision" for slot in obj.material_slots)
+
+
+LEAN_DEGREES = 45.0  # STATIC-SHADING's limit (lib/static_kinds.SHADING_LEAN_DEGREES)
+LEAN_COS = math.cos(math.radians(LEAN_DEGREES))
+
 for obj in [o for o in scene.objects if o.type == "MESH"]:
     entry = {"triangles_before": len(obj.data.polygons)}
+    if is_collision(obj):
+        # io_pdx_mesh imports every face sharp, and a sharp box exports one vertex a corner of each face (24).
+        # Smooth with no custom normals it exports its 8 corners again, as vanilla's selection boxes have.
+        if "sharp_face" in obj.data.attributes:
+            obj.data.attributes.remove(obj.data.attributes["sharp_face"])
+        if "custom_normal" in obj.data.attributes:  # Blender 4.1 and later keep custom normals as this attribute
+            obj.data.attributes.remove(obj.data.attributes["custom_normal"])
+        entry["kept_as_imported"] = "collision shape"
+        report["objects"][obj.name] = entry
+        continue
     # io_pdx_mesh imports every face as sharp, so corner normals read back as flat face normals and
     # the exporter splits every corner: the unit would shade faceted. Clear the flag so the imported
     # smooth normals apply, then keep each corner's normal through the edits.
@@ -328,6 +477,10 @@ for obj in [o for o in scene.objects if o.type == "MESH"]:
         bm.verts.ensure_lookup_table()
         weights = weights_of(obj, bm)
         bridges = bridge_edges(bm, weights)
+        entry["speck_vertices_rebound"] = rebind_specks(obj, bm, bridges)
+        if entry["speck_vertices_rebound"]:
+            weights = weights_of(obj, bm)
+            bridges = bridge_edges(bm, weights)
         fused, seams = split_fusions(bm, bridges, weights)
         faces = list({f for e in fused for f in e.link_faces})
         pairs = bridge_pairs(fused, weights)
@@ -349,8 +502,21 @@ for obj in [o for o in scene.objects if o.type == "MESH"]:
         bm.verts.ensure_lookup_table()
         weights = weights_of(obj, bm)
         _fused, seams = split_fusions(bm, bridge_edges(bm, weights), weights)
-        entry["seam_vertices_blended"] = blend_seams(obj, bm, seams, request["seam_rings"], request["seam_passes"])
+        legs = leg_seam_edges(bm, weights, request.get("leg_seam_pairs") or [])
+        entry["leg_seam_edges"] = len(legs)
+        entry["seam_vertices_blended"] = blend_seams(obj, bm, seams + legs, request["seam_rings"], request["seam_passes"])
         entry["influences_limited"] = limit_influences(obj, bm, 4)
+    if "normals" in repairs:
+        bm.normal_update()
+        replaced = 0
+        for face in bm.faces:
+            for loop in face.loops:
+                stored = loop[kept]
+                if stored.length >= 0.5 and stored.dot(face.normal) < 0:
+                    vertex_normal = loop.vert.normal.copy()
+                    loop[kept] = vertex_normal if vertex_normal.dot(face.normal) > LEAN_COS else face.normal.copy()
+                    replaced += 1
+        entry["normal_corners_recalculated"] = replaced
     open_edges = [e for e in bm.edges if e.is_boundary]
     entry["open_edges_after"] = len(open_edges)
     entry["open_junctions_after"] = sum(1 for v in {v for e in open_edges for v in e.verts} if sum(1 for e in v.link_edges if e.is_boundary) > 2)

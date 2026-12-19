@@ -1,11 +1,11 @@
 ---
 name: hoi4-investigate
-description: Use for any HOI4 mod bug, regression, crash the user describes, or "it worked before", before any fix, and when checking a "done" or "checks pass" report. Static root-cause protocol from source, vanilla and documentation, with log reading only when a log is already supplied.
+description: Use before fixing any HOI4 mod bug, regression or crash, and to check a "done" report, with a static root-cause protocol from source, vanilla and documentation.
 ---
 
 # HOI4 Investigate
 
-Find the real cause of a defect from source before changing anything. This skill is static: it reads the mod, vanilla, the game's documentation and the reference tools, and it never launches the game. Live testing stays with `hoi4-live-playtest` and `hoi4-debug-playtest`, which run only when the user names them.
+Find the real cause of a defect from source before changing anything. This skill is static: it reads the mod, vanilla, the game's documentation and the reference tools, and it never launches the game. Live testing stays with `hoi4-live-playtest`, which runs as the recorded in-game testing answer says, and `hoi4-debug-playtest`, which runs only when the user names it.
 
 Evidence tags: `[game-tested 1.19.3]` (observed in the running game), `[vanilla-confirmed 1.19.3]` (the installed vanilla script shows it), `[docs]` (the game's own documentation states it) and `[unverified]` (plausible, not confirmed).
 
@@ -35,10 +35,10 @@ Each rung proves more than the one below it. Report the highest rung you reached
 2. A static check or validator passes.
 3. You re-read the changed source and traced the identifier through every file that reads it.
 4. Vanilla precedent, the game's documentation or the reference tools confirm the mechanism.
-5. A game log the user supplied is clean for the mod's own identifiers.
+5. A game log the user supplied, or one from an in-game test the recorded answer ran, is clean for the mod's own identifiers.
 6. The user observed the behaviour in game.
 
-Static work normally ends at rung 4. Never ask for rungs 5 and 6: the project instructions forbid asking for logs or in-game testing. Use them when the user supplies them.
+Static work normally ends at rung 4. Never ask the user for rungs 5 and 6: the project instructions forbid asking for logs or for in-game testing beyond the recorded answer. Use them when the user supplies them, or reach rung 5 through `hoi4-live-playtest` when the recorded in-game testing answer runs a test.
 
 ## 4. Red flags in a fix
 
@@ -53,7 +53,7 @@ Static work normally ends at rung 4. Never ask for rungs 5 and 6: the project in
 
 ## 6. When a log is already supplied
 
-Never ask for logs and never search the user's folders for them. When the user supplies a log or a crash folder, read it in this order, and use `hoi4.error_log` for the error log:
+Never ask for logs and never search the user's folders for them. When the user supplies a log or a crash folder, read it in this order, and use `hoi4.error_log` for the error log and `hoi4.explain_error` (`line`, or up to 10 `lines`) for a line you cannot place: it names the rule the line breaks, the file and line, the fix and the closest documented command names, from a catalogue, not from the game:
 
 1. The last lines of `logs/game.log`: the in-game date and subsystem the game reached. Its start-date line shows which start actually ran, which can differ from the one the mod intends. [unverified] (observed in game output)
 2. For a crash to desktop, `exception.txt` in the crash folder under `crashes/`. An access violation (`C0000005`) is an engine fault that `error.log` does not show, so look at what the engine was loading at that date before reading event text. The crash folder, `crashes/hoi4_<date>_<time>/`, also holds `meta.yml` and `minidump.dmp`; there is no `exceptions.log`. [unverified] (observed in game output)

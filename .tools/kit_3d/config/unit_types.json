@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "note": "What each kind of land unit needs: its profile, rig route, HOI4 animation roles, the Meshy library clips for each role, the entity states that play them, and the bones an entity attaches to. A job names one type with `unit_type`. Library clips are [action_id, key] pairs read from meshy_list_animations on 2026-11-05; the runner looks the ids up again (free) and refuses a clip whose key changed. `_inplace` clips have no root motion, so the unit does not slide.",
+  "note": "What each kind of land unit needs: its profile, rig route, HOI4 animation roles, the Meshy library clips for each role, the entity states that play them, and the bones an entity attaches to. A job names one type with `unit_type`. Library clips are [action_id, key] pairs read from meshy_list_animations on 2026-11-05; the runner looks the ids up again (free) and refuses a clip whose key changed. `_inplace` clips have no root motion, so the unit does not slide. `body` names the type's body preset in body_presets.json, which measure_body.py checks against the measured generation (`null` for a vehicle: it has no preset and goes the live Blender route). `calibration_group` picks the vanilla limits check_unit_files.py judges the type against (`organic` when absent).",
   "engine_limits": {
     "max_bones_per_skinned_mesh": 50,
     "max_influences_per_vertex": 4,
@@ -19,6 +19,7 @@
   "types": {
     "infantry_melee": {
       "description": "Foot soldier with a sword, axe or mace",
+      "body": "humanoid",
       "profile": "humanoid_unit",
       "rig": "meshy_humanoid",
       "entity_template": "infantry",
@@ -103,8 +104,96 @@
         }
       }
     },
+    "infantry_unarmed": {
+      "description": "Unarmed foot soldier of human size: a zombie or undead soldier, a civilian or a militia fighter with empty hands. Also an unarmed winged humanoid such as a bat-winged demon or devil, with anatomy wings true and tripo.chains wings. Set anatomy weapon-free and give the job no tripo.weapon",
+      "body": "humanoid",
+      "profile": "humanoid_unit",
+      "rig": "meshy_humanoid",
+      "entity_template": "infantry",
+      "roles": {
+        "idle": {
+          "meshy": [
+            [
+              0,
+              "Idle"
+            ],
+            [
+              338,
+              "Short_Breathe_and_Look_Around"
+            ]
+          ],
+          "loop": true
+        },
+        "move": {
+          "meshy": [
+            [
+              650,
+              "Mummy_Stagger_inplace"
+            ],
+            [
+              613,
+              "Casual_Walk_inplace"
+            ]
+          ],
+          "loop": true
+        },
+        "attack": {
+          "meshy": [
+            [
+              214,
+              "Punch_Forward_with_Both_Fists"
+            ],
+            [
+              198,
+              "Punch_Combo"
+            ]
+          ],
+          "loop": false
+        },
+        "defend": {
+          "meshy": [
+            [
+              386,
+              "Zombie_Scream"
+            ],
+            [
+              138,
+              "Block1"
+            ]
+          ],
+          "loop": true
+        },
+        "retreat": {
+          "meshy": [
+            [
+              637,
+              "Injured_Walk_inplace"
+            ],
+            [
+              645,
+              "Limping_Walk_inplace"
+            ]
+          ],
+          "loop": true
+        },
+        "death": {
+          "meshy": [
+            [
+              187,
+              "Knock_Down"
+            ],
+            [
+              8,
+              "Dead"
+            ]
+          ],
+          "loop": false
+        }
+      }
+    },
     "spearman": {
       "description": "Foot soldier with a spear or pike",
+      "body": "humanoid",
       "profile": "humanoid_unit",
       "rig": "meshy_humanoid",
       "entity_template": "infantry",
@@ -191,6 +280,7 @@
     },
     "archer": {
       "description": "Foot archer or bowman; the bow is part of the body or a separate attachment",
+      "body": "humanoid",
       "profile": "humanoid_unit",
       "rig": "meshy_humanoid",
       "entity_template": "infantry",
@@ -277,6 +367,7 @@
     },
     "heavy_brute": {
       "description": "Large humanoid with a club, hammer or great axe: giants, trolls, ogres",
+      "body": "large_biped",
       "profile": "humanoid_unit",
       "rig": "meshy_humanoid",
       "entity_template": "infantry",
@@ -363,13 +454,10 @@
     },
     "beast_biped": {
       "description": "Unarmed beast that walks upright and fights with its fists or claws: yeti, ghouls",
+      "body": "large_biped",
       "profile": "humanoid_unit",
       "rig": "meshy_humanoid",
       "entity_template": "infantry",
-      "validation_overrides": {
-        "max_boundary_edges": 980
-      },
-      "validation_calibration": "max_boundary_edges measured 895 on the ZIN yeti (Meshy remesh reduced from 51,341 to 21,000 triangles in Blender 5.2.2): one connected part, no non-manifold edges, 214 small loops of at most 16 edges in the fur. Limit 980 is the measurement plus about 9 percent. Other humanoid types keep the profile's 700",
       "roles": {
         "idle": {
           "meshy": [
@@ -453,13 +541,10 @@
     },
     "tree_creature": {
       "description": "Slow walking tree or wood spirit with branch arms: ents",
+      "body": "large_biped",
       "profile": "humanoid_unit",
       "rig": "meshy_humanoid",
       "entity_template": "infantry",
-      "validation_overrides": {
-        "max_boundary_edges": 1250
-      },
-      "validation_calibration": "max_boundary_edges measured 1144 on the ZIN ent (Meshy remesh reduced from 51,981 to 21,000 triangles in Blender 5.2.2): one connected part, no non-manifold edges, 253 small loops of at most 14 edges between bark plates and in the leaf crown. Limit 1250 is the measurement plus about 9 percent. Other humanoid types keep the profile's 700",
       "roles": {
         "idle": {
           "meshy": [
@@ -543,6 +628,7 @@
     },
     "rider": {
       "description": "The rider of a mounted unit. Meshy rigs the standing body; Blender seats it: the legs take a riding pose and the upper body plays the clip, so the attack is a swing from the saddle",
+      "body": "humanoid",
       "profile": "humanoid_unit",
       "rig": "meshy_humanoid",
       "entity_template": "rider",
@@ -619,6 +705,7 @@
     },
     "mounted_archer": {
       "description": "The rider of a horse archer unit",
+      "body": "humanoid",
       "profile": "humanoid_unit",
       "rig": "meshy_humanoid",
       "entity_template": "rider",
@@ -686,6 +773,7 @@
     },
     "mount": {
       "description": "Four-legged riding animal: horse, warhorse, camel, dead horse. Blender rigs it (Meshy rigs bipeds only) with a Saddle_Node bone the rider attaches to",
+      "body": "quadruped",
       "profile": "nonhumanoid_creature",
       "rig": "blender_quadruped",
       "entity_template": "mount",
@@ -702,11 +790,11 @@
           "loop": true
         },
         "attack": {
-          "blender": "quadruped_charge",
+          "blender": "quadruped_rear",
           "loop": false
         },
         "defend": {
-          "blender": "quadruped_rear",
+          "blender": "quadruped_brace",
           "loop": false
         },
         "retreat": {
@@ -719,8 +807,43 @@
         }
       }
     },
+    "vehicle": {
+      "description": "Tank, armoured car or other wheeled or tracked land unit. Meshy rigs bipeds only, so a vehicle goes the live Blender route: rig and animate it in Blender (wheels, tracks, turret, recoil, rock) and check it against vanilla's vehicle group",
+      "body": null,
+      "calibration_group": "vehicle",
+      "profile": "nonhumanoid_creature",
+      "rig": "blender_live",
+      "entity_template": "infantry",
+      "roles": {
+        "idle": {
+          "blender": "vehicle_idle",
+          "loop": true
+        },
+        "move": {
+          "blender": "vehicle_drive",
+          "loop": true
+        },
+        "attack": {
+          "blender": "vehicle_fire",
+          "loop": false
+        },
+        "defend": {
+          "blender": "vehicle_brace",
+          "loop": true
+        },
+        "retreat": {
+          "blender": "vehicle_reverse",
+          "loop": true
+        },
+        "death": {
+          "blender": "vehicle_wreck",
+          "loop": false
+        }
+      }
+    },
     "quadruped_beast": {
       "description": "Four-legged creature without a rider: wolves, war beasts, elephants",
+      "body": "quadruped",
       "profile": "nonhumanoid_creature",
       "rig": "blender_quadruped",
       "entity_template": "infantry",
@@ -747,6 +870,40 @@
         },
         "death": {
           "blender": "quadruped_collapse",
+          "loop": false
+        }
+      }
+    },
+    "winged_quadruped": {
+      "description": "Four-legged creature with two membrane wings and no rider: dragons, wyverns on four legs, griffins. The kit's quadruped rig plus wing chains found by rule (adapter/quadruped_wings.py). Sized by its length against vanilla's longest land unit (lib/mount_size.py)",
+      "body": "winged_quadruped",
+      "profile": "nonhumanoid_creature",
+      "rig": "blender_quadruped",
+      "entity_template": "infantry",
+      "wings": true,
+      "roles": {
+        "idle": {
+          "blender": "winged_idle",
+          "loop": true
+        },
+        "move": {
+          "blender": "winged_walk",
+          "loop": true
+        },
+        "attack": {
+          "blender": "winged_rear",
+          "loop": false
+        },
+        "defend": {
+          "blender": "winged_guard",
+          "loop": false
+        },
+        "retreat": {
+          "blender": "winged_flee",
+          "loop": true
+        },
+        "death": {
+          "blender": "winged_collapse",
           "loop": false
         }
       }
