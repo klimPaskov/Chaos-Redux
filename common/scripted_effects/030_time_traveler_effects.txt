@@ -448,7 +448,7 @@ time_traveler_install_character = {
 		time_traveler_visitor = { set_nationality = event_target:time_traveler_new_home }
 	}
 	if = {
-		limit = { NOT = { has_idea = time_traveler_visitor_advisor } }
+		limit = { NOT = { time_traveler_visitor = { is_hired_as_advisor = yes } } }
 		meta_effect = {
 			text = {
 				add_advisor_role = {
@@ -471,7 +471,10 @@ time_traveler_install_character = {
 # COUNTRY (the former custodian). Removes the traveler from this roster.
 time_traveler_release_character = {
 	if = {
-		limit = { has_idea = time_traveler_visitor_advisor }
+		limit = {
+			has_character = time_traveler_visitor
+			time_traveler_visitor = { is_hired_as_advisor = yes }
+		}
 		deactivate_advisor = time_traveler_visitor_advisor
 	}
 	if = {
