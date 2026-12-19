@@ -7,7 +7,7 @@ The event adds no parallel release path, ledger or peace path.
 
 | Owner | Relationship | Rule |
 | --- | --- | --- |
-| E138-S182 [derived] Liberation Release Coordinator | Owns host survival and reservations for releases | Compact and plebiscite transfers read the coordinator's reservations and never move a reserved state. Whether they may also use the shared host reservation effect, which was written for releases, is `open` and the stated fallback is an event-owned host-survival check with the same protection order |
+| E138-S182 [derived] Liberation Release Coordinator | Owns host survival and reservations for releases | Compact and plebiscite transfers read the coordinator's reservations and never move a reserved state. They do not use the shared host reservation effect, which was written for releases, and use an event-owned host-survival check with the same protection order, as the README records under Technical decisions |
 | E138-S183 [derived] Event 006 Independence Wave | Reserves states for country packages and formables | A state in a package or formable reservation cannot be transferred by a Compact or plebiscite until the reservation ends. The Republic's claim on it stays |
 | E138-S184 [derived] Event 005 Soviet Collapse | Reserves republic footprints | Same rule as Event 006 |
 | E138-S185 [derived] Formable state puzzles | Hold state lists for formable nations | A transferred state that sits in a puzzle manifest changes who can complete that formable and is accepted as ordinary play. The implementation lists the affected manifests in the handoff |

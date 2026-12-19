@@ -23,7 +23,7 @@ It owns no release primitive, no country package and no peace logic.
 - E144-S147 [derived] The coordinator receives a new owner value and a new origin value for Event 144 and a mode for in-place mass release. The change is made inside the coordinator's own constants and effects, never in Event 144's files.
 - E144-S148 [derived] An in-place plan writes country rows for each declarer and its overlord and writes no state, host-survival or capital rows, because no territory or capital moves.
 - E144-S149 [derived] The compatibility proof is that the in-place mode shares the plan lifecycle, lock, validation and cleanup of the existing modes and that a joint plan with Event 006 keeps its own host-survival rows. The cases are in the acceptance matrix.
-- E144-S150 [derived] The existing joint dispatcher serves two participants. Whether it becomes a three-participant dispatcher or Event 144 requests Event 006 through a second plan is `open`. The default is a second plan opened after the first is committed, which avoids changing the dispatcher.
+- E144-S150 [derived] The existing joint dispatcher serves two participants. Event 144 requests Event 006 through a second plan opened after the first is committed, which avoids changing the dispatcher, as the README records under Technical decisions.
 
 ## Liberation Pact
 

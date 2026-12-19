@@ -31,7 +31,7 @@ Part 2 owns the mechanics and every constant.
 
 ## Founding
 
-- E138-S038 [derived] The founder changes to the Mountain Republic tag. The tag is proposed as `MTR` and is `open` until the tag collision audit across vanilla tags, the mod's country tag files and the reservations in the shared identifier registry has run.
+- E138-S038 [derived] The founder changes to the Mountain Republic tag. The tag is `MRP`. `MTR` collides with two installed mods and was rejected by the collision audit recorded in the README under Technical decisions.
 - E138-S039 [derived] The country name follows ideology. Democratic and neutral governments are the Mountain Republic. Communist governments are the Mountain People's Republic. Fascist governments are the Highland State. The names change again with the evolutions in part 4.
 - E138-S040 [derived] The flag is a flat design for the Republic, with separate flat designs for the Kingdom and the Union in part 4. Each has the normal, medium and small sizes.
 - E138-S041 [derived] The capital stays when it is a matching state. Otherwise it moves to the owned matching state with the highest victory point value. The move uses the shared relocation effect of Event 157 when that event exists, and the native capital effect otherwise.

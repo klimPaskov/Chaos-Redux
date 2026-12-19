@@ -40,11 +40,46 @@ The Front has one visible value, Solidarity, that rises with victories and falls
 ## Questions for the maintainer
 
 - E144-S008 [open] Whether Pact members that declare should be Associates of the Front as proposed, or leave the Pact through the Pact owner and join the Front.
-- E144-S009 [open] Whether the coordinator's joint dispatcher grows a third participant or Event 144 opens a second plan for Event 006.
+- E144-S009 [settled] Joint dispatcher third participant. Settled as a separate second plan, see Technical decisions item 1.
 - E144-S010 [open] Whether the net-target Chaos compensation is wanted, since native independence awards would otherwise make a mass liberation reduce Chaos.
 - E144-S011 [open] Whether human subjects may choose to Remain Loyal at a stability cost.
-- E144-S012 [open] Whether the seventy percent declaration floor is right for a near-universal declaration.
+- E144-S012 [settled] Declaration floor. Settled at `constant:fod_pressure.floor_share = 0.7`, see Technical decisions item 2.
 - E144-S013 [open] Type, Chaos level and cluster as listed under Identity.
+
+## Technical decisions (release lead, 19 December 2026)
+
+These entries settle only technical questions by reading the repository source.
+They do not change design or canon, so the Pact members, Chaos compensation and human subject questions stay open above.
+
+### 1. Joint dispatcher and the coordinator extension (E144-S009, E144-S147, E144-S148, E144-S149, E144-S150)
+
+- Decision: the joint dispatcher does not take a third participant and is not changed. Event 144 opens its own coordinator plan, and the second evolution's Event 006 request is a separate standalone Event 006 plan opened after the Event 144 plan has committed.
+- Evidence: the dispatcher `liberations_joint_prepare_and_execute_incident` (`common/scripted_effects/005_006_liberations_collision_effects.txt:1246`) and its helpers are written for exactly Event 005 and Event 006, and the owner contract in `liberation_release_validate_plan_contract` (`common/scripted_effects/chaosx_liberation_release_effects.txt:1035`) accepts the joint owner only when both `liberation_release_plan_includes_event5` and `liberation_release_plan_includes_event6` are set. A third participant would touch every owner test in the coordinator. A new plan can open once the previous one is committed, because `can_liberation_release_reset_plan` (`common/scripted_triggers/chaosx_liberation_release_triggers.txt:50`) accepts the idle, committed and aborted phases. E144-S150 already names this as the default.
+- Finding the lane must act on: the existing validators cannot accept the country-rows-only plan that E144-S148 describes, because `liberation_release_validate_country_rows` (`chaosx_liberation_release_effects.txt:1264`) requires an anchor state, a primary host with the host-survival marks and a dormant or absent target tag for every row, and `liberation_release_country_arrays_are_aligned` (`chaosx_liberation_release_triggers.txt:192`) requires every country array to match in length.
+- The additive change, made by the implementing lane inside the coordinator files only and never in Event 144's files, with every existing path left as it is:
+  - `common/script_constants/chaosx_liberation_release_constants.txt`: add `liberation_plan_mode.in_place_release = 4`, `liberation_plan_owner.freedom_or_death = 144` and `liberation_origin.freedom_or_death = 144`.
+  - `has_valid_liberation_release_call` (triggers `:60`): accept owner 144 only together with mode 4, and raise the upper mode bound to `in_place_release`.
+  - `liberation_release_begin_plan` (effects `:127`): set a new global flag `liberation_release_plan_includes_event144` for owner 144, beside the existing Event 005 and Event 006 flags.
+  - `liberation_release_validate_plan_contract` (effects `:1035`): add one owner branch for 144 with mode 4 and the new flag, excluding the Event 005 and Event 006 flags.
+  - `liberation_release_country_arrays_are_aligned` (triggers `:192`): in mode 4 require only the owner, country and package arrays to match, since no anchor, host, group, territory or force row exists.
+  - `liberation_release_validate_plan` (effects `:1558`): in mode 4 skip `liberation_release_validate_set_invariants`, `_validate_country_rows`, `_validate_state_rows` and `_validate_host_rows`, and call one new `liberation_release_validate_in_place_country_rows` that proves each row's country exists, is a subject, carries this plan's reservation marks and is not reserved by another plan.
+  - New `liberation_release_add_in_place_country_reservation`, which writes the three country arrays and the reservation marks. `liberation_release_add_country_reservation` (`:664`) stays unchanged because it requires a dormant country, an anchor and a host.
+  - `is_liberation_release_candidate_owner_allowed` (triggers `:80`) and `liberation_release_commit_plan` (effects `:2158`): add the owner 144 case and its terminal validation flag.
+- Proof required of the lane: with empty state and host arrays, `liberation_release_recovery_snapshots_are_complete`, `liberation_release_locked_plan_is_valid` and `liberation_release_execution_matches_frozen_ownership` must evaluate true, which the lane shows with `hoi4.mechanic_test` and, if one is not vacuously true, adds a mode 4 branch to it. The existing Event 005, Event 006 and joint scenarios must keep passing unchanged, which is the compatibility proof of E144-S149.
+- Why reversible: every change is a new enum value, a new branch guarded by mode 4 or owner 144, or a new effect. Removing mode 4 restores the coordinator exactly.
+- Status: accepted by release lead (technical, delegated by the coordinator on 19 Dec 2026).
+
+### 2. Declaration floor (E144-S012, E144-S031, E144-S117)
+
+- Decision: keep the value 0.7 and name it `constant:fod_pressure.floor_share = 0.7` in `common/script_constants/144_freedom_or_death_constants.txt`, category `fod_pressure` with `schema = { any_key = yes data = fixed_point }`, the form used by `communism_spread_drift` in `common/script_constants/001_communism_spread_constants.txt:49`.
+- Rounding rule: the required declaring count is the pool size multiplied by the floor share and rounded up, with the pool size at least `fod_pool.min_subjects`. A pool of five requires four, a pool of thirty requires twenty-one.
+- Why 0.7: it equals the Solid band `fod_front.solid_min` of 70 and the charter mission's `fod_mission.charter_solidarity` of 70, so the world's declaring share and the Front's Solid threshold agree. The floor is only a minimum guarantee, because every member at or above `fod_pressure.declare_threshold` (50) declares first and the war gate (`fod_war_gate.max_wars` 4, `fod_war_gate.daily_cap` 6) already controls the speed and breadth of the resulting wars, so a floor above 0.7 would add playability risk without adding content.
+- Test with a fixed fixture of thirty subjects, hard floor 20, threshold 50, floor share 0.7, so twenty-one are required. Fifteen members score 50 or more and declare by the threshold. The remaining fifteen score 49, 47, 44, 41, 38, 35, 33, 30, 28, 26, 24, 22, 21, 19 and 12.
+  - Fires above the floor: 21 minus 15 gives six extensions, which are 49, 47, 44, 41, 38 and 35. The declaring set is exactly 21, which is 70 percent. The member at 33 and every lower member become Loyal Subjects. Nobody added is below 20.
+  - Does not fire below the floor: change the fixture so the pool holds only fourteen members at 50 or more and the next seven are 29, 27, 25, 23, 21, 20 and 19. The seventh extension would be the member at 19, which is below the hard floor, so it is not added. The declaring set is 20, which is 66.7 percent, the member at 19 stays a Loyal Subject and the floor is deliberately not met. The member at 20 declares, because the rule excludes only pressure below 20.
+  - Determinism: swapping the order of two members with the same pressure does not change the set, because the lower stable country identifier wins the tie (E144-S035).
+- Why reversible: the value is one constant and the rounding is one local effect, so a later tuning pass changes one file. `hoi4.probability_analyze` with `analysis = sweep` (E144-S113) may retune it without changing any script.
+- Status: accepted by release lead (technical, delegated by the coordinator on 19 Dec 2026).
 
 ## Tooling as of 19 December 2026
 
