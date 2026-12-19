@@ -387,6 +387,14 @@ If a later change turns this into persistent per-country setup, add the carrier 
 
 ### Probes lane A runs first
 
+Status on 19 December 2026, checked with HOI4 Agent Tools 4.23.0 (`hoi4.reference_search`) and the installed documentation:
+
+- Probe 2 is settled by documentation: technologies are a tokenizable datatype, so a `token:` value can be held in a variable and an array and compared for equality (`hoi4_wiki/data_structures.md:1076-1086`). Keep the fallback only if the load run shows otherwise.
+- Probe 1 has no documentation or vanilla precedent for `can_research = var:`. Build `gift_tech_candidate_is_eligible` on the documented route from the start: a `meta_trigger` that pastes `[?gift_tech_candidate.GetTokenKey]` into `can_research = [TECH]`, the same `GetTokenKey` pattern `common/scripted_effects/038_malta_crusaders_governance_effects.txt:243-258` already uses. The `var:` form stays a later optimisation only.
+- Probe 3: both documentation and wiki state a half-open range `[min, max)` for `set_temp_variable_to_random` (`GAME/documentation/effects_documentation.md:7844-7860`, `hoi4_wiki/triggers.md:659`). Use `max = pool size` with the clamp to the last index.
+- `hoi4.mechanic_test` simulates declared state and leaves engine-only behaviour unresolved, so it cannot settle probes 1 and 3 as engine facts. The engine answer for probes 1 to 3 comes from the morning load run of 20 December: the test-only fire overlay logs `CRFIRETEST probe` lines for the integer random range over 1,998 draws, the token array read-back, and `can_research` with a variable against the literal form. L0 copies those lines here before lane A builds the draw.
+
+
 About 30 minutes with `hoi4.mechanic_test` or the live tools. Each probe has a fallback that keeps the design intact.
 
 1. `can_research = var:x` parses and returns the expected value for a token held in a temporary variable. Check an unresearched ordinary token, a project-gated token (`jet_fighter1`) and a researched token. Fallback: an `if/else_if` scripted trigger `gift_tech_engine_allows_candidate` with one static `can_research = <token>` branch per ordinary and registered token, generated from the same list.
