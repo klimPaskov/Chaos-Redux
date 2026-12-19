@@ -31,8 +31,8 @@ Levels follow the specs and the catalog pattern that the level is the minimum Ch
 
 1. Recommended: keep all three evolutions (The Vampire Kingdom, Voyage to England, Night Over the World).
    Why: the catalog idea already names the kingdom, the attack on England and the threat to the world, so the evolutions are the idea's own stages.
-2. Recommended: the Count is an ordinary infantry battalion carried by a leader's traits, with no dedicated sub-unit or counter.
-   Why: it keeps scope bounded and avoids a new unit-family registration for a one-battalion unit.
+2. Recommended: the Count is a dedicated one-battalion sub-unit with its own counter, registered through the test-country extension contract.
+   Why: the catalog makes this single unit the kingdom's fate, so it should read as a distinct, killable thing on the map.
 3. Recommended: no Tithe action.
    Why: paying civilian lives to slow Terror adds a morally heavy lever the catalog idea does not ask for.
 
@@ -42,8 +42,8 @@ Levels follow the specs and the catalog pattern that the level is the minimum Ch
    Why: people feeling slightly better for hearing it is the hook that makes the invasion creepy rather than loud.
 5. Recommended: quarantine of wrongly judged humans carries Condemnation only and does not feed the camp or genocide systems.
    Why: a guessing game with imperfect clues should not trigger the mod's heaviest atrocity systems.
-6. Recommended: a decision-only surface with no dedicated dossier window.
-   Why: it reuses existing systems, and event 19 set the precedent of decisions-only presentation.
+6. Recommended: a dedicated dossier window owned by the event, built through the event UI route.
+   Why: judging eight women from imperfect clues is a reading task, and a dossier with the tells side by side makes the guessing game playable.
 
 ### 139 Mysterious creature
 
@@ -56,8 +56,8 @@ Levels follow the specs and the catalog pattern that the level is the minimum Ch
 
 9. Recommended: renumber the breakthrough as Evolution I, the only evolution.
    Why: a lone evolution in slot IV would sit behind the highest Chaos threshold and hide the content the idea promises.
-10. Recommended: no rival-espionage hook.
-    Why: it adds a cross-system dependency for an optional extra.
+10. Recommended: include the rival-espionage hook.
+    Why: other countries trying to steal the program makes the laboratory a target and ties the event to the intelligence systems.
 11. Recommended: a Drift or a Delay may place a division in an allied country's territory and in host-controlled states.
     Why: this is the proposal's own rule, and it keeps the chaos inside the player's reach without trespassing on enemies.
 12. Recommended: a decision with a state target, not a map-click interface.
@@ -80,8 +80,8 @@ Levels follow the specs and the catalog pattern that the level is the minimum Ch
     Why: it returns at once for any country without the oath flag and prevents a war being punished up to thirty days late.
 18. Recommended: the prophet is never killable.
     Why: the pilgrimage is a world-scale narrative, and no country should be able to end it early.
-19. Recommended: no super-event for the Truce on the Field.
-    Why: it keeps a Minor event bounded, and the event log and achievements already carry the ending.
+19. Recommended: yes, one super-event for the Truce on the Field.
+    Why: it shows the prophet on a silent battlefield as wars end through mediation, with a plain spoken saying as the quote and a quiet choral piece as the sound idea, and it is the peak of the event.
 20. Recommended: keep Keep Quietly.
     Why: the hedge gives AI and cautious players a real middle answer at half the benefit and burden.
 
@@ -89,15 +89,15 @@ Levels follow the specs and the catalog pattern that the level is the minimum Ch
 
 21. Recommended: ministries are placed by a uniform draw among the owned and controlled states outside the capital, never two in one state, and Evolution I may place them in states without a rail link.
     Why: Cut Off ministries and the Link the Ministry decision are the evolution's gameplay.
-22. Recommended: no Seats of Government map mode.
-    Why: the decision category and the Ministry Link value already show the state, and a map mode adds a new UI surface.
+22. Recommended: yes, a Seats of Government state map mode.
+    Why: players need to see capitals, ministries and Cut Off links across the map at a glance.
 23. Recommended: keep the single reroll.
     Why: one costed reroll gives the player agency against a bad draw without removing the randomness the catalog asks for.
 
 ### 138 The Kingdom of the Mountains
 
-24. Recommended: no super-event for the coronation.
-    Why: it keeps a Minor event bounded, and the coronation picture and event log carry the moment.
+24. Recommended: yes, one super-event for the coronation of the Kingdom of the Mountains.
+    Why: it shows a crown carried up a mountain road to the new fictional monarch, with a short royal proclamation as the quote and a brass-and-horn fanfare as the sound idea, and it is the turn from republic to kingdom.
 
 ### 144 Freedom or Death
 
@@ -116,5 +116,5 @@ Levels follow the specs and the catalog pattern that the level is the minimum Ch
     Why: it bounds portrait work to one grounded subject, supplied by the user through RunPod, while agents source only the placeholder.
 30. Recommended: keep the dry satire tone aimed at the institution and never at anyone harmed.
     Why: it matches the catalog idea and the mod's tone, with the hat appearing in summit photographs.
-31. Recommended: no super-event for the Welcome Committee banquet.
-    Why: it keeps a Minor event bounded, and the evolution carries its own picture.
+31. Recommended: yes, one super-event for the Welcome Committee's first state banquet.
+    Why: it shows a formal dinner with a foil-free table beside the hat-wearing summit photographs, with a deadpan host's toast as the quote and a polite string quartet as the sound idea, and it is the satire's punchline.
