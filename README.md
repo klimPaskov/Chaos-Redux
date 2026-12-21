@@ -2,7 +2,7 @@
 
 [![Discord](https://img.shields.io/badge/Discord-Join%20Community-7289da?logo=discord&logoColor=white)](https://discord.gg/rAXesGcT2t)
 [![YouTube](https://img.shields.io/badge/YouTube-Chaos%20Redux-ff0000?logo=youtube&logoColor=white)](https://www.youtube.com/@ChaosRedux)
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20the%20Mod-ff5e5b?logo=kofi&logoColor=white)](https://ko-fi.com/klimpaskov)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20the%20Mod-ff5e5b?logo=kofi&logoColor=white)](https://ko-fi.com/hoopsmccann)
 [![Event Catalog](https://img.shields.io/badge/Event%20Catalog-Spreadsheet-0f9d58?logo=googlesheets&logoColor=white)](https://docs.google.com/spreadsheets/d/1A-N5TvU9Ed_xDW4YFG75RvzTIhdA5Hc0f5YyO3qi0Ik/edit?usp=sharing)
 [![Event Guides](https://img.shields.io/badge/Event%20Guides-Docs-555555?logo=readthedocs&logoColor=white)](docs/README.md)
 [![Issues](https://img.shields.io/badge/Bugs%20%26%20Ideas-Issues-24292f?logo=github&logoColor=white)](https://github.com/hoops-mccann-dev/Chaos-Redux/issues)
@@ -23,7 +23,7 @@ The mod is fully multiplayer compatible, allowing you to share the chaos with fr
 
 ## Donation
 
-If you’ve enjoyed my mod and would like to see more in the future, please consider making a donation: <https://ko-fi.com/klimpaskov>
+If you’ve enjoyed my mod and would like to see more in the future, please consider making a donation: <https://ko-fi.com/hoopsmccann>
 
 This project was made with care and love, and it’s that same love that brings out the best in what we create. Love allows us to see the unseen in one another, to believe in potential before it becomes reality. By offering your support, you help that unseen potential take form. Every contribution, no matter the amount, helps me continue, and reminds me that the time and heart I’ve put into this wasn’t a waste.
 
