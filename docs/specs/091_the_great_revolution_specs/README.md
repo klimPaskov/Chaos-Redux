@@ -109,7 +109,7 @@ The independent [AI and probability planning audit](validation/ai_probability_pl
 
 The original planning receipts report that all supplied Project Sources were processed, covering 133 text instances, 91 distinct byte sequences and 526 completed reading blocks. They record duplicate checks, reading of distinct passages and recovery of truncated source reads. The package preserves that inventory and its independent audit findings as historical evidence, without claiming this import reread the absent external sources.
 
-Targeted repository inspection used commit `a3ef485c5da7e2337122eca04ac65c175050f251` in `klimPaskov/Chaos-Redux`. It was not a full installed-game audit. The supplied CSV catalogs were export snapshots, and no editable catalog workbook was supplied. Implementation must inspect current registries and edit the actual workbook through its owner.
+Targeted repository inspection used commit `a3ef485c5da7e2337122eca04ac65c175050f251` in `hoops-mccann-dev/Chaos-Redux`. It was not a full installed-game audit. The supplied CSV catalogs were export snapshots, and no editable catalog workbook was supplied. Implementation must inspect current registries and edit the actual workbook through its owner.
 
 Material future work includes native split ownership and control, one-Lenin character continuity, installed tag and DLC compatibility, actual unit and population accounting, deadline and receipt behavior, focus and technology layout review, dynamic Politics and Diplomacy overlays, model and animation production, final sourced sound coverage, and musical audition and rights resolution. Tool unavailability in the original planning environment is historical. Discover current capabilities when implementation is authorized.
 

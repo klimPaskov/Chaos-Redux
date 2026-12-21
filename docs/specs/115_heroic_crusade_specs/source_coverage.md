@@ -65,7 +65,7 @@ No accepted primary body has an unread gap or unresolved required-output truncat
 ## Selected repository pass on 2026-10-12
 
 The selected repository gate passed at **2026-10-12 14:29:49 UTC**.
-Every body is pinned to `klimPaskov/Chaos-Redux` at **`a3ef485c5da7e2337122eca04ac65c175050f251`**.
+Every body is pinned to `hoops-mccann-dev/Chaos-Redux` at **`a3ef485c5da7e2337122eca04ac65c175050f251`**.
 This is a deliberately inspected snapshot, not a latest-branch or installed-game claim.
 The repository's earlier reported search-index status was `null`, and later discovery searches were bounded.
 Search misses and directory inventories do not establish repository-wide absence or free reservations.

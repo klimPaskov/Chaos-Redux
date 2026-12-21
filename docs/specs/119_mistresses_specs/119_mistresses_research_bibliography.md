@@ -38,7 +38,7 @@ The production manifest must record creator, title, exact source URL, license/ve
 
 ## Repository implementation references
 
-The targeted source comparison uses the [pinned Chaos Redux commit](https://github.com/klimPaskov/Chaos-Redux/commit/41bc4e5045a7b5c131be69dda2f08079d478634c). All fifteen complete file paths and primary links are in the [repository evidence record](../../plans/119_mistresses_plans/imported_review/119_mistresses_repository_evidence.json), with a human-readable table in [Source evidence](../../plans/119_mistresses_plans/imported_review/119_mistresses_source_evidence.md#pinned-repository-evidence).
+The targeted source comparison uses the [pinned Chaos Redux commit](https://github.com/hoops-mccann-dev/Chaos-Redux/commit/41bc4e5045a7b5c131be69dda2f08079d478634c). All fifteen complete file paths and primary links are in the [repository evidence record](../../plans/119_mistresses_plans/imported_review/119_mistresses_repository_evidence.json), with a human-readable table in [Source evidence](../../plans/119_mistresses_plans/imported_review/119_mistresses_source_evidence.md#pinned-repository-evidence).
 
 The Zombie effects, scorer, triggers and on-actions establish what the existing dynamic expansion actually does. The shared population effects establish measured-gain/loss and classifier constraints. The unit-family registry and CXT documentation establish the payment and test registration obligations. The world-end registry and triggers establish separate scenario ownership and enablement.
 

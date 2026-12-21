@@ -12,7 +12,7 @@ Do not silently remove, merge, rename, simplify or replace required behavior bec
 
 ## Resolve the core engine and owner questions first
 
-The research pin is a3ef485c5da7e2337122eca04ac65c175050f251 in klimPaskov/Chaos-Redux.
+The research pin is a3ef485c5da7e2337122eca04ac65c175050f251 in hoops-mccann-dev/Chaos-Redux.
 Reinspect current source and record divergence from that pin.
 At that pin, Event 099 was an Event 013 bridge.
 The parent's 2026-10-08 focused source lookup confirms root `chaosx.nr99.1` still dispatches the dust-family severe Event 013 job, as recorded in [2026-10-08 import evidence](../../plans/099_sandstorm_plans/099_import_evidence_2026-10-08.json).

@@ -25,8 +25,8 @@ These are source and contract findings, with arithmetic implications identified 
 | `universal_cost_mark_component_refunded` | An unsupported owner adapter acknowledges only a component it already credited exactly | Lines 1488 to 1536, never a substitute for the physical credit |
 | `universal_cost_settle_transaction` | Mark the accepted completed transaction nonrefundable and preserve its proof | Lines 1460 to 1482 |
 
-Dynamic effects are inspected in the [pinned shared file](https://github.com/klimPaskov/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/chaosx_dynamic_effects.txt).
-Universal interfaces are inspected in the [pinned implementation](https://github.com/klimPaskov/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/chaosx_universal_cost_effects.txt), its [API documentation](https://github.com/klimPaskov/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/chaosx_universal_cost_effects.md), the [system contract](https://github.com/klimPaskov/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/docs/systems/universal_cost_modifier.md), the [constant definitions](https://github.com/klimPaskov/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/script_constants/chaosx_universal_cost_constants.txt), and the [affordability triggers](https://github.com/klimPaskov/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_triggers/chaosx_universal_cost_triggers.txt).
+Dynamic effects are inspected in the [pinned shared file](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/chaosx_dynamic_effects.txt).
+Universal interfaces are inspected in the [pinned implementation](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/chaosx_universal_cost_effects.txt), its [API documentation](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/chaosx_universal_cost_effects.md), the [system contract](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/docs/systems/universal_cost_modifier.md), the [constant definitions](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/script_constants/chaosx_universal_cost_constants.txt), and the [affordability triggers](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_triggers/chaosx_universal_cost_triggers.txt).
 
 ### Universal quote input and output names
 
@@ -91,7 +91,7 @@ Retrieve the accepted newer implementation or assign the dependency before an ac
 
 ## Native raid boundary
 
-The repository's [native raid documentation copy](https://github.com/klimPaskov/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/raids/_documentation.md) and [Event 016 precedent](https://github.com/klimPaskov/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/raids/016_brilliant_scientist_portal_raids.txt) were both read in full.
+The repository's [native raid documentation copy](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/raids/_documentation.md) and [Event 016 precedent](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/raids/016_brilliant_scientist_portal_raids.txt) were both read in full.
 The former documents both actor and victim outcome effects in RAID_INSTANCE scope, with explicit actor_country, victim_country, target_state, and target_province references.
 Entering a country does not change ROOT into that country.
 The newer owner requires an immediate hidden country receiver for a country-ROOT-only helper, regular saved references across that boundary, and disjoint exact-one pending slots.
@@ -105,7 +105,7 @@ The exact success, critical-success, limited-success, and disaster interpretatio
 
 ## CXT integration
 
-The [CXT testing document](https://github.com/klimPaskov/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/docs/testing/chaosx_test_country.md) was read in full.
+The [CXT testing document](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/docs/testing/chaosx_test_country.md) was read in full.
 Daily registration is inert and bounded to the relevant tag or pending registration scope.
 Initial application and manual player debug invocation are distinct from registration.
 Event 112's package fixture records schema and component readiness only unless a user explicitly invokes a concrete test fixture.

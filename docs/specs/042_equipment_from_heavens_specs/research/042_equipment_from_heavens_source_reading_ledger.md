@@ -67,7 +67,7 @@ Every source file supplied with this task was fully read before the Event 42 spe
 
 ## Targeted current-repository inspection
 
-The connected GitHub repository `klimPaskov/Chaos-Redux` was inspected at the current indexed revision shown by code search, commit `d549536e869056a49890a08ff795fbc80659984e`. Targeted inspection covered the concrete equipment inventory, clone provider contract, Event 16 project equipment and battalions, coal-golem equipment and battalion, biological payloads, chemical special bombs, Black Plague weaponization gates, African strange equipment, nuclear stockpile effect precedent, and the CXT stockpile registry.
+The connected GitHub repository `hoops-mccann-dev/Chaos-Redux` was inspected at the current indexed revision shown by code search, commit `d549536e869056a49890a08ff795fbc80659984e`. Targeted inspection covered the concrete equipment inventory, clone provider contract, Event 16 project equipment and battalions, coal-golem equipment and battalion, biological payloads, chemical special bombs, Black Plague weaponization gates, African strange equipment, nuclear stockpile effect precedent, and the CXT stockpile registry.
 
 This targeted inspection was used to establish preliminary Evolution III safety statuses. It was not treated as a substitute for the implementation agent reading the local repository, installed vanilla files, offline wiki snapshot, and live HOI4 MCP evidence.
 

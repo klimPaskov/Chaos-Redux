@@ -14,13 +14,13 @@ Offline wiki snapshots in the repository were used as secondary technical refere
 
 **E1. Existing event implementation, fully read.** `events/083_agency_upgrade.txt` at the pinned commit.
 
-Source: `https://github.com/klimPaskov/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/events/083_agency_upgrade.txt`
+Source: `https://github.com/hoops-mccann-dev/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/events/083_agency_upgrade.txt`
 
 The hidden root sends a recipient event to every country. The visible recipient uses `GFX_report_event_intel` and applies `gain_random_agency_upgrade` inside its option. This proves the current minimal behavior, not the new design. It motivates moving the award away from acknowledgment and retaining the existing namespace.
 
 **E2. Existing localisation, fully read.** `localisation/english/083_agency_upgrade_l_english.yml` at the pinned commit.
 
-Source: `https://github.com/klimPaskov/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/localisation/english/083_agency_upgrade_l_english.yml`
+Source: `https://github.com/hoops-mccann-dev/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/localisation/english/083_agency_upgrade_l_english.yml`
 
 The existing file has baseline title, description, and option keys. This planning package gives replacement writing directions without treating the old minimal text as a complete narrative design.
 
@@ -28,7 +28,7 @@ The existing file has baseline title, description, and option keys. This plannin
 
 **E3. Repository offline Effects snapshot, partially read.** `paradox_wiki/Effects - Hearts of Iron 4 Wiki.md`, captured 19 September 2026, blob `afc9255950157681d0202484f20d06cea9bd747c`.
 
-Source: `https://github.com/klimPaskov/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/paradox_wiki/Effects%20-%20Hearts%20of%20Iron%204%20Wiki.md`
+Source: `https://github.com/hoops-mccann-dev/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/paradox_wiki/Effects%20-%20Hearts%20of%20Iron%204%20Wiki.md`
 
 The relevant useful-scripted-effects entry says that `gain_random_agency_upgrade` only creates an agency when one does not exist. It does not establish exhaustive coverage or safe exhaustion detection. The intelligence section documents `create_intelligence_agency`, `upgrade_intelligence_agency`, and `create_operative_leader`. The latter distinguishes bypassing recruitment from needing recruitment. Those facts motivate explicit agency creation and a separate proof of the requested immediate-recruitment behavior.
 
@@ -36,7 +36,7 @@ The full Effects file was fetched but its large response was truncated. Its intr
 
 **E4. Repository offline Modifiers snapshot, partially read.** `paradox_wiki/modifiers.md`, captured 19 September 2026.
 
-Source: `https://github.com/klimPaskov/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/paradox_wiki/Modifiers%20-%20Hearts%20of%20Iron%204%20Wiki.md`
+Source: `https://github.com/hoops-mccann-dev/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/paradox_wiki/Modifiers%20-%20Hearts%20of%20Iron%204%20Wiki.md`
 
 The relevant tables distinguish `operative_slot` capacity from `new_operative_slot_bonus` recruitment choices, percentage network gain from flat network gain, and agency decryption power from older decryption fields. They describe `intelligence_agency_defense` as flat. They describe legacy encryption and encryption-factor fields as inactive with La Résistance enabled. These are direct reasons not to equate superficially similar keys with the requested rewards.
 
@@ -44,13 +44,13 @@ The examined snapshot did not provide a verified operation-preparation-speed key
 
 **E5. Runtime cluster constants, fully read.** `common/script_constants/event_cluster_constants.txt`, blob `e20fc9cc8d49f6eb6027199464250adb52c077eb`.
 
-Source: `https://github.com/klimPaskov/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/common/script_constants/event_cluster_constants.txt`
+Source: `https://github.com/hoops-mccann-dev/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/common/script_constants/event_cluster_constants.txt`
 
 At the inspected commit, runtime cluster ID 8 is Diseases. Intelligence is not defined in that constants list. Separate enums distinguish member role from member danger. The supplied CSV's Intelligence ID 8 therefore cannot be pasted directly into runtime registration. The shared registry, saved history, and current workbook need a coordinated semantic mapping.
 
 **E6. MTTH skill, fully read.** `.agents/skills/chaos-redux-mtth/SKILL.md`, blob `7d86c0fe166a23264fcb2a9f512994977f372a80`.
 
-Source: `https://github.com/klimPaskov/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/.agents/skills/chaos-redux-mtth/SKILL.md`
+Source: `https://github.com/hoops-mccann-dev/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/.agents/skills/chaos-redux-mtth/SKILL.md`
 
 The skill distinguishes MTTH-derived values from verified timing models and requires probability-tool evidence for audits. Its referenced project MTTH implementation file was not read in this session. This event's package selection and overflow weights do not justify inventing an event-specific MTTH timer.
 

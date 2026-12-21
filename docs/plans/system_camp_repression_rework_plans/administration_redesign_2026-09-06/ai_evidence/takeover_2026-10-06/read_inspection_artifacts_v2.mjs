@@ -9,7 +9,7 @@ const repo='C:/Users/klimp/OneDrive/Documents/Paradox Interactive/Hearts of Iron
 const evidence=repo+'/docs/plans/system_camp_repression_rework_plans/administration_redesign_2026-09-06/ai_evidence/takeover_2026-10-06';
 const config=repo+'/docs/plans/system_camp_repression_rework_plans/administration_redesign_2026-09-06/occupation/origin_ambiguity_mcp_2026-10-03/config.json';
 const server='C:/Users/klimp/AppData/Roaming/npm/node_modules/hoi4-agent-tools/dist/bin/stdio.js';
-const metaKey='io.github.klimpaskov/hoi4-agent-tools.artifact-byte-range';
+const metaKey='io.github.hoops-mccann-dev/hoi4-agent-tools.artifact-byte-range';
 const jobs=[];
 for(const [id,file] of [
  ['partner_event_baseline','partner_event_baseline_inspect.json'],

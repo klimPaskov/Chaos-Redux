@@ -91,7 +91,7 @@ Unresolved tag, state, character, treaty, local-effect, and source-dependent ass
 
 ## Repository reference
 
-Repository: `klimPaskov/Chaos-Redux`.
+Repository: `hoops-mccann-dev/Chaos-Redux`.
 Review reference commit: `879b3007d3b6bf75c726c11635473fccda45c569`.
 Delivery date: 2026-09-19.
 The early discovery calls used the default branch, and subsequent reads used the pinned reference where available.

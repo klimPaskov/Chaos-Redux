@@ -87,7 +87,7 @@ The final specification is an authored expansion rather than a reproduction of a
 
 ## Additional repository reading
 
-The GitHub connector was actually used against `klimPaskov/Chaos-Redux`.
+The GitHub connector was actually used against `hoops-mccann-dev/Chaos-Redux`.
 The inspected revision was `5212636eef9f9607691ddc1348bddade1bafe0dd`.
 
 | External repository source | Actual scope read | Status |

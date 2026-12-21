@@ -1,6 +1,6 @@
 # Repository reconnaissance and intended edit boundaries
 
-Connected repository: `klimPaskov/Chaos-Redux`.
+Connected repository: `hoops-mccann-dev/Chaos-Redux`.
 Inspected revision: `33b6946dd923b9fc90fbf29bc5798dce3c76a76f`.
 This is bounded reconnaissance. The full repository and all current shared implementations were not read.
 

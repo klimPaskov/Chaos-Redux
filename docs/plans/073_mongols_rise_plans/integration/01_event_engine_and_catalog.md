@@ -21,7 +21,7 @@ The CSV files are export-only snapshots. A future catalog update must use the au
 
 ## Existing implementation inspected
 
-Repository: klimPaskov/Chaos-Redux.
+Repository: hoops-mccann-dev/Chaos-Redux.
 Pinned evidence commit: `879b3007d3b6bf75c726c11635473fccda45c569`.
 Fully read target file: `events/073_mongols_rise.txt`.
 

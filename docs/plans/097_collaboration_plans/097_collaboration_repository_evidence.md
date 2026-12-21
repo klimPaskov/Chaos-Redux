@@ -8,7 +8,7 @@ Existing repository code is implementation evidence, not automatic design approv
 
 ## Pinned snapshot
 
-Repository: `klimPaskov/Chaos-Redux`.
+Repository: `hoops-mccann-dev/Chaos-Redux`.
 Default branch reported by the connector: `master`.
 Inspected snapshot: `5212636eef9f9607691ddc1348bddade1bafe0dd`.
 Inspection date: 2026-10-05.
@@ -16,10 +16,10 @@ Inspection date: 2026-10-05.
 The source addresses below are provenance locators, not a claim that the entire repository was read:
 
 ```text
-https://github.com/klimPaskov/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/events/097_collaboration.txt
-https://github.com/klimPaskov/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/localisation/english/097_collaboration_l_english.yml
-https://github.com/klimPaskov/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/common/ideologies/00_ideologies.txt
-https://github.com/klimPaskov/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/events/095_occupation_revolt.txt
+https://github.com/hoops-mccann-dev/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/events/097_collaboration.txt
+https://github.com/hoops-mccann-dev/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/localisation/english/097_collaboration_l_english.yml
+https://github.com/hoops-mccann-dev/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/common/ideologies/00_ideologies.txt
+https://github.com/hoops-mccann-dev/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/events/095_occupation_revolt.txt
 ```
 
 ## R01: Existing Event 097

@@ -4,11 +4,11 @@
 
 This report records targeted current-source research performed after the complete supplied-source reading gate. It supports the Gandhi specification without claiming a complete repository audit, implementation, installed-game inspection, or live test.
 
-Repository: `klimPaskov/Chaos-Redux`.
+Repository: `hoops-mccann-dev/Chaos-Redux`.
 
 The GitHub connector resolved `master` to commit `41bc4e5045a7b5c131be69dda2f08079d478634c`, committed on 2026-10-18 at 20:49:44 UTC. All file retrievals below were pinned to that commit. The immutable commit URL is:
 
-https://github.com/klimPaskov/Chaos-Redux/commit/41bc4e5045a7b5c131be69dda2f08079d478634c
+https://github.com/hoops-mccann-dev/Chaos-Redux/commit/41bc4e5045a7b5c131be69dda2f08079d478634c
 
 The supplied current project source archive is dated later than this repository commit. Supplied source rules remain the current instruction authority. Those supplied skills were not redundantly fetched from the repository. The package author separately reviewed the liberation release coordinator, Event 006 Join Wave, Event 009 peace contract, and Event 106 core specification. Their detailed findings belong to the corresponding core parts and the package source record, not this bounded nuclear and occupation read inventory.
 
@@ -229,21 +229,21 @@ Character ranges are zero-based and half-open over connector-returned content. C
 
 The first six are compact anchors for the main conclusions. The later links support the technical qualifications and preserve exact current source identity.
 
-1. [Current native warfare policy contract](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/national_policy_warfare_effects.md)
-2. [Current Event 023 implementation document](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/docs/events/023_sov_nuclear_bombs.md)
-3. [Current unresolved Event 032 custody proposal and inventory limits](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/docs/plans/032_missiles_plans/subagent_handoffs/032_unconventional_payload_custody_api_2026-10-08.md)
-4. [Current Event 032 implementation document](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/docs/events/032_missiles.md)
-5. [Current native nuclear raids override](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/raids/nuclear_raids.txt)
-6. [Current occupation state modifiers](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/dynamic_modifiers/cbrn_occupation_dynamic_modifiers.txt)
-7. [Event 023 stock, custody and native action contract](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/023_sov_nuclear_bombs_runtime_effects.md)
-8. [Actual Event 032 operation code](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/032_missiles_operations_effects.txt)
-9. [Actual Event 023 stock and custody code](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/023_sov_nuclear_bombs_runtime_effects.txt)
-10. [Actual national nuclear permission triggers](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_triggers/national_policy_warfare_triggers.txt)
-11. [Existing native technology-sharing definitions](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/technology_sharing/chaosx_tech_sharing.txt)
-12. [Event 023 technology and DLC acceptance requirements](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/docs/specs/023_sov_nuclear_bombs_specs/023_sov_nuclear_bombs_technology_and_dlc_notes.md)
-13. [Current occupation laws](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/occupation_laws/chaosx_occupation_laws.txt)
-14. [State manpower field and cleanup distinction](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/migration_presentation_effects.md)
-15. [Current Event 032 operation eligibility helpers](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_triggers/032_missiles_operations_triggers.txt)
+1. [Current native warfare policy contract](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/national_policy_warfare_effects.md)
+2. [Current Event 023 implementation document](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/docs/events/023_sov_nuclear_bombs.md)
+3. [Current unresolved Event 032 custody proposal and inventory limits](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/docs/plans/032_missiles_plans/subagent_handoffs/032_unconventional_payload_custody_api_2026-10-08.md)
+4. [Current Event 032 implementation document](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/docs/events/032_missiles.md)
+5. [Current native nuclear raids override](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/raids/nuclear_raids.txt)
+6. [Current occupation state modifiers](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/dynamic_modifiers/cbrn_occupation_dynamic_modifiers.txt)
+7. [Event 023 stock, custody and native action contract](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/023_sov_nuclear_bombs_runtime_effects.md)
+8. [Actual Event 032 operation code](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/032_missiles_operations_effects.txt)
+9. [Actual Event 023 stock and custody code](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/023_sov_nuclear_bombs_runtime_effects.txt)
+10. [Actual national nuclear permission triggers](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_triggers/national_policy_warfare_triggers.txt)
+11. [Existing native technology-sharing definitions](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/technology_sharing/chaosx_tech_sharing.txt)
+12. [Event 023 technology and DLC acceptance requirements](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/docs/specs/023_sov_nuclear_bombs_specs/023_sov_nuclear_bombs_technology_and_dlc_notes.md)
+13. [Current occupation laws](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/occupation_laws/chaosx_occupation_laws.txt)
+14. [State manpower field and cleanup distinction](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/migration_presentation_effects.md)
+15. [Current Event 032 operation eligibility helpers](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_triggers/032_missiles_operations_triggers.txt)
 
 ## Current tools and future MCP workflow
 

@@ -66,7 +66,7 @@ The archive contained 20 TOML definitions. Each definition was read in full.
 | `chaos_redux_clusters_catalog(4).csv` | 13 | 7 | All cluster rows reviewed for Randomizations identity and numeric collisions |
 
 ## Targeted current-repository inspection
-The uploaded project bundle was the mandatory full reading set. A separate targeted inspection of the current `klimPaskov/Chaos-Redux` GitHub repository was then performed for implementation evidence.
+The uploaded project bundle was the mandatory full reading set. A separate targeted inspection of the current `hoops-mccann-dev/Chaos-Redux` GitHub repository was then performed for implementation evidence.
 The inspected repository surfaces included:
 - `events/065_random_trait.txt`
 - `localisation/english/065_random_trait_l_english.yml`

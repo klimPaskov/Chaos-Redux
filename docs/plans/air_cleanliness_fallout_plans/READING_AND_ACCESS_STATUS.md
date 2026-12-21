@@ -26,7 +26,7 @@ The spreadsheet skill and its quick-start reference were read before processing 
 
 ## Repository material inspected
 
-The GitHub repository `klimPaskov/Chaos-Redux` was inspected read only at commit:
+The GitHub repository `hoops-mccann-dev/Chaos-Redux` was inspected read only at commit:
 
 `8044d232376fef3a1a3ca1ea3e0d487523924cc6`
 

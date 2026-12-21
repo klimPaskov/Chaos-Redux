@@ -16,7 +16,7 @@ Current ownership is refreshed per draw.
 Design-only research by `chaosx_scripted_system_architect`.
 Parent task constraints govern: all loaded technically addable national ideas; no thematic, ideology, country, usefulness, compatibility, or DLC entitlement curation; owned identities excluded only for fresh distinct draws.
 Global source gate passed at 2026-10-09 19:47:17 UTC before this research.
-Repository evidence is pinned to `klimPaskov/Chaos-Redux` master commit `a3ef485c5da7e2337122eca04ac65c175050f251`.
+Repository evidence is pinned to `hoops-mccann-dev/Chaos-Redux` master commit `a3ef485c5da7e2337122eca04ac65c175050f251`.
 No gameplay, scripts, localisation, UI, spreadsheets, or repository implementation was changed.
 Sources and blob identities are in `architect_evidence.json`; offline page copies are retained in `offline_refs/`.
 

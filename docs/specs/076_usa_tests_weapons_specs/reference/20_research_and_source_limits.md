@@ -12,11 +12,11 @@ Every supplied text file was read in full, including the large planning, assets,
 
 **Legacy Event 076.** `events/076_usa_tests_weapons.txt`, blob `1ab7f72be72487f3985b2242b531fbe4754f6a99`, at the pinned commit. The file grants USA immediate Army Experience after acceptance, applies a country-manpower loss, damages three selected building types in a random owned and controlled state, and makes the refusing victim declare war on USA. The inspected file does not contain the requested multi-country delayed testing program. This evidence supports the migration requirements in [15](../integration/15_event_integration.md).
 
-Source: `https://github.com/klimPaskov/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/events/076_usa_tests_weapons.txt`
+Source: `https://github.com/hoops-mccann-dev/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/events/076_usa_tests_weapons.txt`
 
 **Shared Deaths documentation.** `docs/systems/chaos_meter/chaos_meter_deaths_mechanic.md`, blob `99bb4a74f3790029f91b25b26401b7f204b5f189`, at the same commit. The full returned document was read. It describes actual state-population loss, observed recruitable-manpower credit correction, shared civilian and military accounting, existing chemical and biological mortality, exact applied-result use, cause allocations and disabled-ledger behavior. It explicitly leaves a same-effect engine observation risk. This is documentation evidence, not a runtime test of the helper.
 
-Source: `https://github.com/klimPaskov/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/docs/systems/chaos_meter/chaos_meter_deaths_mechanic.md`
+Source: `https://github.com/hoops-mccann-dev/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/docs/systems/chaos_meter/chaos_meter_deaths_mechanic.md`
 
 ## Search or partial inspection only
 

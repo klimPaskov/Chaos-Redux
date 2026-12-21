@@ -68,7 +68,7 @@ The `subagents.zip` archive was extracted and all 20 TOML definitions were read 
 
 ## Current repository findings
 
-The connected `klimPaskov/Chaos-Redux` repository was inspected on the `master` branch.
+The connected `hoops-mccann-dev/Chaos-Redux` repository was inspected on the `master` branch.
 
 The current Event 32 source is `events/032_missile_crisis.txt`. It is a legacy hidden global dispatcher. It currently:
 

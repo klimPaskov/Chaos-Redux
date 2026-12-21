@@ -35,7 +35,7 @@ from sync_engine_skills import EngineSkillError, file_digest, is_text, to_lf
 FOLDERS = ("hoi4_wiki",)
 MANIFEST = ".tools/kit_wiki.json"
 SKIPPED = ("__pycache__",)
-KIT_REPOSITORY = "klimPaskov/Agentic-HOI4-Modding"
+KIT_REPOSITORY = "hoops-mccann-dev/Agentic-HOI4-Modding"
 KIT_ENVIRONMENT = "HOI4_KIT_REPO"
 REFRESH_COMMAND = "python .tools/sync/kit_wiki.py --refresh --kit <kit repository> --commit <revision>"
 REMOTE_TIMEOUT_SECONDS = 8

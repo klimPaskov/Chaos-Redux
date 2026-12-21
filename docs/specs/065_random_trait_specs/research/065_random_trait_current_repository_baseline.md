@@ -4,7 +4,7 @@ Historical repository snapshot used for planning; statements headed current belo
 
 ## Inspection snapshot
 
-- Repository: `klimPaskov/Chaos-Redux`
+- Repository: `hoops-mccann-dev/Chaos-Redux`
 - Default branch inspected: `master`
 - Indexed commit shown by repository search: `d549536e869056a49890a08ff795fbc80659984e`
 - Inspection date: `2026-09-03`

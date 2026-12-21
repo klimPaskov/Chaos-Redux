@@ -459,9 +459,9 @@ An unused building or empty route cannot earn recovery credit merely by waiting.
 
 ## Source and implementation boundaries
 
-The response proposals use the current owner separation in the [Famine system](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/docs/systems/famine_system.md), especially lines 95 to 131, and [Migration system](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/docs/systems/migration_system.md), lines 97 to 150.
+The response proposals use the current owner separation in the [Famine system](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/docs/systems/famine_system.md), especially lines 95 to 131, and [Migration system](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/docs/systems/migration_system.md), lines 97 to 150.
 Their actual resource quotes, population conservation and receiving gates govern delegated work.
-The [humanitarian validity contract](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_triggers/humanitarian_validation_triggers.txt), lines 4 to 30, is narrower than generic human identity.
+The [humanitarian validity contract](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_triggers/humanitarian_validation_triggers.txt), lines 4 to 30, is narrower than generic human identity.
 
 The new Sun actions, construction reservations, shipment adapters and mission predicates are proposals requiring verified implementation surfaces.
 Existing function names and unresolved capabilities are collected in [part 6](124_sun_moves_away_spec_part_6_integrations_and_chaos.md) and the [research record](124_sun_moves_away_research_and_sources.md).

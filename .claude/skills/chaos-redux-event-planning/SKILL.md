@@ -5,7 +5,7 @@ description: Use when expanding Chaos Redux event ideas into detailed specificat
 
 # Chaos Redux Event Planning
 
-Use this skill to design or expand events for the Hearts of Iron IV mod Chaos Redux (https://github.com/klimPaskov/Chaos-Redux).
+Use this skill to design or expand events for the Hearts of Iron IV mod Chaos Redux (https://github.com/hoops-mccann-dev/Chaos-Redux).
 
 This skill creates event specifications. It does not implement code. Implementation belongs to `chaos-redux-events`. Visual asset generation and processing belongs to `chaos-redux-event-assets`. Animated sprite planning, frame-sheet requirements, animated portrait packages, and animation handoff details belong to `chaos-redux-frame-animation` when motion is needed. Super-event quote, remark, music, and presentation research belongs to `chaos-redux-super-events`.
 

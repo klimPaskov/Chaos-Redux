@@ -19,7 +19,7 @@ The package does not change the CSV, workbook, repository status, or unrelated e
 
 ## Pinned repository evidence
 
-Repository: `klimPaskov/Chaos-Redux`.
+Repository: `hoops-mccann-dev/Chaos-Redux`.
 Inspected commit: `5212636eef9f9607691ddc1348bddade1bafe0dd`.
 Read-only GitHub access was used.
 No repository files were changed, staged, committed, or pushed.
@@ -38,7 +38,7 @@ The exact source URLs follow the pinned repository pattern below, substituting t
 They are references to retrieve, not a claim that a complete local repository was delivered.
 
 ```text
-https://github.com/klimPaskov/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/<recorded-path>
+https://github.com/hoops-mccann-dev/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/<recorded-path>
 ```
 
 ## Choices made within the expansion request

@@ -3,7 +3,7 @@
 This file separates repository integration and engineering contracts from the idea-first specification.
 It is a planning artifact.
 All newly proposed helper names, paths and event descendants below require collision checks before creation.
-The source-backed observations are pinned to `41bc4e5045a7b5c131be69dda2f08079d478634c` in `klimPaskov/Chaos-Redux`.
+The source-backed observations are pinned to `41bc4e5045a7b5c131be69dda2f08079d478634c` in `hoops-mccann-dev/Chaos-Redux`.
 
 ## Import disposition and future authorization
 

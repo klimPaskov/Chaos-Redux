@@ -205,7 +205,7 @@ No global country-recovery poller is needed to satisfy any scenario. Task-specif
 
 ## Repository evidence and remaining gates
 
-Targeted read-only inspection used `klimPaskov/Chaos-Redux` at commit `a3ef485c5da7e2337122eca04ac65c175050f251`, dated 2026-10-06T15:21:52Z. The packaged `109_fuel_crisis_repository_evidence.json` preserves the source register, Git blob identities, retrieved-copy hashes, and bounded identity searches. The evidence and decisions file records the source links and review limits.
+Targeted read-only inspection used `hoops-mccann-dev/Chaos-Redux` at commit `a3ef485c5da7e2337122eca04ac65c175050f251`, dated 2026-10-06T15:21:52Z. The packaged `109_fuel_crisis_repository_evidence.json` preserves the source register, Git blob identities, retrieved-copy hashes, and bounded identity searches. The evidence and decisions file records the source links and review limits.
 
 | Finding | Exact pinned source |
 | --- | --- |

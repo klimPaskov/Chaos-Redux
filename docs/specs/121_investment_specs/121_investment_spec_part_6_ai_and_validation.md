@@ -6,7 +6,7 @@ Investment gives viable AI minors equal access, then favors useful capacity, sus
 
 This part defines proposed scores and acceptance criteria. Probability tests, HOI4 MCP, installed-game checks and live results remain unrun. Implementation must compare the design's intended subsidy with native construction costs.
 
-The pinned Event 34 target gate admits majors or human players. Investment deliberately replaces that restriction with the broader pool in [Part 1](121_investment_spec_part_1_core.md). Its reservation mechanism is useful precedent, while its recipient gate and lifecycle effects remain with Event 34. Source: [Event 34 triggers](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_triggers/034_industrial_boom_triggers.txt).
+The pinned Event 34 target gate admits majors or human players. Investment deliberately replaces that restriction with the broader pool in [Part 1](121_investment_spec_part_1_core.md). Its reservation mechanism is useful precedent, while its recipient gate and lifecycle effects remain with Event 34. Source: [Event 34 triggers](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_triggers/034_industrial_boom_triggers.txt).
 
 ## 6.2 Legality before preference
 

@@ -21,7 +21,7 @@ Read this entire package, including these controlling specifications:
 
 Also read `README.md`, `121_investment_sources_and_review.md`, `121_investment_source_coverage.json` and `121_investment_repository_evidence.json`. Follow the asset, achievement, decision/mission and goal prompts for their respective deliverables. They supplement the controlling specifications.
 
-The package's repository evidence is pinned to `klimPaskov/Chaos-Redux@41bc4e5045a7b5c131be69dda2f08079d478634c`. Establish the current implementation revision, inspect relevant source changes and resolve real version conflicts before editing. Current repository and installed native definitions govern syntax and available APIs. Preserve the accepted design when adapting its implementation.
+The package's repository evidence is pinned to `hoops-mccann-dev/Chaos-Redux@41bc4e5045a7b5c131be69dda2f08079d478634c`. Establish the current implementation revision, inspect relevant source changes and resolve real version conflicts before editing. Current repository and installed native definitions govern syntax and available APIs. Preserve the accepted design when adapting its implementation.
 
 Use the canonical specialists and ownership sequence in Part 8 where available. Generic source-reader advice in this package is evidence and preparation. It is not a completed canonical production specialist run.
 
@@ -79,7 +79,7 @@ Use shared date, population-loss, building-damage, Chaos, history, cost and achi
 
 ## Technical handoff: Event 35 call envelope
 
-The pinned contract requires all nineteen fields below as normal variables in the receiving country, rather than temporary-only caller values. Every suffix uses the prefix `great_depression_call_`. The current `great_depression_api.contract_version` is 1. Reconcile the installed owner contract before implementation. These are existing envelope fields, not proof that an Investment caller already exists. [Contract source](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_triggers/035_great_depression_decision_triggers.txt) and [version constant](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/script_constants/035_great_depression_constants.txt).
+The pinned contract requires all nineteen fields below as normal variables in the receiving country, rather than temporary-only caller values. Every suffix uses the prefix `great_depression_call_`. The current `great_depression_api.contract_version` is 1. Reconcile the installed owner contract before implementation. These are existing envelope fields, not proof that an Investment caller already exists. [Contract source](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_triggers/035_great_depression_decision_triggers.txt) and [version constant](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/script_constants/035_great_depression_constants.txt).
 
 | Input family | Required suffixes |
 |---|---|

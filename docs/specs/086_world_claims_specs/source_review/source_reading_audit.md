@@ -10,7 +10,7 @@ Archives were enumerated and extracted, not treated as prose. No configuration c
 
 ## Additional full reads recovered through the repository
 
-Repository: `klimPaskov/Chaos-Redux`, pinned commit `33b6946dd923b9fc90fbf29bc5798dce3c76a76f`.
+Repository: `hoops-mccann-dev/Chaos-Redux`, pinned commit `33b6946dd923b9fc90fbf29bc5798dce3c76a76f`.
 
 | File | Read status and significance |
 | --- | --- |
@@ -61,6 +61,6 @@ The user's current Event 086 brief overrides the supplied row's old Germany/Sovi
 ## Useful source paths
 
 Repository evidence can be reopened under:
-`https://github.com/klimPaskov/Chaos-Redux/tree/33b6946dd923b9fc90fbf29bc5798dce3c76a76f`.
+`https://github.com/hoops-mccann-dev/Chaos-Redux/tree/33b6946dd923b9fc90fbf29bc5798dce3c76a76f`.
 
 The specific path and blob identifiers in `source_manifest.json` allow precise recovery without assuming the current default branch still matches the reviewed snapshot. The uploaded archive hashes identify the actual supplied review basis.

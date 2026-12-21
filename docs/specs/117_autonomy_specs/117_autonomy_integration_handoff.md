@@ -8,7 +8,7 @@ The parts express proposed design; this handoff separates that proposal from sou
 
 Use Event 117 Autonomy, original catalog ID 128, only as the imported package planning identity.
 The user approved catalog identity migration on 2026-10-24; the parent owns the catalog mutation. This documentation handoff does not independently authorize runtime remapping.
-The inspected repository is `klimPaskov/Chaos-Redux` at commit `41bc4e5045a7b5c131be69dda2f08079d478634c`.
+The inspected repository is `hoops-mccann-dev/Chaos-Redux` at commit `41bc4e5045a7b5c131be69dda2f08079d478634c`.
 The authoritative workbook is `docs/spreadsheets/chaos_redux_events_catalog.xlsx`.
 Its Events row 118 contains ID 117, 5-Way Civil War, and row 129 contains ID 128, Autonomy.
 The parent-provided pre-migration catalog snapshot reports entries 117 = 5-Way Civil War, 118 = Plague of locust, 128 = Autonomy, and 129 = Shaman, all Unavailable, with no roots reported for the imported identities. The user has since approved adopting planning ID 117 and migrating the catalog; the parent owns recording that change.
