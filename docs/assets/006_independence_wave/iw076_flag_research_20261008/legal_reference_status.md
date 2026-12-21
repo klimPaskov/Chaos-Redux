@@ -4,7 +4,7 @@ Flag-source status remains blocked; no historical flag source was selected or do
 
 The current CXX TGA files have no recoverable source URL, creator, archive, date of use, license, public-domain determination, or attribution in the scoped repository records inspected here.
 
-The 2026-08-02 commit records Klim Pashkov as author and committer of the repository addition, but that does not establish the identity of the original artwork producer or the rights in the artwork.
+The 2026-08-02 commit records Hoops McCann as author and committer of the repository addition, but that does not establish the identity of the original artwork producer or the rights in the artwork.
 
 The 2026-08-03 Event 006 atlas handoff says the ideology variants were copied from the existing reviewed masters and that source and processed masters were retained in Event 006 asset packages; the current Event 006 asset tree contains no CXX-, Hadhramaut-, Qu’aiti-, or Kathiri-named source/master record.
 
