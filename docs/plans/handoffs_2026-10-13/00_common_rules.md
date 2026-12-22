@@ -16,7 +16,7 @@ Work autonomously in the Chaos Redux repo: `C:/Users/klimp/OneDrive/Documents/Pa
 - No world-wide periodic on_actions without the owner's permission.
 - Never add AI attribution to commits. NEVER push. Chaos Redux must not be pushed until the owner says so.
 - Other agents may work in this tree at the same time. Commit only your own paths with `.claude/skills/chaos-redux-shared-git-commit` (temporary index, compare-and-swap `update-ref`). Never `git add -A`, reset, stash, or checkout other paths.
-- Never touch the Windows game, its settings, or a HOI4 instance you did not launch. Live checks use only the isolated Linux game in WSL (Ubuntu-24.04, `/home/klim/games/hoi4`, launcher `C:/Users/klimp/Videos/chaos_redux_trailer/records/cx/wsl_hoi4_launcher.sh`, shared lock `/tmp/hoi4_wsl.lock`, guide `docs/testing/clausewitz_mcp_linux.md`). Hold the lock only while using the game and restore its settings byte-exactly.
+- Never touch the Windows game, its settings, or a HOI4 instance you did not launch. Live checks use only the isolated Linux game in WSL (Ubuntu-24.04, `/home/klim/games/hoi4`, launcher `C:/Users/klimp/Videos/chaos_redux_trailer/records/cx/wsl_hoi4_launcher.sh`, shared lock `/tmp/hoi4_wsl.lock`). Hold the lock only while using the game and restore its settings byte-exactly.
 - Write nothing outside the repo except a short entry in `C:/Users/klimp/Videos/chaos_redux_trailer/records/cx/LEDGER.md`.
 - When an item is done, append your commit hash to its line in the plan file (edit only your own item lines; re-read before each edit).
 

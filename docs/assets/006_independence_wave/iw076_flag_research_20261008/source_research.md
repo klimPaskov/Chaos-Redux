@@ -24,9 +24,9 @@ The five small files are all 10x7, 298 bytes, and SHA-256 462a1ffd42211267839a27
 
 The full alias inventory and per-file hashes are in flag_family_inventory.json and hashes.sha256.
 
-Git commit f5f7aac57cf68f20cbb82cf2a10188b9de33ad16, authored and committed by Klim Pashkov on 2026-08-02, added only the unsuffixed CXX normal, medium, and small TGA files; its message calls the surrounding batch “researched flag triplets” but includes no source, rights, prompt, or attribution record.
+Git commit f5f7aac57cf68f20cbb82cf2a10188b9de33ad16, authored and committed by Hoops McCann on 2026-08-02, added only the unsuffixed CXX normal, medium, and small TGA files; its message calls the surrounding batch “researched flag triplets” but includes no source, rights, prompt, or attribution record.
 
-Git commit a9bb29864dd5effc44b70dbd89a2b70789b6c196, authored and committed by Klim Pashkov on 2026-08-03, added the twelve ideology-suffixed CXX files.
+Git commit a9bb29864dd5effc44b70dbd89a2b70789b6c196, authored and committed by Hoops McCann on 2026-08-03, added the twelve ideology-suffixed CXX files.
 
 The related handoff docs/plans/006_independence_wave_plans/subagent_handoffs/006_flag_atlas_ideology_variant_repair_2026_08_03.md says the suffix files were copied from each tag’s reviewed size master to preserve the existing design across ideology changes, and says the source and processed masters remained in Event 006 asset packages.
 

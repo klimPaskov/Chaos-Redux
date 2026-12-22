@@ -85,9 +85,9 @@ D5. Remove the "Last Fury Standing" focus and merge its purpose into another foc
 
 ## E. Outside the mod
 
-E1. Setup app: live-testing MCP choice step (Clausewitz MCP default with acknowledgement, HOI4 Live Tools experimental) and a Linux setup guide. In progress with the v0.4.0 release job.
-E2. Chaos Redux playtest skill: use the Clausewitz MCP on the Linux game. In progress with the Clausewitz 1.19.3 port job.
-E3. HOI4 Live Tools: rebuild on the Clausewitz MCP approach (live game data, no screenshots or saves, universal, faster). Not now.
+E1. Setup app: live-testing choice step (HOI4 Live Tools) and a Linux setup guide. In progress with the v0.4.0 release job.
+E2. Chaos Redux playtest skill: use HOI4 Live Tools for live testing.
+E3. HOI4 Live Tools: rebuild on a live-game-data approach (no screenshots or saves, universal, faster). Not now.
 
 ## Answered
 

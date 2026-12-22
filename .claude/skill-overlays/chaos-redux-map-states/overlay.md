@@ -36,3 +36,7 @@ The `CLAUDE.md` coding, constants, dynamic-effect, and localisation rules apply 
 **Moving people between states**
 
 Exact civilian transfers, cohort registries, reception ledgers, custody receipts, and transaction-time map projections follow [references/state-ledgers.md](references/state-ledgers.md). Read it before adding any code that debits or credits state population, keeps a cohort across effect chains, or feeds a state map mode. One transfer owner (`civilian_transfer_*`) holds the only physical debit and credit path; owners submit proof and never move population themselves.
+
+### Previews and checklists
+
+Chaos Redux has no `.tools/preview/preview.py` and no `hoi4-project-rules` skill, so there is no preview gallery to record into. Show the candidate or render to the user directly and name what it is (generated, concept or rendered map data). The hidden-idea carrier rule stands on its own here; the kit's `hoi4-project-rules/references/mechanic-checklist.md` is not part of Chaos Redux.

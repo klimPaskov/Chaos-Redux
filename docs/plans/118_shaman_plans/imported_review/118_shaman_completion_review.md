@@ -25,7 +25,7 @@ The applicable current `AGENTS.md`, completion-auditor role and role-mandated ev
 
 The earlier supplied-source gate is recorded in `118_shaman_source_review_evidence.json`: 151 unique text and configuration contents, 193 supplied paths, 3,209,743 unique bytes and five archives. That gate belongs to the parent and source readers. This completion audit checked its structure, relevant source identities and coverage disclosures without claiming to reread all 151 contents. The evidence distinguishes complete direct reading, exact duplicate reuse and verified gap-free same-text reuse from summaries.
 
-Repository evidence is pinned to `klimPaskov/Chaos-Redux` commit `41bc4e5045a7b5c131be69dda2f08079d478634c`. Its records distinguish fetched files from actually read spans. Cultural evidence likewise distinguishes inspected material from abstracts, previews, modern practice and outstanding period verification.
+Repository evidence is pinned to `hoops-mccann-dev/Chaos-Redux` commit `41bc4e5045a7b5c131be69dda2f08079d478634c`. Its records distinguish fetched files from actually read spans. Cultural evidence likewise distinguishes inspected material from abstracts, previews, modern practice and outstanding period verification.
 
 ## Goal fit and accepted-plan disposition
 

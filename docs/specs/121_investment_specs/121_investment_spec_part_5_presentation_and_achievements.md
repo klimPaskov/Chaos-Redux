@@ -121,7 +121,7 @@ For a requested dedicated consumer currently using a shared stand-in, create a n
 The manifest uses unique event-owned filenames.
 Propose new interface/121_investment.gfx for its 24 non-achievement declarations.
 This is a new owner allocation, not an inspected existing path.
-The pinned [Event 34 graphics file](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/interface/034_industrial_boom.gfx) establishes the event-owned report, category, decision, and idea pattern.
+The pinned [Event 34 graphics file](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/interface/034_industrial_boom.gfx) establishes the event-owned report, category, decision, and idea pattern.
 All image dimensions below are output dimensions in pixels.
 Category dimensions are explicit design targets that still require inspection of the actual ordinary-category consumer before production.
 If that consumer differs, record a reviewed dimension amendment rather than silently resize or invent a new UI.
@@ -369,13 +369,13 @@ Convey controlled loss rather than an explosion trophy.
 Each accepted ID requires one original transparent 64x64 subject source and three final 64x64 runtime DDS states directly under gfx/achievements/.
 For each ID above, the exact filenames are its ID followed by .dds, _grey.dds, and _not_eligible.dds.
 These fifteen files are one complete five-achievement requirement set.
-Extend [common/achievements/chaos_redux_achievements.txt](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/achievements/chaos_redux_achievements.txt), preserving its single root unique_id = chaos_redux_achievements.
+Extend [common/achievements/chaos_redux_achievements.txt](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/achievements/chaos_redux_achievements.txt), preserving its single root unique_id = chaos_redux_achievements.
 The inspected economic entries consume durable country proof flags through happened and custom tooltips.
 Publish each Investment proof only after its complete conjunction passes, with its own human/debug/custody guards.
 The existing possible examples do not establish those new guards.
-Add GFX_achievement_<id> and matching grey/not-eligible aliases in [interface/chaosx_achievements.gfx](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/interface/chaosx_achievements.gfx), once per state.
+Add GFX_achievement_<id> and matching grey/not-eligible aliases in [interface/chaosx_achievements.gfx](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/interface/chaosx_achievements.gfx), once per state.
 That file documents stock filename lookup under gfx/achievements/.
-Use [localisation/english/chaosx_achievements_l_english.yml](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/localisation/english/chaosx_achievements_l_english.yml) for <id>_NAME, <id>_DESC and the separate eligibility/condition tooltips.
+Use [localisation/english/chaosx_achievements_l_english.yml](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/localisation/english/chaosx_achievements_l_english.yml) for <id>_NAME, <id>_DESC and the separate eligibility/condition tooltips.
 These pinned observations establish integration surfaces, not native achievement behavior or finished implementation.
 
 Use the supplied immutable achievement_template.png, achievement_template_grey.png, and overlay.png from the current asset skill's achievement template folder.

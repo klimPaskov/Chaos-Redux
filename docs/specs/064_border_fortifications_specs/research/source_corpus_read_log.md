@@ -92,7 +92,7 @@ Every named skill file was read in full. The package applies the rules relevant 
 
 ## Connected repository inspection
 
-The connected `klimPaskov/Chaos-Redux` repository was inspected after the supplied corpus read. The following current sources informed the reconciliation note:
+The connected `hoops-mccann-dev/Chaos-Redux` repository was inspected after the supplied corpus read. The following current sources informed the reconciliation note:
 
 - `events/064_border_forts.txt`
 - `localisation/english/064_border_forts_l_english.yml`

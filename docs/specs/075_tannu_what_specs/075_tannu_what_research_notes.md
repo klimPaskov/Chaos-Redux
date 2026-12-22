@@ -38,7 +38,7 @@ Reading the supplied skill text is not the same as reading every linked dependen
 
 ## S03 · Existing repository root event
 
-**Repository:** `klimPaskov/Chaos-Redux`  
+**Repository:** `hoops-mccann-dev/Chaos-Redux`  
 **Inspected commit:** `879b3007d3b6bf75c726c11635473fccda45c569`  
 **File:** `events/075_tannu_tuva_joins_allies.txt`  
 **Blob SHA:** `fa3084e957fa7ac27b58ceb9f5feebf4754134c7`  

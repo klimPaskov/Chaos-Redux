@@ -41,7 +41,7 @@ All eight specifications are controlling documents. The shorter prompts are exec
 
 The root assistant and three source readers collectively read all **152 distinct supplied text files**, covering **194 text occurrences**, **five archive occurrences** and **3,211,939 distinct text bytes**, before substantive design and repository work. Distinct versions were read separately. Exact duplicate copies were matched by SHA-256. Initially truncated source ranges were reread before the gate passed. The ledger reports team coverage and does not claim that one reader personally read every file.
 
-Repository research is pinned to `klimPaskov/Chaos-Redux@41bc4e5045a7b5c131be69dda2f08079d478634c`. Those external files received the relevant inspections described in the evidence record. Full repository review is not claimed. Future implementation must follow current `AGENTS.md`, read owning skills and task-relevant references, and inspect current definitions/callers that it changes. Reuse evidence while inputs remain unchanged; re-read and recheck changed inputs.
+Repository research is pinned to `hoops-mccann-dev/Chaos-Redux@41bc4e5045a7b5c131be69dda2f08079d478634c`. Those external files received the relevant inspections described in the evidence record. Full repository review is not claimed. Future implementation must follow current `AGENTS.md`, read owning skills and task-relevant references, and inspect current definitions/callers that it changes. Reuse evidence while inputs remain unchanged; re-read and recheck changed inputs.
 
 ## Installation and use
 

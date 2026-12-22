@@ -146,5 +146,5 @@ Current completed work is the reviewed design and targeted source analysis. Curr
 [E3]: ../../plans/119_mistresses_plans/imported_review/119_mistresses_source_evidence.md#provided-project-contracts "Planning and named-scenario evaluation contract | .claude/skills/chaos-redux-event-planning/SKILL.md"
 [E4]: ../../plans/119_mistresses_plans/imported_review/119_mistresses_source_evidence.md#provided-project-contracts "Explicit live testing and supported process rules | .claude/skills/chaos-redux-debug-playtest/SKILL.md"
 [E5]: ../../plans/119_mistresses_plans/imported_review/119_mistresses_source_evidence.md#provided-project-contracts "Read-only text-save evidence contract | .claude/skills/chaos-redux-save-inspection/SKILL.md"
-[E6]: https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/script_constants/chaos_unit_family_registry_constants.txt "Unit family registry identity and visual contracts"
-[E7]: https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/chaos_unit_family_registry_effects.txt "Unit family callback and cost defaults"
+[E6]: https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/script_constants/chaos_unit_family_registry_constants.txt "Unit family registry identity and visual contracts"
+[E7]: https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/chaos_unit_family_registry_effects.txt "Unit family callback and cost defaults"

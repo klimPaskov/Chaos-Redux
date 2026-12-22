@@ -18,7 +18,7 @@ This is a planning handoff.
 No Event 105 gameplay implementation, registry generator, runtime pool, generated final asset, HOI4 inspection artifact, or live playtest was produced here.
 The named helper and file proposals below are implementation targets, not claims that those definitions already exist.
 
-All public repository inspection is pinned to commit a3ef485c5da7e2337122eca04ac65c175050f251 in klimPaskov/Chaos-Redux.
+All public repository inspection is pinned to commit a3ef485c5da7e2337122eca04ac65c175050f251 in hoops-mccann-dev/Chaos-Redux.
 The supplied source bundle was the planning-session workflow authority where it differed from that checkout.
 Current repository AGENTS.md and owner skills govern future implementation workflow.
 The current user brief governs Event 105 and the connection to Rule 104.

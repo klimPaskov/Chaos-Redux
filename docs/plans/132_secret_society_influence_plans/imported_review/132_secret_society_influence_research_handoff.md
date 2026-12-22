@@ -30,8 +30,8 @@ The current instructions do not authorize unsupported claims about tool executio
 | Existing source descriptions and remembered numbers for connected events disagree | Resolve Agency Upgrade, Widespread Mutiny, Warlords and The Book by their current owning files and behavior. Do not copy an old catalog number into a new integration. |
 | Editable catalog authority is `docs/spreadsheets/chaos_redux_events_catalog.xlsx` | Make bounded workbook edits through the project workflow, preserve its features and generate the CSV using `.tools/export_event_catalog_csv.py`. The supplied CSV is evidence, not the editable authority. |
 
-The inspected [runtime cluster constants](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/script_constants/event_cluster_constants.txt) establish the live cluster numbering and severity floors.
-The [shared identifier registry](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/docs/specs/shared_identifier_registry.md) preserves imported proposals and reserved identities.
+The inspected [runtime cluster constants](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/script_constants/event_cluster_constants.txt) establish the live cluster numbering and severity floors.
+The [shared identifier registry](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/docs/specs/shared_identifier_registry.md) preserves imported proposals and reserved identities.
 It contained no Event 132 import entry in the inspected version.
 Its older reservation comments do not override an actually occupied runtime cluster.
 
@@ -42,7 +42,7 @@ Use the user's project status rules after actual integration, and never mark thi
 
 ## Pinned repository baseline
 
-Read-only inspection used `klimPaskov/Chaos-Redux` at commit [`41bc4e5045a7b5c131be69dda2f08079d478634c`](https://github.com/klimPaskov/Chaos-Redux/commit/41bc4e5045a7b5c131be69dda2f08079d478634c), whose author date is 18 October 2026.
+Read-only inspection used `hoops-mccann-dev/Chaos-Redux` at commit [`41bc4e5045a7b5c131be69dda2f08079d478634c`](https://github.com/hoops-mccann-dev/Chaos-Redux/commit/41bc4e5045a7b5c131be69dda2f08079d478634c), whose author date is 18 October 2026.
 The supplied source archive is dated 24 October 2026.
 Repository evidence describes that pinned implementation, while the newer supplied project guidance remains relevant to the requested workflow.
 Refresh only changed, relevant source before implementation.
@@ -55,20 +55,20 @@ Candidate multipliers are 4, 2, 1 and 0 at loads 0, 1, 2 and 3 and are applied a
 The load is derived from active providers, so Event 132 needs one owned provider rather than another persistent shared counter.
 Its lodges, contracts and missions remain one local event contribution.
 The existing provider-exclusion helper is specifically tailored to Random Terror and cannot be assumed to implement this event's continuation.
-The fixed-target adapter is not implemented in the inspected source. [Admission triggers](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_triggers/individual_crisis_targeting_triggers.txt#L12-L115), [candidate weighting](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/individual_crisis_targeting_effects.txt#L9-L82).
+The fixed-target adapter is not implemented in the inspected source. [Admission triggers](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_triggers/individual_crisis_targeting_triggers.txt#L12-L115), [candidate weighting](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/individual_crisis_targeting_effects.txt#L9-L82).
 
 ### Investigation and character ownership
 
 Event 039 contains a useful pattern in which public investigation remains available without agency ownership while applicable intelligence capabilities shorten an objective.
 Its opening eligibility favors majors or player countries, which conflicts with this brief's ordinary AI-minor eligibility.
 Copying its host gate would remove requested gameplay.
-The current Event 039 document also calls its implementation incomplete, so it is a pattern reference rather than a certificate of complete reusable behavior. [Event root](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/events/039_murder_mystery.txt), [agency timing branch](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/039_murder_mystery_decision_effects.txt#L591-L594), [event documentation](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/docs/events/039_murder_mystery.md#L15-L20).
+The current Event 039 document also calls its implementation incomplete, so it is a pattern reference rather than a certificate of complete reusable behavior. [Event root](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/events/039_murder_mystery.txt), [agency timing branch](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/039_murder_mystery_decision_effects.txt#L591-L594), [event documentation](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/docs/events/039_murder_mystery.md#L15-L20).
 
 Its inspected decision adapter binds delayed objectives to the actual recipient and target, freezes start state, rejects competing objectives and removes real missions during cleanup.
 Its character API documents narrow identity and successor safeguards.
 These support Event 132's actor, institution and generation ownership requirements.
 They do not establish a general evidence-as-guilt API or permission to delete advisers and generals.
-Event 132 needs its own connection facts, protected roles, payments and completion receipts. [Recipient binding](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/039_murder_mystery_decision_effects.txt#L166-L249), [objective launch](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/039_murder_mystery_decision_effects.txt#L500-L661), [mission cleanup](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/039_murder_mystery_decision_effects.txt#L270-L330).
+Event 132 needs its own connection facts, protected roles, payments and completion receipts. [Recipient binding](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/039_murder_mystery_decision_effects.txt#L166-L249), [objective launch](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/039_murder_mystery_decision_effects.txt#L500-L661), [mission cleanup](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/039_murder_mystery_decision_effects.txt#L270-L330).
 
 Only the character API contract and selected call sites were inspected for some underlying transactions.
 Complete cost, refund, safe-target and completion predicate implementations were outside this bounded research pass.
@@ -78,15 +78,15 @@ Any promoted helper needs its real definition and callers reviewed before reuse.
 
 Event 021 provides relevant front ownership, territory validation, separate force and stock ratios, post-split receipts and failure rollback patterns.
 Those are useful foundations for a reviewed adapter owned by the relevant system.
-They do not prove that its ordinary entry point meets this event's cause or country contract. [Front ledger](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/021_random_civil_war_front_ledger_effects.md), [separate ratios and remnant viability](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/021_random_civil_war_parent_effects.txt#L2732-L2963), [actual force receipts](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/021_random_civil_war_parent_effects.txt#L3250-L3271).
+They do not prove that its ordinary entry point meets this event's cause or country contract. [Front ledger](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/021_random_civil_war_front_ledger_effects.md), [separate ratios and remnant viability](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/021_random_civil_war_parent_effects.txt#L2732-L2963), [actual force receipts](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/021_random_civil_war_parent_effects.txt#L3250-L3271).
 
 The ordinary executor explicitly chooses a different rebel ideology from the host's ideology.
 Reusing it unchanged would impose an unsupported political transformation.
-Its same-tag control contest remains one belligerent and does not satisfy the requested real civil war. [Ordinary executor](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/021_random_civil_war_parent_effects.txt#L4702-L4807), [same-tag contest](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/021_random_civil_war_parent_effects.txt#L5633-L5749).
+Its same-tag control contest remains one belligerent and does not satisfy the requested real civil war. [Ordinary executor](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/021_random_civil_war_parent_effects.txt#L4702-L4807), [same-tag contest](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/021_random_civil_war_parent_effects.txt#L5633-L5749).
 
 The inspected offline effects reference demonstrates native civil-war state filters, several proportional force fields and an inherited-ideology example whose original ruling-party handling also changes.
 It does not verify two simultaneously unchanged sides of the same ideology.
-It also does not establish exact transfer of a list of commander-selected division IDs. [Offline native reference](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/paradox_wiki/Effects%20-%20Hearts%20of%20Iron%204%20Wiki.md#L1613-L1631).
+It also does not establish exact transfer of a list of commander-selected division IDs. [Offline native reference](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/paradox_wiki/Effects%20-%20Hearts%20of%20Iron%204%20Wiki.md#L1613-L1631).
 
 The implementation must resolve native split semantics, exact force-allocation capability and national-content restoration using relevant current source and available validation.
 If a promised split cannot be implemented faithfully, retain that precise unresolved feature and its evidence.
@@ -96,10 +96,10 @@ Complete all unaffected implementation work while resolving the adapter.
 ### Connected events
 
 The inspected Event 083 file actually grants a random agency upgrade, supporting a bounded connection to real investigative capability.
-Its broad every-country dispatch is its own event behavior and should not be imported as a new Event 132 world scan. [Agency Upgrade implementation](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/events/083_agency_upgrade.txt).
+Its broad every-country dispatch is its own event behavior and should not be imported as a new Event 132 world scan. [Agency Upgrade implementation](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/events/083_agency_upgrade.txt).
 
 Event 052's inspected specification describes a temporary information breach with its own Exposure value and deliberately unresolved ultimate cause.
-Event 132 must not claim every such leak, spend that event's value or replace its incident ownership. [Information-leak identity](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/docs/specs/052_intel_leaked_specs/specs/052_intel_leaked_spec_part_1_core_incident.md#L13-L36), [information boundaries](https://github.com/klimPaskov/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/docs/specs/052_intel_leaked_specs/specs/052_intel_leaked_spec_part_1_core_incident.md#L119-L174).
+Event 132 must not claim every such leak, spend that event's value or replace its incident ownership. [Information-leak identity](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/docs/specs/052_intel_leaked_specs/specs/052_intel_leaked_spec_part_1_core_incident.md#L13-L36), [information boundaries](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/docs/specs/052_intel_leaked_specs/specs/052_intel_leaked_spec_part_1_core_incident.md#L119-L174).
 
 Secret Alliance remains a covert partnership between states according to the supplied catalog.
 No complete Event 011 runtime implementation was audited here.

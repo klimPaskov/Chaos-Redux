@@ -14,7 +14,7 @@ The prompts specify the missing work for implementation, but writing those promp
 
 ## Repository reference
 
-Repository: `klimPaskov/Chaos-Redux`.
+Repository: `hoops-mccann-dev/Chaos-Redux`.
 Review reference commit: `879b3007d3b6bf75c726c11635473fccda45c569`.
 The early discovery calls used the default branch before the revision was pinned.
 Later bounded source reads used the pinned reference where available.

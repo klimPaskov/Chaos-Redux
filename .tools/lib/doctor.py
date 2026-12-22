@@ -68,15 +68,15 @@ def mcp_item(repo_root: Path) -> Item:
 		command = str(servers["hoi4_agent_tools"]["command"])
 	except (OSError, ValueError, KeyError, AttributeError):
 		return Item("HOI4 Agent Tools", False, False, "no hoi4_agent_tools server in .mcp.json (changed-file script validation)",
-			"install it with HOI4 Mod Setup or `python .tools/mcp/bootstrap_hoi4_agent_tools.py`")
+			"install it with HOI4 Agentic Setup or `python .tools/mcp/bootstrap_hoi4_agent_tools.py`")
 	found = shutil.which(command) or (command if Path(command).is_file() else None)
 	if found is None:
 		return Item("HOI4 Agent Tools", False, False, f"`{command}` not found (changed-file script validation)",
-			"install it with HOI4 Mod Setup or `python .tools/mcp/bootstrap_hoi4_agent_tools.py`")
+			"install it with HOI4 Agentic Setup or `python .tools/mcp/bootstrap_hoi4_agent_tools.py`")
 	missing = missing_server_paths(servers["hoi4_agent_tools"])
 	if missing:
 		return Item("HOI4 Agent Tools", False, False, f"server path missing: {', '.join(missing)} (changed-file script validation)",
-			"reinstall it with HOI4 Mod Setup, or point `.mcp.json` at the installed runtime")
+			"reinstall it with HOI4 Agentic Setup, or point `.mcp.json` at the installed runtime")
 	return Item("HOI4 Agent Tools", True, False, found, "")
 
 

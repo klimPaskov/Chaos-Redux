@@ -36,7 +36,7 @@ No final quotation, historical purge text, or super-event audio was taken from t
 
 ## Connected repository evidence
 
-Repository: `klimPaskov/Chaos-Redux`
+Repository: `hoops-mccann-dev/Chaos-Redux`
 
 Pinned search revision: `879b3007d3b6bf75c726c11635473fccda45c569`
 

@@ -6,19 +6,19 @@ Repository revision inspected: `33b6946dd923b9fc90fbf29bc5798dce3c76a76f`.
 
 **R1. Current Event 088 implementation.** Full file read. The country event is `chaosx.nr88.1`, its option chooses `get_random_sea_region`, and a country loop invokes `add_mines` through an inline meta-effect. This supports the old-behavior diagnosis and the need to separate acknowledgment from global mutation. It does not verify the active engine's cap or mine aggregation.
 
-`https://github.com/klimPaskov/Chaos-Redux/blob/33b6946dd923b9fc90fbf29bc5798dce3c76a76f/events/088_mines.txt`
+`https://github.com/hoops-mccann-dev/Chaos-Redux/blob/33b6946dd923b9fc90fbf29bc5798dce3c76a76f/events/088_mines.txt`
 
 **R2. Legacy localisation.** Search excerpt read. It describes one random sea region and has a generic acknowledgment. Replace it through the direction-only handoff after implementing the new world change.
 
-`https://github.com/klimPaskov/Chaos-Redux/blob/33b6946dd923b9fc90fbf29bc5798dce3c76a76f/localisation/english/088_mines_l_english.yml`
+`https://github.com/hoops-mccann-dev/Chaos-Redux/blob/33b6946dd923b9fc90fbf29bc5798dce3c76a76f/localisation/english/088_mines_l_english.yml`
 
 **R3. Random-region helper.** The supplied Markdown helper registry was read fully and connected source search confirms a curated literal random list. The helper is not a current-map enumeration API. Its full connected TXT implementation was not fetched.
 
-`https://github.com/klimPaskov/Chaos-Redux/blob/33b6946dd923b9fc90fbf29bc5798dce3c76a76f/common/scripted_effects/chaosx_dynamic_effects.txt`
+`https://github.com/hoops-mccann-dev/Chaos-Redux/blob/33b6946dd923b9fc90fbf29bc5798dce3c76a76f/common/scripted_effects/chaosx_dynamic_effects.txt`
 
 **R4. Cluster documentation.** Connected excerpt read. It lists Sudden Abundance with Event 032 included, while the supplied cluster export omits 032. Neither observed list includes 088. The user's explicit 088 Medium assignment controls the requested change, but unrelated membership and status differences remain untouched until the workbook/runtime comparison.
 
-`https://github.com/klimPaskov/Chaos-Redux/blob/33b6946dd923b9fc90fbf29bc5798dce3c76a76f/docs/systems/event_system/event_clusters.md`
+`https://github.com/hoops-mccann-dev/Chaos-Redux/blob/33b6946dd923b9fc90fbf29bc5798dce3c76a76f/docs/systems/event_system/event_clusters.md`
 
 **R5. Offline wiki references.** An Effects search excerpt states that `add_mines` adds mines to a region for the current country. A Scopes fetch was truncated after its initial portion. Map and AI searches supplied only bounded excerpts. These references help locate the native questions but do not close installed-game verification.
 

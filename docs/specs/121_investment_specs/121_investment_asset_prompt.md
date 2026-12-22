@@ -22,7 +22,7 @@ Read these eight files in full before assigning production:
 
 Read current AGENTS.md, chaos-redux-subagents, and the current chaos-redux-event-assets skill with its reference-library, manifest-and-lineage, event-images-and-flags, and icon-and-ui-families references.
 Use the actual active runtime and source revision.
-The planning reference is klimPaskov/Chaos-Redux at 41bc4e5045a7b5c131be69dda2f08079d478634c, not proof that the present checkout or tools match it.
+The planning reference is hoops-mccann-dev/Chaos-Redux at 41bc4e5045a7b5c131be69dda2f08079d478634c, not proof that the present checkout or tools match it.
 
 ## Reconcile the accepted consumers
 

@@ -44,7 +44,7 @@ Parts 1–12 are carried forward unchanged. The complete original brief was read
 
 The default-branch commit itself was not refreshed in this pass. Blob identities above describe the exact returned file versions. Stage 8's commit `5212636eef9f9607691ddc1348bddade1bafe0dd` is historical evidence only.
 
-Canonical source locations are the repository paths above in `klimPaskov/Chaos-Redux`. Current supplied skills take precedence over stale documentation about which tag-audit utility is live. The country-registry guide's older utility reference does not authorize an archived validator as current acceptance evidence.
+Canonical source locations are the repository paths above in `hoops-mccann-dev/Chaos-Redux`. Current supplied skills take precedence over stale documentation about which tag-audit utility is live. The country-registry guide's older utility reference does not authorize an archived validator as current acceptance evidence.
 
 ## Corrections and unchanged sources
 

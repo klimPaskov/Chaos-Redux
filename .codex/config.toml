@@ -20,7 +20,7 @@ tool_timeout_sec = 600
 default_tools_approval_mode = "auto"
 
 # hoi4-imagegen: HOI4 asset families, processing and install (tools hoi4.image_*). Release binary under
-# .tools/image_generation/hoi4-imagegen/, installed the way HOI4 Mod Setup installs it.
+# .tools/image_generation/hoi4-imagegen/, installed the way HOI4 Agentic Setup installs it.
 [mcp_servers.hoi4_imagegen]
 command = ".tools/image_generation/hoi4-imagegen/0.3.6/hoi4-imagegen-mcp.exe"
 args = ["--project-root", "."]
@@ -38,16 +38,6 @@ args = []
 startup_timeout_sec = 30
 tool_timeout_sec = 1800
 default_tools_approval_mode = "auto"
-
-# Preferred isolated Linux game integration; see docs/testing/clausewitz_mcp_linux.md.
-# The bridge selects only reviewed ELF build-ID tables, blocks unverified target tools, and requires this job's WSL lease for live calls.
-[mcp_servers.clausewitz_linux]
-enabled = true
-required = false
-command = "wsl.exe"
-args = ["-d", "Ubuntu-24.04", "-u", "klim", "--exec", "/home/klim/tools/Clausewitz-MCP/.venv/bin/python", "-B", "/home/klim/tools/Clausewitz-MCP/chaosx_bridge.py", "--job", "clausewitz_linux", "serve"]
-startup_timeout_sec = 60
-tool_timeout_sec = 180
 
 # Production Meshy route. The wrapper enforces the MESHY_API_KEY gate and
 # reads the exact package and SDK versions from the dependency lock.

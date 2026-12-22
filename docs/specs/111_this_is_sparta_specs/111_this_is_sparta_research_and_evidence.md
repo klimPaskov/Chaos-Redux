@@ -46,7 +46,7 @@ For 3D production, the current skill requires modern designed-artwork references
 
 ## Repository observations
 
-The actual targeted pass used connected GitHub tools against `klimPaskov/Chaos-Redux`, pinned to commit `a3ef485c5da7e2337122eca04ac65c175050f251`. Root independently fetched the legacy catalog rows as well. The full pass, blob identities and precise processed spans are in [Repository evidence](evidence/111_this_is_sparta_repository_evidence.md) and its JSON read register.
+The actual targeted pass used connected GitHub tools against `hoops-mccann-dev/Chaos-Redux`, pinned to commit `a3ef485c5da7e2337122eca04ac65c175050f251`. Root independently fetched the legacy catalog rows as well. The full pass, blob identities and precise processed spans are in [Repository evidence](evidence/111_this_is_sparta_repository_evidence.md) and its JSON read register.
 
 | Observation | Evidence and implication |
 | --- | --- |

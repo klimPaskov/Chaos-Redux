@@ -49,7 +49,7 @@ Every uploaded project source file listed below was read in full before the spec
 
 ## External repository inspection
 
-After the uploaded source pass, the current `klimPaskov/Chaos-Redux` repository was inspected through the connected GitHub source. The inspected surfaces included the live Event 16 script, Event 16 localisation, Event 16 idea, event category registration, scientist-character examples, special-project paths, and an existing full planning package used as a structural precedent.
+After the uploaded source pass, the current `hoops-mccann-dev/Chaos-Redux` repository was inspected through the connected GitHub source. The inspected surfaces included the live Event 16 script, Event 16 localisation, Event 16 idea, event category registration, scientist-character examples, special-project paths, and an existing full planning package used as a structural precedent.
 
 ## Process limitation
 

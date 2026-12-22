@@ -24,3 +24,7 @@ The `CLAUDE.md` coding, constants, and localisation rules apply and are not repe
 4. Strategy values stack across every active block of the same type and target, so a Chaos override of a vanilla strategy must exclude the vanilla block's countries or add a compensating value. (Chaos Redux wording differs from the kit)
 5. Every changed weighted surface (`ai_will_do`, `ai_chance`, MTTH-backed scores, random lists, strategy factors, special-project weights) goes through `chaosx_ai_probability_auditor`. Keep the before-state: audits store theirs under `docs/testing/<date>_<topic>_before/`. Report score separately from probability, and state any assumption the analyzer could not model.
 6. Event firing weights (the dynamic major-event pool) are documented in `docs/systems/event_system/dynamic_major_event_weights.md`; they are not AI strategy.
+
+### Live testing
+
+Chaos Redux records no in-game testing answer and has no `hoi4-live-playtest` skill. Agents never launch Hearts of Iron IV on their own initiative; a live test runs only through `chaos-redux-debug-playtest` when the user invokes it or asks for one (AGENTS.md). Otherwise list exactly what the user should check in game.

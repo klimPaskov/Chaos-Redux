@@ -16,7 +16,7 @@ File and package ownership uses 072.
 
 ## Repository inspection
 
-The inspected repository is klimPaskov/Chaos-Redux at commit 879b3007d3b6bf75c726c11635473fccda45c569.
+The inspected repository is hoops-mccann-dev/Chaos-Redux at commit 879b3007d3b6bf75c726c11635473fccda45c569.
 This is a pinned observed revision, not a claim that the implementation checkout will still match it.
 
 | Reference | File or surface | Reading status | Result used |

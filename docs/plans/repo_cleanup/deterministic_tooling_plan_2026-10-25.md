@@ -139,7 +139,7 @@ Reference classes: **A** active instructions (`CLAUDE.md`, skills, agents, `docs
 | Tool | Purpose | Refs | Result | Action | Reason |
 |---|---|---|---|---|---|
 | `gfx/gfx.py`, `test_gfx.py` | Alpha, size, counter, DDS, defringe, sheets | A (own README), H (2,600+ handoffs) | tests pass | **Improve** | Add `sprites`, `flags`, binary checks and `profiles.json` |
-| `live_testing/clausewitz_linux.py` and test | WSL MCP bridge | A | not run | **Keep** | Required runtime adapter; its `/home/klim/...` WSL paths stay as adapter configuration (D13) |
+| `live_testing/` bridge and test | retired external live-testing bridge | A | not run | **Removed** | Retired with the external live-testing option; HOI4 Live Tools is the live route |
 | `3d_pipeline/**` | Meshy, Blender, PDX and texture pipeline | A | not run | **Keep**; document test command | 29 `unittest` tests have no documented run command; it carries three more Clausewitz readers |
 | skill `chaos-redux-event-assets/tools/convert_to_dds.py` | Canonical BGRA DDS writer | A (19 refs), Imp | not run | **Keep** | Single canonical writer |
 | skill `tools/create_advisor_icon.py` | Advisor card compositor | A | not run | **Improve** | Has its own `write_bgra_dds` at line 802; delegate to the canonical writer |
@@ -178,7 +178,7 @@ An unreferenced passing test is not dead; it gains a README index row and stays.
 
 ### 2.6 Documentation gaps
 
-`.tools/README.md` requires every tool to be documented, but omits `check_planning_identifiers`, `check_structural_indentation`, `report_colour_audit`, `build_event016_transit_state_catalog`, both Mengele audits, every `test_*.py`, and the `tests/`, `validation/`, `gfx/` and `live_testing/` folders.
+`.tools/README.md` requires every tool to be documented, but omits `check_planning_identifiers`, `check_structural_indentation`, `report_colour_audit`, `build_event016_transit_state_catalog`, both Mengele audits, every `test_*.py`, and the `tests/`, `validation/` and `gfx/` folders.
 No active document says how to run the maintained tests; the cleanup skill says only "run any touched `.tools/test_*`".
 
 ## 3. Where deterministic automation belongs
@@ -333,7 +333,7 @@ Exceptions must be written as a file-level or line-level suppression with a reas
   formables/               generate_formable_state_puzzle_runtime.mjs*
   events/                  event-scoped static validators that are still maintained (Event 006, 028, 033)*
   tests/                   all maintained regression tests: tests/events/<id>/, tests/systems/<system>/, tests/fixtures/
-  sync/  wiki/  live_testing/  3d_pipeline/   unchanged
+  sync/  wiki/  3d_pipeline/   unchanged
 ```
 
 Rows marked `*` follow the keep actions in section 2; the two Mengele audits are retired (D12) and do not move.
@@ -458,7 +458,7 @@ Each entry gives the question, the decision, and the evidence it rests on.
   - `validate_033_acid_rain.py` found a real defect. The workbook row says the rain exposes "the inhabited states in its path"; the in-game `acid_rain.event_details.description` says "the inhabited states registered at formation". The workbook row is corrected to match the localisation through `chaos-redux-xlsx`, the CSVs are re-exported, and the validator is kept.
   - `validate_028_availability.py` is outdated. `chaosx.nr28.8` gained an `immediate` block that only calls `asteroid_incoming_refresh_board_ready`, from the deliberate target-board change of 4 October. The assertion is relaxed to allow exactly that refresh call; the rest of the validator is kept.
   - `audit_mengele_conventional_incident_contract.mjs` and `audit_mengele_project_adapter_contract.mjs` are retired to `.tmp/archive/` (recoverable from Git history). Each embeds its own script interpreter that breaks whenever source uses a trigger it does not model, here `request_is_deployment`. Active references in `common/**/*.md` are updated in the same commit.
-- **D13 Machine-specific paths.** Decision: tools read the game directory from the `HOI4_GAME_DIR` environment variable, defaulting to `C:/Program Files (x86)/Steam/steamapps/common/Hearts of Iron IV`. This covers the two main audits, `3d_pipeline/review/provider_intake.py` and the two Event 012 JS tests, and the generic package port reuses it. `live_testing/clausewitz_linux.py` keeps its WSL paths, which belong to its runtime adapter configuration.
+- **D13 Machine-specific paths.** Decision: tools read the game directory from the `HOI4_GAME_DIR` environment variable, defaulting to `C:/Program Files (x86)/Steam/steamapps/common/Hearts of Iron IV`. This covers the two main audits, `3d_pipeline/review/provider_intake.py` and the two Event 012 JS tests, and the generic package port reuses it.
 
 ## 13. Implementation record
 
@@ -575,7 +575,7 @@ Status: `implemented`. Requested by the user after step 8 ("everything must be f
 
 - **Setup.** `check.py doctor` (shared `lib/doctor.py`) reports Python, the packages in the new `.tools/requirements.txt`, the game folder, git, uv, the HOI4 Agent Tools command and the machine-local ignores, with the fix for each, and exits 0 when a `full` run has what it needs. `lib/game.py` resolves the game folder from `HOI4_GAME_DIR`, then the gitignored `.tools/local_settings.json` (`doctor --save-game-dir`), then the Steam libraries (default folders, the Windows registry, `libraryfolders.vdf`). `quality.py --adopt` records files the baseline has never seen, so a mod's pre-existing tools start clean while recorded files stay ratcheted. A check that cannot run points at `doctor`. `test_game_dir.py` covers the lookup order and `doctor --save-game-dir`.
 - **Fresh install.** A disposable mod received exactly the files of the package components `runtime.agent_sync`, `core.skills`, `core.subagents`, `core.claude.instructions`, `core.agents` and `runtime.claude.mcp`, plus sample content and a tool file of its own. After the installer's normal steps (synchronizers, `quality.py --adopt`), `doctor` and `check.py full` exited 0. The run found two package defects, both fixed: the generators check failed for a mod without `.claude/agents`, and nothing installed the check dependencies. On this machine the global npm `hoi4-agent-tools` 3.9.0 fails at startup, so `script-validate` is skipped there; the pinned private runtimes work, and the HOI4 Mod Setup worker was told.
-- **Generic package.** [klimPaskov/Agentic-HOI4-Modding#29](https://github.com/klimPaskov/Agentic-HOI4-Modding/pull/29) carries the setup work; the shared-tool lock now holds 30 files. The HOI4 Mod Setup session was asked to install the dependencies, write `.tools/local_settings.json`, run `quality.py --adopt`, ensure the ignores, merge section 4a into existing instructions, fill `project_settings.json` and `gfx/settings.json` from the mod name and prefix, and verify with a disposable install.
+- **Generic package.** [hoops-mccann-dev/Agentic-HOI4-Modding#29](https://github.com/hoops-mccann-dev/Agentic-HOI4-Modding/pull/29) carries the setup work; the shared-tool lock now holds 30 files. The HOI4 Mod Setup session was asked to install the dependencies, write `.tools/local_settings.json`, run `quality.py --adopt`, ensure the ignores, merge section 4a into existing instructions, fill `project_settings.json` and `gfx/settings.json` from the mod name and prefix, and verify with a disposable install.
 - **Hand-offs closed.**
   - The 13 focus sizes are now 94x86 by transparent padding, with one wider icon downscaled once.
   - The 11 opaque idea, focus and decision canvases now have alpha. Ten painted scenes turn their dark vignette into an edge fade; the glow icon is unmultiplied from black. The interior pixels are unchanged and the dark composites match the originals.

@@ -12,7 +12,7 @@ Distinguish user requirements, author-developed design proposals, observed sourc
 
 ## Repository revision inspected
 
-Repository: `klimPaskov/Chaos-Redux`.
+Repository: `hoops-mccann-dev/Chaos-Redux`.
 
 The targeted repository reads used revision `879b3007d3b6bf75c726c11635473fccda45c569`. This identifies the inspected material. It is not a claim that this revision matches the user's current local worktree or is the newest available commit.
 

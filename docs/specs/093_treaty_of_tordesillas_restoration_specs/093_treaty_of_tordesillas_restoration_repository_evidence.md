@@ -2,7 +2,7 @@
 
 ## Inspected boundary
 
-Repository: `klimPaskov/Chaos-Redux`. Default branch reported as `master`. Content inspection was pinned to `5212636eef9f9607691ddc1348bddade1bafe0dd`, not an assumed current local working tree. No repository files were changed and no commit was made.
+Repository: `hoops-mccann-dev/Chaos-Redux`. Default branch reported as `master`. Content inspection was pinned to `5212636eef9f9607691ddc1348bddade1bafe0dd`, not an assumed current local working tree. No repository files were changed and no commit was made.
 
 ## Old behavior replaced by this design
 

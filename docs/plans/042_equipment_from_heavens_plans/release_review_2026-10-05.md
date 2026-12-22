@@ -53,7 +53,7 @@ The requested exact combat-loss proof remains blocked, and no weaker requirement
 Required final MCP comparison and shared-detail visual evidence remain open; no render artifact or validation.json was available to inspect for those calls.
 Catalog wording is queued for the catalog owner under the task prohibition on workbook/CSV edits.
 Existing uncommitted shared registration, log, cluster, evolution and Settings integration hunks are preserved for their owners; the isolated commit contains only this owner's one-line caller initialization in Settings.
-The original uncommitted rework author could not be identified. Klim Pashkov added the plural localisation file in 794b31a7b; no historical rename commit exists.
+The original uncommitted rework author could not be identified. Hoops McCann added the plural localisation file in 794b31a7b; no historical rename commit exists.
 Tier-4 airframes/jets and special families outside the verified allowlist are existing documented exclusions, not new substitutes introduced by this repair.
 No additional fallback or gameplay simplification is introduced; report consolidation and within-count accident replacement are explicit G6 owner design decisions.
 

@@ -16,7 +16,7 @@ Historical flag source: none selected; the two web searches documented in source
 
 Related identity source: the parent-reported QDL catalogue entry for separate 1937 and 1939 Qu’aiti and Kathiri treaty records is summarized in qdl_catalogue_evidence.md; it is not a flag-design or rights source.
 
-Creator or archive: unknown for the underlying artwork; the repository addition commits list Klim Pashkov as author and committer, which does not establish original artwork authorship.
+Creator or archive: unknown for the underlying artwork; the repository addition commits list Hoops McCann as author and committer, which does not establish original artwork authorship.
 
 Source date and 1936 era fit: unknown.
 

@@ -16,15 +16,15 @@ The master branch was freshly verified at `5212636eef9f9607691ddc1348bddade1bafe
 
 | ID | Source | Coverage | Read ranges |
 | --- | --- | --- | --- |
-| O01 | [docs/events/016_brilliant_scientist/systems/foreign_operations.md](https://github.com/klimPaskov/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/docs/events/016_brilliant_scientist/systems/foreign_operations.md) | full | 1–100, 101–EOF |
-| O02 | [docs/systems/cbrn_warfare/condemnation/condemnation_sanctions.md](https://github.com/klimPaskov/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/docs/systems/cbrn_warfare/condemnation/condemnation_sanctions.md) | full | 1–140, 141–285, 286–440, 441–650, 651–EOF |
-| O03 | [docs/systems/migration_system.md](https://github.com/klimPaskov/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/docs/systems/migration_system.md) | full | 1–EOF |
-| O04 | [docs/systems/famine_system.md](https://github.com/klimPaskov/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/docs/systems/famine_system.md) | full | 1–EOF |
-| O05 | [common/scripted_effects/humanitarian_corridor_effects.md](https://github.com/klimPaskov/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/common/scripted_effects/humanitarian_corridor_effects.md) | full | 1–EOF |
-| O06 | [common/units/equipment/bioweapons.txt](https://github.com/klimPaskov/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/common/units/equipment/bioweapons.txt) | full | 1–EOF |
-| O07 | [common/scripted_triggers/016_brilliant_scientist_triggers.txt](https://github.com/klimPaskov/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/common/scripted_triggers/016_brilliant_scientist_triggers.txt) | bounded | 99–195 |
-| O08 | [common/scripted_effects/biological_raid_effects.txt](https://github.com/klimPaskov/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/common/scripted_effects/biological_raid_effects.txt) | bounded | 500–EOF, requested through 675 |
-| O09 | [common/scripted_effects/biological_countermeasure_effects.txt](https://github.com/klimPaskov/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/common/scripted_effects/biological_countermeasure_effects.txt) | bounded | 160–365 |
+| O01 | [docs/events/016_brilliant_scientist/systems/foreign_operations.md](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/docs/events/016_brilliant_scientist/systems/foreign_operations.md) | full | 1–100, 101–EOF |
+| O02 | [docs/systems/cbrn_warfare/condemnation/condemnation_sanctions.md](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/docs/systems/cbrn_warfare/condemnation/condemnation_sanctions.md) | full | 1–140, 141–285, 286–440, 441–650, 651–EOF |
+| O03 | [docs/systems/migration_system.md](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/docs/systems/migration_system.md) | full | 1–EOF |
+| O04 | [docs/systems/famine_system.md](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/docs/systems/famine_system.md) | full | 1–EOF |
+| O05 | [common/scripted_effects/humanitarian_corridor_effects.md](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/common/scripted_effects/humanitarian_corridor_effects.md) | full | 1–EOF |
+| O06 | [common/units/equipment/bioweapons.txt](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/common/units/equipment/bioweapons.txt) | full | 1–EOF |
+| O07 | [common/scripted_triggers/016_brilliant_scientist_triggers.txt](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/common/scripted_triggers/016_brilliant_scientist_triggers.txt) | bounded | 99–195 |
+| O08 | [common/scripted_effects/biological_raid_effects.txt](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/common/scripted_effects/biological_raid_effects.txt) | bounded | 500–EOF, requested through 675 |
+| O09 | [common/scripted_effects/biological_countermeasure_effects.txt](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/common/scripted_effects/biological_countermeasure_effects.txt) | bounded | 160–365 |
 
 The thirteen wiki pages were Data structures, Triggers, Effects, Modifiers, Localisation, Scopes, On actions, Event modding, Decision modding, Idea modding, AI modding, Character modding, and Equipment modding. Exact line windows are in the inventory. They were consultations, not complete page reads or verified installed-engine documentation.
 

@@ -3,7 +3,7 @@
 ## Scope read
 
 - Parent task: convert the accepted Air Cleanliness and Fallout design into an implementation-ready repository plan
-- Repository inspected: `klimPaskov/Chaos-Redux`
+- Repository inspected: `hoops-mccann-dev/Chaos-Redux`
 - Commit inspected: `8044d232376fef3a1a3ca1ea3e0d487523924cc6`
 - Access mode: read only
 - Gameplay edits: none

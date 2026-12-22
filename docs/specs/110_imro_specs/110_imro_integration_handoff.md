@@ -8,7 +8,7 @@ The user defines current Event 110 IMRO, formerly catalog row 115. Historical ca
 
 The canonical editable catalog is `docs/spreadsheets/chaos_redux_events_catalog.xlsx`. CSV files are exports. Any future workbook changes must be coordinated with its owner and regenerated with `.tools/export_event_catalog_csv.py`; do not manually edit CSVs. The identity migration does not itself implement runtime registration.
 
-The repository investigation used `klimPaskov/Chaos-Redux` pinned to observed revision `a3ef485c5da7e2337122eca04ac65c175050f251`. It did not establish that this revision contains every change in the newer supplied archive or that it is the user's installed working tree. The targeted evidence file records 28 fetched source records with Git blob hashes and relevant excerpts. The main verified findings are:
+The repository investigation used `hoops-mccann-dev/Chaos-Redux` pinned to observed revision `a3ef485c5da7e2337122eca04ac65c175050f251`. It did not establish that this revision contains every change in the newer supplied archive or that it is the user's installed working tree. The targeted evidence file records 28 fetched source records with Git blob hashes and relevant excerpts. The main verified findings are:
 
 | Finding | Source evidence | Implementation consequence |
 | --- | --- | --- |

@@ -6,11 +6,11 @@ All supplied project files are listed with hashes in `../review/source_reading_m
 
 ## Current public repository
 
-- [Chaos Redux Event 19 source file](https://github.com/klimPaskov/Chaos-Redux/blob/master/events/019_infrantry_spawn.txt)
-- [Chaos Redux event documentation directory](https://github.com/klimPaskov/Chaos-Redux/tree/master/docs/events)
-- [Chaos Redux shared dynamic triggers](https://github.com/klimPaskov/Chaos-Redux/blob/master/common/scripted_triggers/chaosx_dynamic_triggers.txt)
-- [Chaos Redux zombie outbreak triggers](https://github.com/klimPaskov/Chaos-Redux/blob/master/common/scripted_triggers/002_zombie_outbreak_triggers.txt)
-- [Chaos Redux Death triggers](https://github.com/klimPaskov/Chaos-Redux/blob/master/common/scripted_triggers/010_death_triggers.txt)
+- [Chaos Redux Event 19 source file](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/master/events/019_infrantry_spawn.txt)
+- [Chaos Redux event documentation directory](https://github.com/hoops-mccann-dev/Chaos-Redux/tree/master/docs/events)
+- [Chaos Redux shared dynamic triggers](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/master/common/scripted_triggers/chaosx_dynamic_triggers.txt)
+- [Chaos Redux zombie outbreak triggers](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/master/common/scripted_triggers/002_zombie_outbreak_triggers.txt)
+- [Chaos Redux Death triggers](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/master/common/scripted_triggers/010_death_triggers.txt)
 
 ## Historical design anchors
 

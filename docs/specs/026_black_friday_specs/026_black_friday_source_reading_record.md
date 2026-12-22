@@ -67,7 +67,7 @@ The live GitHub repository was also inspected in a targeted way for the current 
 
 ## Targeted live repository inspection
 
-The connected GitHub repository `klimPaskov/Chaos-Redux` was inspected at the indexed revision `2d1653381c8f495bb587cc22941e428db810bc09`. The targeted inspection covered these pre-implementation surfaces:
+The connected GitHub repository `hoops-mccann-dev/Chaos-Redux` was inspected at the indexed revision `2d1653381c8f495bb587cc22941e428db810bc09`. The targeted inspection covered these pre-implementation surfaces:
 
 - `events/026_industry_to_desert.txt`, which defined `chaosx.nr26.1` and the old desert-industry chain
 - `localisation/english/026_industry_to_desert_l_english.yml`, which contained Desert Industry and Operation Desert Forge wording

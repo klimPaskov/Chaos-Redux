@@ -63,7 +63,7 @@ The manifest and journal are accompanying evidence of the read scope. They are n
 
 ## Additional repository reading
 
-Live GitHub access succeeded. The reference was pinned to `klimPaskov/Chaos-Redux`, `master`, commit `5212636eef9f9607691ddc1348bddade1bafe0dd`. The branch reference was fetched to confirm that pin during this task.
+Live GitHub access succeeded. The reference was pinned to `hoops-mccann-dev/Chaos-Redux`, `master`, commit `5212636eef9f9607691ddc1348bddade1bafe0dd`. The branch reference was fetched to confirm that pin during this task.
 
 The following seven repository files were read in full:
 

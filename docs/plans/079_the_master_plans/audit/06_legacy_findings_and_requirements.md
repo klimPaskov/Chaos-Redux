@@ -2,7 +2,7 @@
 
 ## Repository inspection
 
-The existing Event 79 event and decisions were fetched in full from `klimPaskov/Chaos-Redux` at commit `879b3007d3b6bf75c726c11635473fccda45c569`.
+The existing Event 79 event and decisions were fetched in full from `hoops-mccann-dev/Chaos-Redux` at commit `879b3007d3b6bf75c726c11635473fccda45c569`.
 
 The event file uses one global target, selects a peaceful factionless minor smaller than the initiating country, registers a limited set of rivals, gives guarantees, and places the final puppet effect inside a later popup option. The decision file appends historical score values to a ranking array and uses political-power purchases that can instantly create civilian and military factories. These are source observations, not runtime test results. [R1, R2]
 

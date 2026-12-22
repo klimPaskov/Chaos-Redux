@@ -204,5 +204,5 @@ The wiki's text is CC BY-SA 3.0 (see `hoi4_wiki/LICENSE.txt`), and the kit's add
 
 ## Copies in other repositories
 
-- **HOI4 Mod Setup** installs the snapshot as the `wiki.snapshot` component of `hoi4-mod-setup.manifest.json`. The manifest workflow on `main` regenerates its file evidence after a merge; for a local release, run `scripts/generate_manifest_evidence.py --revision <commit>` as `RELEASING.md` describes.
+- **HOI4 Agentic Setup** installs the snapshot as the `wiki.snapshot` component of `hoi4-mod-setup.manifest.json`. The manifest workflow on `main` regenerates its file evidence after a merge; for a local release, run `scripts/generate_manifest_evidence.py --revision <commit>` as `RELEASING.md` describes.
 - **Mods with their own copy**, such as Chaos Redux, should replace their `hoi4_wiki/` (or the older `paradox_wiki/`) with this one rather than editing it. Replace the whole folder: `git mv paradox_wiki hoi4_wiki` first when the mod still has the old name, so Git keeps the history, then copy this folder over it. Copying over an old snapshot would leave both sets of files. Generic corrections belong in kit blocks here; mod-specific notes belong in the mod's own docs. Copy `kit_blocks.py`, `steam_depots.py`, `wiki_status.py` and `game_docs_index.json` with the updated sync and verify tools when the mod refreshes the snapshot itself.

@@ -6,7 +6,7 @@ The unchanged [original brief](source_inputs/2026-09-24_doctor_wu_user_brief.txt
 
 The [Stage 1 register](2026-09-24_source_and_decision_register.md) and its dated reports remain historical evidence. This document supersedes their unresolved intake status for the current task, but does not rewrite what was or was not read during Stage 1. The current [reading report](2026-09-25_source_reading_report.md) separates the completed supplied-source gate from bounded repository evidence and unrun validation.
 
-Repository inspection used the pinned revision `5212636eef9f9607691ddc1348bddade1bafe0dd` of `klimPaskov/Chaos-Redux`, obtained from the live `master` branch on 25 September 2026. The returned commit date was `2026-09-24T19:29:51Z`. This is a read-time snapshot, not a promise that the branch cannot change. Stage 1 used the earlier `33b6946dd923b9fc90fbf29bc5798dce3c76a76f` snapshot.
+Repository inspection used the pinned revision `5212636eef9f9607691ddc1348bddade1bafe0dd` of `hoops-mccann-dev/Chaos-Redux`, obtained from the live `master` branch on 25 September 2026. The returned commit date was `2026-09-24T19:29:51Z`. This is a read-time snapshot, not a promise that the branch cannot change. Stage 1 used the earlier `33b6946dd923b9fc90fbf29bc5798dce3c76a76f` snapshot.
 
 ## Current source findings
 

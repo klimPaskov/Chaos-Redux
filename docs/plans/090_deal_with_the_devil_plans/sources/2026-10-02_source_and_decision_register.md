@@ -16,7 +16,7 @@ The exact original evolution sections are copied into the source-evolution matri
 
 ## Retained repository inspection
 
-Repository: `klimPaskov/Chaos-Redux`. Pinned revision: `5212636eef9f9607691ddc1348bddade1bafe0dd`, obtained in the earlier attempt. The prior observation is not a guarantee of current master.
+Repository: `hoops-mccann-dev/Chaos-Redux`. Pinned revision: `5212636eef9f9607691ddc1348bddade1bafe0dd`, obtained in the earlier attempt. The prior observation is not a guarantee of current master.
 
 | Inspected source | Retained useful evidence | Boundary |
 | --- | --- | --- |

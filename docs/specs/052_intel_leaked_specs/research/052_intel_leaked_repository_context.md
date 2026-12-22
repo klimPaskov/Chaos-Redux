@@ -2,7 +2,7 @@
 
 ## Repository snapshot inspected
 
-- Repository: `klimPaskov/Chaos-Redux`
+- Repository: `hoops-mccann-dev/Chaos-Redux`
 - Default branch: `master`
 - Inspected commit: `d549536e869056a49890a08ff795fbc80659984e`
 - Commit date: 2026-08-27

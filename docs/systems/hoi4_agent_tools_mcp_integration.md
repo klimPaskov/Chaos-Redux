@@ -2,7 +2,7 @@
 
 ## Registration
 
-- Server: `hoi4-agent-tools` (`io.github.klimPaskov/hoi4-agent-tools`).
+- Server: `hoi4-agent-tools` (`io.github.hoops-mccann-dev/hoi4-agent-tools`).
 - Codex registration: `C:\Users\klimp\OneDrive\Documents\Paradox Interactive\Hearts of Iron IV\mod\chaos_redux\.codex\config.toml`.
 - Startup: the project config starts the globally installed `hoi4-agent-tools.cmd` over stdio with Chaos Redux as its working directory. The server detects that mod directly; no per-mod JSON or selection call is needed. Restart Codex after installing or changing the registration.
 

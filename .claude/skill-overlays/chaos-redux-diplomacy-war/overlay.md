@@ -31,3 +31,7 @@ The `CLAUDE.md` coding, constants, and localisation rules apply and are not repe
 2. Special Chaos countries are excluded from the humanitarian systems (`humanitarian_country_is_valid`); test that exclusion before treating one as a refugee host, aid donor, or sanction participant.
 3. A diplomatic outcome that moves population or states fixes the physical transfer first; see `chaos-redux-map-states` for the transfer contract.
 4. AI behaviour around these systems follows `chaos-redux-ai-strategies`. (Chaos Redux wording differs from the kit)
+
+### Live testing
+
+Chaos Redux records no in-game testing answer and has no `hoi4-live-playtest` skill. Agents never launch Hearts of Iron IV on their own initiative; a live test runs only through `chaos-redux-debug-playtest` when the user invokes it or asks for one (AGENTS.md). Otherwise list exactly what the user should check in game.

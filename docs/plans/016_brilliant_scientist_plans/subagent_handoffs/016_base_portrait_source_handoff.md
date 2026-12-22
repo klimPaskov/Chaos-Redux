@@ -22,7 +22,7 @@ The stage-0 source and runtime package is therefore complete and registered. Fin
 | Field | Evidence |
 | --- | --- |
 | Tracked source | `gfx/leaders/scientists/generic_scientists/portrait_generic_biowarfare_europe_male_01.dds` |
-| Git provenance | Added by Klim Pashkov in commit `6aa363c64195eb9dbb4faed174e8493287666715` on 2025-08-08, `Biowarfare facilities scientists and historical starting locations` |
+| Git provenance | Added by Hoops McCann in commit `6aa363c64195eb9dbb4faed174e8493287666715` on 2025-08-08, `Biowarfare facilities scientists and historical starting locations` |
 | Git tracking | Tracked mode `100644`, current blob `fbf51955d868bae649fdc60f526aa5edf65721b3` |
 | Source SHA-256 | `5D0CF3F973B6099DB895C96A6FED9544F30873076985DDF885032793C5183075` |
 | Decoded-pixel SHA-256 | `CF69E37EDF7A52470CE80492549C7EA60CE571397F3BA4F703932E49EDA7B9A0` |
