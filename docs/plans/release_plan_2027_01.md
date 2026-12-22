@@ -1,19 +1,28 @@
-# Chaos Redux release plan to about 4 January 2027
+# Chaos Redux release plan to about 6 January 2027
 
-Status: working plan of the release lead, set 19 December 2026 from the maintainer's brief and redated on 22 December for a start on Thursday 24 December and, by the maintainer's word the same day, a release about 4 January with ten events a day. Disposition: `accepted and queued` for phase one and the batch order; full depth for all 88 is the maintainer's decision D-392.
+Status: working plan of the release lead, set 19 December 2026 from the maintainer's brief and redated on 22 December for a start on Thursday 24 December and, by the maintainer's word the same day, ten events a day with all 155 catalog events at release and 150 at the least, after the built events are truly finished. Disposition: `accepted and queued` for phase one and the batch order; full depth for all 88 is the maintainer's decision D-392.
 
 ## Dates
 
-The batch order, the lanes and their events are unchanged, and no event is cut or shrunk.
+The order of the 88 spec packages is unchanged and nothing is cut. All 155 catalog events are meant to ship; 150 is the floor, and no event is dropped without the maintainer's word.
 
 | Step | Day |
 |---|---|
+| Built events (38) truly finished: audit, repair, check, load | 22 Dec onwards, before the first new event |
 | Readiness (gate, briefs, specs, tools) | 23 Dec 18:00 |
+| Specs for the 19 events that have none | by 30 Dec |
 | Batches 1-9, ten events a day | 24 Dec - 1 Jan |
-| Batch 10, only if batches 1-9 closed clean | 2 Jan |
-| Freeze | 2 Jan evening |
-| Full load of everything (Chaos Redux alone and with Kaiserreich), repairs, trailer built, Workshop text, release package | 3 Jan |
-| Release | about 4 Jan |
+| Batch 10 | 2 Jan |
+| Batches 11 and 12 (the 19) | 3 and 4 Jan |
+| Freeze | 4 Jan evening |
+| Full load of everything (Chaos Redux alone and with Kaiserreich), repairs, last filming, trailer, Workshop text, release package | 5 Jan |
+| Release | about 6 Jan |
+
+The date is an estimate at ten events a day and moves earlier when the pace is higher. If the built events cannot all be finished by 23 December, the maintainer decides between finishing them first and starting new events beside them.
+
+## Finishing the built events
+
+An event is finished, with a record, when every point of its spec is in the files, the current tools find no fault, everything the player sees exists and is wired, it loads in the Linux run without a crash or new error-log lines, and someone who did not fix it has checked the fixes. Each runs from [the repair brief](release_lanes/REPAIR_BRIEF_TEMPLATE.md); the list is in [the audit table](release_built_events_audit_2026-12-22.md). One trial event goes first and its time sets the number of parallel chats. These events count toward 150 only with a recorded load.
 
 ## Tool versions
 
@@ -37,11 +46,10 @@ One test picture goes through the art queue before any lane makes pictures.
 | Not built, with spec package | 27 | 070, 101-124, 131, 132 |
 | Not built, no spec | 29 | 125, 134, 137-148, 151-162, 164-166 |
 | Open work | 117 | 61 stubs + 27 + 29 (the coordinator's 116 plus 070, which has no catalog status) |
-| Capacity at 10 a day | 90-100 | 24 Dec to 1 Jan = 9 batches (90), and 2 Jan as batch 10 only when batches 1-9 have closed with every check passing |
+| Capacity at 10 a day | 117 in 12 batches | 24 Dec to 4 Jan |
 | A reworked stub counts as one of the ten | yes | Its spec is a full redesign; the stub only keeps the event slot |
 | Spec packages to implement (61 + 27) | 88 | 44 L, 40 M, 4 S; 18 new scripted GUIs, 29 new countries or trees, 14 with 3D units, 43 super-events (survey `.tmp/cr_release/survey_*.csv`) |
-| Release holds | 126 + up to 10 | 38 built + 88 spec packages at full depth in batches 1-9, plus up to 10 spec-less events on 2 Jan |
-| Waits for after release | 19-29 | The spec-less events not in batch 10 (list below) |
+| Release holds | 155 (at least 150) | 38 built + 88 spec packages in batches 1-9 + 10 in batch 10 + 19 in batches 11 and 12; [the count](release_155_events_count_2026-12-22.md) |
 | Depth | full | Maintainer decision D-392 (19 Dec): all 88 spec packages at full spec depth, no release cuts; the method is parallel lanes per day (below) |
 
 ## Phase one: repair by fault class (19 Dec 18:00-21:15, 20 Dec morning to 17:00)
@@ -97,10 +105,12 @@ Event chats start from [the brief template](release_lanes/LANE_BRIEF_TEMPLATE.md
 | 30 Dec (batch 7) | Randomizer registry (lane G: 046, 105) by 13:00; universal arsenal owner API (lane D: 103) by 13:00 | A: 076. B: 089. C: 090. D: 103. E: 031. F: 107. G: 046, 105. H: 104, 032 | L0, 20:00 merge | 090 Deal with the Devil; 089 Doctor Wu; 076 USA weapons tests; 107 lootboxes |
 | 31 Dec (batch 8) | Exact-state formable GUI pattern (lane A: 072) by 13:00 | A: 072. B: 048. C: 071. D: 073. E: 075. F: 069. G: 091. H: 074 | L0, 20:00 merge | 073 Mongol muster; 071 Immortals (3D); 074 Japan lands in California; 091 the Great Revolution |
 | 1 Jan (batch 9) | Same formable pattern, extended by lane A (112) for host and settlement values by 13:00 | A: 112. B: 111. C: 108. D: 119. E: 122. F: 121. G: 068. H: 070. I: 044. J: 038 | L0, 20:00 merge | 111 This is Sparta (3D); 108 wrestling bracket; 112 Cossacks (3D); 068 ZIN; 070 Cookie Click; 038 Malta crusaders |
-| 2 Jan (batch 10, only if batches 1-9 closed with clean checks and loads) | Specs from P14 | One lane each: 140, 158, 139, 151, 166, 155, 157, 138, 144, 162 | L0, 18:00 merge | 140 Dracula; 158 alien invasion; 166 the Custerdome |
-| 2 Jan evening | Freeze | Everything the trailer shows is merged to master and loads with a clean log; the trailer source list goes to the trailer lane | L0 | none |
-| 3 Jan | Final | Full load of everything and repairs, Kaiserreich combined load, trailer finished (other lane), Workshop text and release package | L0 | none |
-| about 4 Jan | Release | The maintainer publishes | maintainer | none |
+| 2 Jan (batch 10) | Specs from P14 | One lane each: 140, 158, 139, 151, 166, 155, 157, 138, 144, 162 | L0, 18:00 merge | 140 Dracula; 158 alien invasion; 166 the Custerdome |
+| 3 Jan (batch 11) | Specs by 30 Dec | Ten of the 19, lanes set in the count document | L0, 18:00 merge | from the day's lead note |
+| 4 Jan (batch 12) | Specs by 30 Dec | The other nine of the 19 | L0, 18:00 merge | from the day's lead note |
+| 4 Jan evening | Freeze | Everything the trailer shows is merged to master and loads with a clean log; the trailer source list goes to the trailer lane | L0 | none |
+| 5 Jan | Final | Full load of everything and repairs, Kaiserreich combined load, trailer finished (other lane), Workshop text and release package | L0 | none |
+| about 6 Jan | Release | The maintainer publishes | maintainer | none |
 
 Lane briefs for each day are written the evening before in `.tmp/cr_release/lanes/<date>/`.
 
@@ -113,14 +123,14 @@ The trailer of 2026 ("He Has Returned", 4:11) is the starting point: it is updat
 | Say whether the update is enough, and when the game may run on Windows for filming | maintainer | 27 Dec |
 | Shot list against the new events, from the filming column above | trailer lane | 28 Dec, extended after each later batch |
 | Each day's lead note names what merged, loaded clean and is worth filming | L0 | every batch day |
-| New narration lines, end card with the release date, licensed music and effects for new shots | trailer lane | 31 Dec |
-| Film batches 1-8 from the merged build | trailer lane | 1 Jan |
-| Film batches 9 and 10 from the frozen build | trailer lane | 3 Jan, 12:00 |
-| Final render (about an hour), sync and mix check | trailer lane | 3 Jan, 18:00 |
-| Watch it and approve | maintainer | 3 Jan, evening |
+| New narration lines, end card with the release date, licensed music and effects for new shots | trailer lane | 2 Jan |
+| Film batches 1-10 from the merged build | trailer lane | 3 Jan |
+| Film batches 11 and 12 from the frozen build | trailer lane | 5 Jan, 12:00 |
+| Final render (about an hour), sync and mix check | trailer lane | 5 Jan, 18:00 |
+| Watch it and approve | maintainer | 5 Jan, evening |
 
 Filming needs the game on Windows with the desktop free, so it cannot run beside other desktop work and no agent starts it without the maintainer's word. Shots match the game exactly, show no exact counts and keep the effects in sync.
 
-Waiting for after release (spec-less, not in batch 10): 125, 134, 137, 141, 142, 143, 145, 146, 147, 148, 152, 153, 154, 156, 159, 160, 161 (duplicate of 090), 164, 165.
+The 19 without a spec, for batches 11 and 12: 125, 134, 137, 141, 142, 143, 145, 146, 147, 148, 152, 153, 154, 156, 159, 160, 161 (the catalog row repeats 090 and needs a replacement), 164, 165. Ideas for events beyond 155 are only collected, and nothing of them is built before all of these are done.
 
 Unresolved spec items to settle on the batch's day: 038 Crusade Council GUI gate, 071 state mapping and characters, 077 super-event audio licence, 085 and 103 open questions, 104 native rule writer gate, 107 class, level and cluster, 108 Sparta owner, 115 design.

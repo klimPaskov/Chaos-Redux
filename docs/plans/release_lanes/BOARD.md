@@ -7,6 +7,14 @@ One row per event chat, written by the lead before the chat starts: no row, no c
 | 059 (pilot) | not started | `cr-batch-2026-12-23-pilot` | ready | lead creates the branch, starts the chat | the main coordinator's word; gate items P3, P4, P8, P10; guard trial |
 | 077 (pilot) | not started | `cr-batch-2026-12-23-pilot` | ready | design picture of the chamber window first, before any interface code | the same, and runs at the same time as 059 |
 
+## Before the first new event
+
+The 38 built events are finished first, from [the repair brief](REPAIR_BRIEF_TEMPLATE.md): a trial event alone, then the others in groups that share no file. The pilots 059 and 077 start after that, or beside it if the maintainer chooses so.
+
+| Chat | Events | Work folder | Branch | State |
+|---|---|---|---|---|
+| repair trial | 034 | `.tmp/cr_release/lanes/audit/034/` | cr-phase1-foundation | brief ready 22 Dec, not started |
+
 ## Waits on the maintainer: wrestler portraits of event 108 (batch 9, 1 January)
 
 - How many: at least 80 portraits of distinct people. 24 people are researched (most confirmed, a few still leads); at least 56 still have to be found.
