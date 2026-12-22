@@ -4,7 +4,8 @@ This is a read-only review of the 88 spec packages in batches 1 to 9 and the 10 
 It lists only the decisions that are still open and belong to the maintainer.
 All 88 packages, and all 10 batch 10 packages, are present and complete enough to implement from.
 Batches 1 to 9 hold 18 open decisions, and batch 10 holds the 41 proposals already written up in its own file.
-If nothing is answered, the "If not answered" line of each entry applies.
+Every recommendation and "If not answered" line below is **proposed**, not decided: nothing is written into a spec or the catalog as decided until the maintainer has answered.
+If nothing is answered, the "If not answered" line of each entry is what would apply.
 Without an answer, event 119 would stay unfinished for now, event 104 would be held back if the engine test fails, and 085 and 103 would miss a part if their engine tests fail.
 Dates follow the current plan, with batch 1 on 24 December and batch 10 on 2 January.
 
