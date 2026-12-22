@@ -131,6 +131,6 @@ The trailer of 2026 ("He Has Returned", 4:11) is the starting point: it is updat
 
 Filming needs the game on Windows with the desktop free, so it cannot run beside other desktop work and no agent starts it without the maintainer's word. Shots match the game exactly, show no exact counts and keep the effects in sync.
 
-The 19 without a spec, for batches 11 and 12: 125, 134, 137, 141, 142, 143, 145, 146, 147, 148, 152, 153, 154, 156, 159, 160, 161 (the catalog row repeats 090 and needs a replacement), 164, 165. Ideas for events beyond 155 are only collected, and nothing of them is built before all of these are done.
+The 19 without a spec, for batches 11 and 12: 125, 134, 137, 141, 142, 143, 145, 146, 147, 148, 152, 153, 154, 156, 159, 160, 161 (the catalog row repeats 090 and needs a replacement), 164, 165. Two or three spec writers (Opus, medium) start on 23 December: the batch 11 packages by 27 December, the batch 12 packages by 30 December, and every open point goes to the maintainer with a recommendation; the split is in [the count](release_155_events_count_2026-12-22.md). Ideas for events beyond 155 are only collected, and nothing of them is built before all of these are done.
 
 Unresolved spec items to settle on the batch's day: 038 Crusade Council GUI gate, 071 state mapping and characters, 077 super-event audio licence, 085 and 103 open questions, 104 native rule writer gate, 107 class, level and cluster, 108 Sparta owner, 115 design.
