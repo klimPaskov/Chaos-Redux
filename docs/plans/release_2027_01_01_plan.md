@@ -1,6 +1,22 @@
 # Chaos Redux release plan to 1 January 2027
 
-Status: working plan of the release lead, set 19 December 2026 from the maintainer's brief (release 1 January 2027, phase one repair on 19-20 December, 10 events a day from 20 December evening, trailer built 30 December). Disposition: `accepted and queued` for phase one and the batch order; full depth for all 88 is the maintainer's decision D-392.
+Status: working plan of the release lead, set 19 December 2026 from the maintainer's brief and redated on 22 December for a start on 24 December (the maintainer moves the start to Thursday when the workflow is not ready by 23 December, 18:00). Disposition: `accepted and queued` for phase one and the batch order; full depth for all 88 is the maintainer's decision D-392.
+
+## Dates
+
+The batch order, the lanes and their events are unchanged; only the days move by four. No event is cut or shrunk.
+
+| Step | Was | Now |
+|---|---|---|
+| Readiness (gate, briefs, specs, tools) | 20 Dec 17:00 | 23 Dec 18:00 |
+| Batches 1-9 | 20-28 Dec | 24 Dec - 1 Jan |
+| Batch 10, only if batches 1-9 closed clean | 29 Dec | 2 Jan |
+| Freeze | 29 Dec evening | 2 Jan evening |
+| Trailer built, full load test | 30 Dec | 3 Jan |
+| Kaiserreich combined load, Workshop text, release package | 31 Dec | 4 Jan |
+| Release | 1 Jan | 5 Jan, pending the maintainer's word |
+
+Holding 1 January would need two batches a day on four days or fewer events, and the second is excluded by D-392.
 
 ## Tool versions
 
@@ -24,10 +40,10 @@ One test picture goes through the art queue before any lane makes pictures.
 | Not built, with spec package | 27 | 070, 101-124, 131, 132 |
 | Not built, no spec | 29 | 125, 134, 137-148, 151-162, 164-166 |
 | Open work | 117 | 61 stubs + 27 + 29 (the coordinator's 116 plus 070, which has no catalog status) |
-| Capacity at 10 a day | 90-100 | 20 Dec evening to 28 Dec = 9 batches (90), and 29 Dec as batch 10 only when batches 1-9 have closed with every check passing |
+| Capacity at 10 a day | 90-100 | 24 Dec to 1 Jan = 9 batches (90), and 2 Jan as batch 10 only when batches 1-9 have closed with every check passing |
 | A reworked stub counts as one of the ten | yes | Its spec is a full redesign; the stub only keeps the event slot |
 | Spec packages to implement (61 + 27) | 88 | 44 L, 40 M, 4 S; 18 new scripted GUIs, 29 new countries or trees, 14 with 3D units, 43 super-events (survey `.tmp/cr_release/survey_*.csv`) |
-| Release holds | 126 + up to 10 | 38 built + 88 spec packages at full depth in batches 1-9, plus up to 10 spec-less events on 29 Dec |
+| Release holds | 126 + up to 10 | 38 built + 88 spec packages at full depth in batches 1-9, plus up to 10 spec-less events on 2 Jan |
 | Waits for after release | 19-29 | The spec-less events not in batch 10 (list below) |
 | Depth | full | Maintainer decision D-392 (19 Dec): all 88 spec packages at full spec depth, no release cuts; the method is parallel lanes per day (below) |
 
@@ -50,15 +66,17 @@ One test picture goes through the art queue before any lane makes pictures.
 | P13 | Specs updated for today's tools | 88 packages | Each spec package carries `## Tooling as of 19 December 2026` (imagegen families, renders, scenario tests, 3D) | done 19 Dec |
 | P14 | Specs for the 29 spec-less events | 10 for batch 10 | chaos-redux-event-planning subagents (Sonnet), one compact spec package each | 21-24 Dec |
 
-Go or no-go for batch 1: 20 Dec 17:00, on P3, P4, P8 and P10 closed.
+Go or no-go for batch 1: 23 Dec 18:00, on P3, P4, P8 and P10 closed.
 
 ## How a day runs (D-392: all 88 at full spec depth, no release cuts)
+
+Event chats start from [the brief template](release_lanes/LANE_BRIEF_TEMPLATE.md), have one row on [the board](release_lanes/BOARD.md) before they start and keep a [handover file](release_lanes/HANDOVER_TEMPLATE.md). The lead is the only chat that edits shared files and merges. Two pilots run at the same time through the whole path on the main coordinator's word, after the batch 1 gate is closed and the workflow guard has held: event 059, and event 077 (moved out of batch 3, which keeps its other lanes), which proves a scripted window with decisions. The lanes widen after them by what memory carries.
 
 | Rule | Detail |
 |---|---|
 | Lanes | Each large event (new GUI, new country or tree, 3D, super-event, or spec size L) has a lane of its own; the M and S events go two to a lane. Lane L0 is the release lead's own session: hot-file merges, catalog workbook, the day's load test |
-| Lanes needed | 5 on 20 Dec, 7 on 21 Dec, 8 a day from 22 to 27 Dec, 10 on 28 Dec, and 10 on 29 Dec only if batch 10 runs. Each lane is a session plus L0 |
-| Checkout | One shared checkout, one day branch `cr-batch-<date>` cut from master after the previous day's merge. No worktrees: C: has 45 GB free and each copy of the repository costs several GB |
+| Lanes needed | 5 on 24 Dec, 7 on 25 Dec, 8 a day from 26 to 31 Dec, 10 on 1 Jan, and 10 on 2 Jan only if batch 10 runs. Each lane is a session plus L0 |
+| Checkout | One shared checkout, one day branch `cr-batch-<date>` cut from master after the previous day's merge. No worktrees: C: had 13 GB free on 22 December and each copy of the repository costs several GB |
 | File ownership | A lane owns every path whose file or folder name starts with its event id (`events/054_*`, `common/*/054_*`, `localisation/english/054_*_l_english.yml`, `interface/054_*.gfx`/`.gui`, `gfx/**/054_*`) and the spec and plan folders of its events. on_actions, scripted effects and triggers, constants, ideas, decisions, localisation and GFX are always new per-event files, which the engine merges; a lane never appends to another event's file |
 | Hot files (one owner: L0) | `common/scripted_effects/chaosx_events_log_effects.txt`, `chaosx_logic_effects.txt`, `chaosx_settings_effects.txt`, `common/scripted_triggers/chaosx_settings_triggers.txt`, `common/scripted_localisation/chaosx_scripted_localisation_events_log.txt`, `chaosx_scripted_localisation_chaos_meter.txt`, `common/script_constants/chaos_meter_constants.txt`, `common/synchronized_dynamic_tokens/chaosx_tokens.txt`, `common/achievements/chaos_redux_achievements.txt`, `interface/chaosx_decisions.gfx`, the catalog workbook and its CSV exports. A lane writes its block for each of them as a snippet file `.tmp/cr_release/lanes/<date>/<lane>/hot/<file name>.txt`, with the anchor it goes after; L0 merges the snippets at 11:00, 14:00, 17:00 and 20:00, runs `check.py quick` on the hot files and commits |
 | Shared-system step | The lane named in the day's table builds it first, commits it by the hour given and tells L0; the other lanes work on their own events, art and localisation meanwhile, and call the shared system only after that commit |
@@ -71,20 +89,20 @@ Go or no-go for batch 1: 20 Dec 17:00, on P3, P4, P8 and P10 closed.
 
 ## Days
 
-| Day | Shared-system step (lane, done by) | Lanes and their events | Load | Worth filming for the 30 Dec trailer |
+| Day | Shared-system step (lane, done by) | Lanes and their events | Load | Worth filming for the 3 Jan trailer |
 |---|---|---|---|---|
-| 20 Dec (batch 1) | Grant and provider registry with deduplication: safe-technology pool (054), building-grant ledger (058), provider deduplication (066). Lane A builds the pool and registry, lane B the building ledger, both by 14:00; lane C adapts 066 to them | A: 054, 060. B: 055, 058. C: 066, 065. D: 056, 059. E: 061, 064 | L0 after the 17:00 merge, before 21:00 | 064 border fortification wave on the map; 056 fleet commissioning; 061 world demobilizes |
-| 21 Dec (batch 2) | Signed price index and native embargo (lane A: 050, 100) by 13:00; trade provider API (lane C: 057) by 13:00 | A: 050, 100. B: 081. C: 057. D: 086. E: 082, 083. F: 088, 123. G: 047 | L0, 20:00 merge | 081 British Tax super-event; 086 world claims map; 047 Boom! |
-| 22 Dec (batch 3) | Influence contest board (lane A: 079) by 13:00; individual-crisis load cap (lane D: 132) by 13:00 | A: 079. B: 084. C: 077. D: 132. E: 045. F: 087, 052. G: 053, 102. H: 041 | L0, 20:00 merge | 077 Parliament of Fear chamber; 045 Third Balkan War; 053 the stalker |
-| 23 Dec (batch 4) | Per-state resistance memory on the 006 registry (lane A: 095) and the collaboration layer (lane G: 097, 106) by 13:00 | A: 095. B: 093. C: 092. D: 098. E: 094. F: 110. G: 097, 106. H: 063, 117 | L0, 20:00 merge | 092 Greenland auction; 095 restoration uprisings; 110 IMRO |
-| 24 Dec (batch 5) | Timed commitment contract (lane G: 101, 109) by 13:00 | A: 113. B: 115. C: 120. D: 116. E: 062. F: 067. G: 101, 109. H: 114, 096 | L0, 20:00 merge | 120 widespread mutiny; 116 warlords; 067 Generalissimo display; 062 allies backstab |
-| 25 Dec (batch 6) | State heat and weather model on the famine and migration adapters (lane A: 051) by 13:00; moving front (lane B: 099) after it | A: 051. B: 099. C: 124. D: 049. E: 085. F: 043. G: 080. H: 118, 131, 078 | L0, 20:00 merge | 124 the Sun moves away; 099 sandstorm front; 043 sea monsters (3D); 080 airship; 085 ten plagues |
-| 26 Dec (batch 7) | Randomizer registry (lane G: 046, 105) by 13:00; universal arsenal owner API (lane D: 103) by 13:00 | A: 076. B: 089. C: 090. D: 103. E: 031. F: 107. G: 046, 105. H: 104, 032 | L0, 20:00 merge | 090 Deal with the Devil; 089 Doctor Wu; 076 USA weapons tests; 107 lootboxes |
-| 27 Dec (batch 8) | Exact-state formable GUI pattern (lane A: 072) by 13:00 | A: 072. B: 048. C: 071. D: 073. E: 075. F: 069. G: 091. H: 074 | L0, 20:00 merge | 073 Mongol muster; 071 Immortals (3D); 074 Japan lands in California; 091 the Great Revolution |
-| 28 Dec (batch 9) | Same formable pattern, extended by lane A (112) for host and settlement values by 13:00 | A: 112. B: 111. C: 108. D: 119. E: 122. F: 121. G: 068. H: 070. I: 044. J: 038 | L0, 20:00 merge | 111 This is Sparta (3D); 108 wrestling bracket; 112 Cossacks (3D); 068 ZIN; 070 Cookie Click; 038 Malta crusaders |
-| 29 Dec (batch 10, only if batches 1-9 closed with clean checks and loads) | Specs from P14 | One lane each: 140, 158, 139, 151, 166, 155, 157, 138, 144, 162 | L0, 18:00 merge | 140 Dracula; 158 alien invasion; 166 the Custerdome |
-| 29 Dec evening | Freeze | Everything the trailer shows is merged to master and loads with a clean log; the trailer source list goes to the trailer lane | L0 | none |
-| 30-31 Dec | Final | 30 Dec: trailer (other lane), full load test. 31 Dec: Kaiserreich combined load, Workshop text, release package | L0 | none |
+| 24 Dec (batch 1) | Grant and provider registry with deduplication: safe-technology pool (054), building-grant ledger (058), provider deduplication (066). Lane A builds the pool and registry, lane B the building ledger, both by 14:00; lane C adapts 066 to them | A: 054, 060. B: 055, 058. C: 066, 065. D: 056, 059. E: 061, 064 | L0 after the 17:00 merge, before 21:00 | 064 border fortification wave on the map; 056 fleet commissioning; 061 world demobilizes |
+| 25 Dec (batch 2) | Signed price index and native embargo (lane A: 050, 100) by 13:00; trade provider API (lane C: 057) by 13:00 | A: 050, 100. B: 081. C: 057. D: 086. E: 082, 083. F: 088, 123. G: 047 | L0, 20:00 merge | 081 British Tax super-event; 086 world claims map; 047 Boom! |
+| 26 Dec (batch 3) | Influence contest board (lane A: 079) by 13:00; individual-crisis load cap (lane D: 132) by 13:00 | A: 079. B: 084. D: 132. E: 045. F: 087, 052. G: 053, 102. H: 041 | L0, 20:00 merge | 045 Third Balkan War; 053 the stalker |
+| 27 Dec (batch 4) | Per-state resistance memory on the 006 registry (lane A: 095) and the collaboration layer (lane G: 097, 106) by 13:00 | A: 095. B: 093. C: 092. D: 098. E: 094. F: 110. G: 097, 106. H: 063, 117 | L0, 20:00 merge | 092 Greenland auction; 095 restoration uprisings; 110 IMRO |
+| 28 Dec (batch 5) | Timed commitment contract (lane G: 101, 109) by 13:00 | A: 113. B: 115. C: 120. D: 116. E: 062. F: 067. G: 101, 109. H: 114, 096 | L0, 20:00 merge | 120 widespread mutiny; 116 warlords; 067 Generalissimo display; 062 allies backstab |
+| 29 Dec (batch 6) | State heat and weather model on the famine and migration adapters (lane A: 051) by 13:00; moving front (lane B: 099) after it | A: 051. B: 099. C: 124. D: 049. E: 085. F: 043. G: 080. H: 118, 131, 078 | L0, 20:00 merge | 124 the Sun moves away; 099 sandstorm front; 043 sea monsters (3D); 080 airship; 085 ten plagues |
+| 30 Dec (batch 7) | Randomizer registry (lane G: 046, 105) by 13:00; universal arsenal owner API (lane D: 103) by 13:00 | A: 076. B: 089. C: 090. D: 103. E: 031. F: 107. G: 046, 105. H: 104, 032 | L0, 20:00 merge | 090 Deal with the Devil; 089 Doctor Wu; 076 USA weapons tests; 107 lootboxes |
+| 31 Dec (batch 8) | Exact-state formable GUI pattern (lane A: 072) by 13:00 | A: 072. B: 048. C: 071. D: 073. E: 075. F: 069. G: 091. H: 074 | L0, 20:00 merge | 073 Mongol muster; 071 Immortals (3D); 074 Japan lands in California; 091 the Great Revolution |
+| 1 Jan (batch 9) | Same formable pattern, extended by lane A (112) for host and settlement values by 13:00 | A: 112. B: 111. C: 108. D: 119. E: 122. F: 121. G: 068. H: 070. I: 044. J: 038 | L0, 20:00 merge | 111 This is Sparta (3D); 108 wrestling bracket; 112 Cossacks (3D); 068 ZIN; 070 Cookie Click; 038 Malta crusaders |
+| 2 Jan (batch 10, only if batches 1-9 closed with clean checks and loads) | Specs from P14 | One lane each: 140, 158, 139, 151, 166, 155, 157, 138, 144, 162 | L0, 18:00 merge | 140 Dracula; 158 alien invasion; 166 the Custerdome |
+| 2 Jan evening | Freeze | Everything the trailer shows is merged to master and loads with a clean log; the trailer source list goes to the trailer lane | L0 | none |
+| 3-4 Jan | Final | 3 Jan: trailer (other lane), full load test. 4 Jan: Kaiserreich combined load, Workshop text, release package | L0 | none |
 
 Lane briefs for each day are written the evening before in `.tmp/cr_release/lanes/<date>/`.
 

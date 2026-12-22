@@ -1,7 +1,7 @@
 # Release batch 10 maintainer decisions
 
 This list gathers the classification and the non-technical design and canon questions for events 140, 158, 139, 151, 166, 155, 157, 138, 144 and 162.
-The decisions are due by 23 December, ahead of batch 10 on 29 December, and nothing in batches 1 to 9 depends on them.
+The decisions are due by 23 December, ahead of batch 10 on 2 January, and nothing in batches 1 to 9 depends on them.
 Every item carries one recommended answer and one line of reasoning, so accepting the whole file settles all of it and only disagreements need a reply.
 Technical questions (tag collisions, registry generators, coordinator reuse, tuned numbers) are settled separately.
 Disposition of every item below: proposed, awaiting maintainer acceptance.
