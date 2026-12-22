@@ -20,7 +20,8 @@ The maintainer decided (D-392) that every specified event ships: no release cuts
 
 1. Read `CLAUDE.md` in the repository root and follow it. It wins over this brief where it is stricter, except for file ownership.
 2. Read `{WORK_FOLDER}HANDOVER.md`. If it has entries, continue from them. If it does not exist, copy [HANDOVER_TEMPLATE.md](HANDOVER_TEMPLATE.md) there now.
-3. Claim your event ids with the workflow guard when it is installed.
+3. Before your first edit, claim your event ids, from the mod folder: `sh ~/.claude/workhooks/current/own claim <ids>`, for example `own claim 054 060`. A refusal from the guard is not worked around: report the exact line to the lead.
+   The guard does not check files that a script writes, so the rule is yours to keep: no script writes outside your own files.
 4. Open the skills before the work: `chaos-redux-events`, then the system skills your specs name, `chaos-redux-event-assets` and `hoi4-imagegen` for pictures, `chaos-redux-super-events` if a spec has a super-event.
 5. In each spec package read the entry file first, then every part and the acceptance or validation file. Tool versions named inside a spec are old; the ones below apply.
 6. Open questions for your events are in `docs/plans/release_open_decisions_2026-12-22.md`. Follow its default where the maintainer has not answered, and say so in your report.
@@ -65,3 +66,4 @@ Keep `{WORK_FOLDER}HANDOVER.md` true: what is done, what is next, what is uncomm
 4. A fresh-context review of every picture, icon and window by a subagent that saw neither the prompt nor your reasoning. Fix what it finds and review once more. Judge every window beside a base-game or already accepted window of the same kind at the same size, list every way yours is worse, and work that list off. For a new window make a design picture first with hoi4-imagegen and build to it. Text fits at every length it can take, and every button does something.
 5. Every weighted AI or probability change audited by `chaosx_ai_probability_auditor` with before and after numbers.
 6. `REPORT.md` in your work folder: files, commits, renders, reviews, checks with results, `Fire test ids` (event and scenario ids), `Simplifications, omissions, and blockers` ("none" only if true) and `For the kit` (what slowed or misled you, public-clean lines). Then tell the lead.
+7. As the last step, after your commit and report, release your claim: `sh ~/.claude/workhooks/current/own release`.
