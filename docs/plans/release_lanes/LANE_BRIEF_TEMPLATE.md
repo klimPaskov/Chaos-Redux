@@ -53,6 +53,7 @@ Commit your own files only: `git add <new files>`, then `git commit --only -m "<
 - Pictures come from hoi4-imagegen, one asset at a time: plan, generate with `approve` and an `idempotency_key`, process, validate, review, install. Reuse existing assets that fit. Required pictures first.
 - One paid image job at a time across all chats: `bash .tmp/cr_release/art_queue/art-slot.sh take "<event id> <asset>"` before the call, `release` with the same text right after. A wait (`wait_until`) is not a sign-out. On a real sign-in problem stop all image work and tell the lead; never sign in.
 - Portraits of real people go to the maintainer's RunPod route: list each under `Portraits for RunPod` in your report and wire the source placeholder. Agents never operate RunPod.
+- Images share one limited sign-in: list every picture you need under `Pictures needed` in your report and draw none until the assets lead (session `local_87bd5843-bd6b-42d6-b517-dfbdfd4688a0`) has given you a share. Never sign in.
 
 ## Handover, from your first hour
 
