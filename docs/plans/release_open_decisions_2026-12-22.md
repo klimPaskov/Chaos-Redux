@@ -1,6 +1,6 @@
 # Release open decisions, 22 December 2026
 
-This is a read-only review of the 88 spec packages in batches 1 to 9 and the 10 packages in batch 10 of the [release plan](release_2027_01_01_plan.md).
+This is a read-only review of the 88 spec packages in batches 1 to 9 and the 10 packages in batch 10 of the [release plan](release_plan_2027_01.md).
 It lists only the decisions that are still open and belong to the maintainer.
 All 88 packages, and all 10 batch 10 packages, are present and complete enough to implement from.
 Batches 1 to 9 hold 18 open decisions, and batch 10 holds the 41 proposals already written up in its own file.

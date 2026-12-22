@@ -1,22 +1,19 @@
-# Chaos Redux release plan to 1 January 2027
+# Chaos Redux release plan to about 4 January 2027
 
-Status: working plan of the release lead, set 19 December 2026 from the maintainer's brief and redated on 22 December for a start on 24 December (the maintainer moves the start to Thursday when the workflow is not ready by 23 December, 18:00). Disposition: `accepted and queued` for phase one and the batch order; full depth for all 88 is the maintainer's decision D-392.
+Status: working plan of the release lead, set 19 December 2026 from the maintainer's brief and redated on 22 December for a start on Thursday 24 December and, by the maintainer's word the same day, a release about 4 January with ten events a day. Disposition: `accepted and queued` for phase one and the batch order; full depth for all 88 is the maintainer's decision D-392.
 
 ## Dates
 
-The batch order, the lanes and their events are unchanged; only the days move by four. No event is cut or shrunk.
+The batch order, the lanes and their events are unchanged, and no event is cut or shrunk.
 
-| Step | Was | Now |
-|---|---|---|
-| Readiness (gate, briefs, specs, tools) | 20 Dec 17:00 | 23 Dec 18:00 |
-| Batches 1-9 | 20-28 Dec | 24 Dec - 1 Jan |
-| Batch 10, only if batches 1-9 closed clean | 29 Dec | 2 Jan |
-| Freeze | 29 Dec evening | 2 Jan evening |
-| Trailer built, full load test | 30 Dec | 3 Jan |
-| Kaiserreich combined load, Workshop text, release package | 31 Dec | 4 Jan |
-| Release | 1 Jan | 5 Jan, pending the maintainer's word |
-
-Holding 1 January would need two batches a day on four days or fewer events, and the second is excluded by D-392.
+| Step | Day |
+|---|---|
+| Readiness (gate, briefs, specs, tools) | 23 Dec 18:00 |
+| Batches 1-9, ten events a day | 24 Dec - 1 Jan |
+| Batch 10, only if batches 1-9 closed clean | 2 Jan |
+| Freeze | 2 Jan evening |
+| Full load of everything (Chaos Redux alone and with Kaiserreich), repairs, trailer built, Workshop text, release package | 3 Jan |
+| Release | about 4 Jan |
 
 ## Tool versions
 
@@ -89,7 +86,7 @@ Event chats start from [the brief template](release_lanes/LANE_BRIEF_TEMPLATE.md
 
 ## Days
 
-| Day | Shared-system step (lane, done by) | Lanes and their events | Load | Worth filming for the 3 Jan trailer |
+| Day | Shared-system step (lane, done by) | Lanes and their events | Load | Worth filming for the trailer |
 |---|---|---|---|---|
 | 24 Dec (batch 1) | Grant and provider registry with deduplication: safe-technology pool (054), building-grant ledger (058), provider deduplication (066). Lane A builds the pool and registry, lane B the building ledger, both by 14:00; lane C adapts 066 to them | A: 054, 060. B: 055, 058. C: 066, 065. D: 056, 059. E: 061, 064 | L0 after the 17:00 merge, before 21:00 | 064 border fortification wave on the map; 056 fleet commissioning; 061 world demobilizes |
 | 25 Dec (batch 2) | Signed price index and native embargo (lane A: 050, 100) by 13:00; trade provider API (lane C: 057) by 13:00 | A: 050, 100. B: 081. C: 057. D: 086. E: 082, 083. F: 088, 123. G: 047 | L0, 20:00 merge | 081 British Tax super-event; 086 world claims map; 047 Boom! |
@@ -102,9 +99,27 @@ Event chats start from [the brief template](release_lanes/LANE_BRIEF_TEMPLATE.md
 | 1 Jan (batch 9) | Same formable pattern, extended by lane A (112) for host and settlement values by 13:00 | A: 112. B: 111. C: 108. D: 119. E: 122. F: 121. G: 068. H: 070. I: 044. J: 038 | L0, 20:00 merge | 111 This is Sparta (3D); 108 wrestling bracket; 112 Cossacks (3D); 068 ZIN; 070 Cookie Click; 038 Malta crusaders |
 | 2 Jan (batch 10, only if batches 1-9 closed with clean checks and loads) | Specs from P14 | One lane each: 140, 158, 139, 151, 166, 155, 157, 138, 144, 162 | L0, 18:00 merge | 140 Dracula; 158 alien invasion; 166 the Custerdome |
 | 2 Jan evening | Freeze | Everything the trailer shows is merged to master and loads with a clean log; the trailer source list goes to the trailer lane | L0 | none |
-| 3-4 Jan | Final | 3 Jan: trailer (other lane), full load test. 4 Jan: Kaiserreich combined load, Workshop text, release package | L0 | none |
+| 3 Jan | Final | Full load of everything and repairs, Kaiserreich combined load, trailer finished (other lane), Workshop text and release package | L0 | none |
+| about 4 Jan | Release | The maintainer publishes | maintainer | none |
 
 Lane briefs for each day are written the evening before in `.tmp/cr_release/lanes/<date>/`.
+
+## Trailer work
+
+The trailer of 2026 ("He Has Returned", 4:11) is the starting point: it is updated, not remade, unless the maintainer asks for more. Its end card still names 1 December 2026.
+
+| Work | Who | By |
+|---|---|---|
+| Say whether the update is enough, and when the game may run on Windows for filming | maintainer | 27 Dec |
+| Shot list against the new events, from the filming column above | trailer lane | 28 Dec, extended after each later batch |
+| Each day's lead note names what merged, loaded clean and is worth filming | L0 | every batch day |
+| New narration lines, end card with the release date, licensed music and effects for new shots | trailer lane | 31 Dec |
+| Film batches 1-8 from the merged build | trailer lane | 1 Jan |
+| Film batches 9 and 10 from the frozen build | trailer lane | 3 Jan, 12:00 |
+| Final render (about an hour), sync and mix check | trailer lane | 3 Jan, 18:00 |
+| Watch it and approve | maintainer | 3 Jan, evening |
+
+Filming needs the game on Windows with the desktop free, so it cannot run beside other desktop work and no agent starts it without the maintainer's word. Shots match the game exactly, show no exact counts and keep the effects in sync.
 
 Waiting for after release (spec-less, not in batch 10): 125, 134, 137, 141, 142, 143, 145, 146, 147, 148, 152, 153, 154, 156, 159, 160, 161 (duplicate of 090), 164, 165.
 
