@@ -6,12 +6,13 @@ Status: working plan of the release lead, set 19 December 2026 from the maintain
 
 | Tool | Version | Updated |
 |---|---|---|
-| Agentic HOI4 Modding kit (skills, 3D checks, wiki, shared tools) | kit main 64041a6; shared tools from the pinned kit after the refresh | 19 Dec (3d68119378); shared tools 20 Dec morning |
-| HOI4 Agent Tools | 4.22.3, all profiles; 4.23.0 on 20 Dec | 20 Dec morning, `.mcp.json` path |
-| hoi4-imagegen | 0.3.6; 1.0.0 on 20 Dec | 20 Dec morning: release asset checked against its published SHA-256, config change committed alone, one test picture through the art queue |
+| Agentic HOI4 Modding kit (skills, 3D checks, wiki) | release package-2026-12-19 (0c5113f) | 22 Dec |
+| HOI4 Agent Tools | 4.23.1; all profiles in `.mcp.json` | 22 Dec, `.mcp.json` and `.codex/config.toml` |
+| hoi4-imagegen | 1.0.1 | 22 Dec, release asset checked against its published SHA-256; no test picture made yet |
+| HOI4 Live Tools | 1.5.0 | 22 Dec, local checkout fast-forwarded |
 | HOI4 game (Windows and WSL) | 1.20.3 | none |
 
-The 20 Dec morning step is one "tools up to date" step by L0, before any lane makes a picture.
+One test picture goes through the art queue before any lane makes pictures.
 
 ## Arithmetic
 
