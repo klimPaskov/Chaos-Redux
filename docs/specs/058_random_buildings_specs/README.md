@@ -61,7 +61,7 @@ The specification is complete as a design package. It is not an implementation c
 ## Shared system implementation contract (release lead, 19 December 2026)
 
 Status: accepted by release lead (technical, delegated by the coordinator on 19 Dec 2026).
-Scope: the global state-level building-grant ledger that Event 58 builds on 20 Dec (`docs/plans/release_2027_01_01_plan.md:75`) and that Events 55, 64 and 66 call.
+Scope: the global state-level building-grant ledger that Event 58 builds on 24 Dec (the batch 1 row of `docs/plans/release_plan_2027_01.md`) and that Events 55, 64 and 66 call.
 This section settles technical points only.
 Design and canon points are listed at the end under "For the maintainer".
 Line citations are `path:line` against the working tree of 19 Dec 2026.
