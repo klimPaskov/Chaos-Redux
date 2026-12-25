@@ -5,7 +5,7 @@
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20the%20Mod-ff5e5b?logo=kofi&logoColor=white)](https://ko-fi.com/hoopsmccann)
 [![Event Catalog](https://img.shields.io/badge/Event%20Catalog-Spreadsheet-0f9d58?logo=googlesheets&logoColor=white)](https://docs.google.com/spreadsheets/d/1A-N5TvU9Ed_xDW4YFG75RvzTIhdA5Hc0f5YyO3qi0Ik/edit?usp=sharing)
 [![Event Guides](https://img.shields.io/badge/Event%20Guides-Docs-555555?logo=readthedocs&logoColor=white)](docs/README.md)
-[![Issues](https://img.shields.io/badge/Bugs%20%26%20Ideas-Issues-24292f?logo=github&logoColor=white)](https://github.com/hoops-mccann-dev/Chaos-Redux/issues)
+[![Issues](https://img.shields.io/badge/Bugs%20%26%20Ideas-Issues-24292f?logo=github&logoColor=white)](https://github.com/hoopsmc/Chaos-Redux/issues)
 
 Chaos Redux presents the ultimate strategic challenge, forcing you to navigate an increasingly unstable and unpredictable world that actively resists your control.
 
@@ -15,7 +15,7 @@ At the heart of the mod is the **Chaos Meter**, a dynamic system that tracks glo
 
 **The Chaos Meter**:
 
-![chaos meter 0](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/master/gfx/interface/chaos_meter/chaos_meter_0.png "Chaos Meter 1")
+![chaos meter 0](https://github.com/hoopsmc/Chaos-Redux/blob/master/gfx/interface/chaos_meter/chaos_meter_0.png "Chaos Meter 1")
 
 Take control of the world's destiny. Will you try to maintain order, or will you fan the flames and watch as the world spirals into insanity?
 
@@ -31,7 +31,7 @@ Thank you for your kindness and understanding.
 
 ## Feature request and bug report
 
-If you have ideas for our mod or you have a bug to report, do not hesitate to open an [Issue](https://github.com/hoops-mccann-dev/Chaos-Redux/issues) with the appropriate label.
+If you have ideas for our mod or you have a bug to report, do not hesitate to open an [Issue](https://github.com/hoopsmc/Chaos-Redux/issues) with the appropriate label.
 
 ## Events documentation
 

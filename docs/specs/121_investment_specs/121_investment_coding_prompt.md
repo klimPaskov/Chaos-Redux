@@ -79,7 +79,7 @@ Use shared date, population-loss, building-damage, Chaos, history, cost and achi
 
 ## Technical handoff: Event 35 call envelope
 
-The pinned contract requires all nineteen fields below as normal variables in the receiving country, rather than temporary-only caller values. Every suffix uses the prefix `great_depression_call_`. The current `great_depression_api.contract_version` is 1. Reconcile the installed owner contract before implementation. These are existing envelope fields, not proof that an Investment caller already exists. [Contract source](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_triggers/035_great_depression_decision_triggers.txt) and [version constant](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/script_constants/035_great_depression_constants.txt).
+The pinned contract requires all nineteen fields below as normal variables in the receiving country, rather than temporary-only caller values. Every suffix uses the prefix `great_depression_call_`. The current `great_depression_api.contract_version` is 1. Reconcile the installed owner contract before implementation. These are existing envelope fields, not proof that an Investment caller already exists. [Contract source](https://github.com/hoopsmc/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_triggers/035_great_depression_decision_triggers.txt) and [version constant](https://github.com/hoopsmc/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/script_constants/035_great_depression_constants.txt).
 
 | Input family | Required suffixes |
 |---|---|

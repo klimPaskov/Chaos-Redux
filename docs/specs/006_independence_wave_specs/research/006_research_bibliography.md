@@ -52,7 +52,7 @@ The full machine-readable register is `research/006_source_register.csv`. It cov
 
 - Creator or institution: Chaos Redux repository
 - Date or period: commit 8044d232376fef3a1a3ca1ea3e0d487523924cc6
-- Source: https://github.com/hoops-mccann-dev/Chaos-Redux/blob/master/common/country_tags/chaosx_countries.txt
+- Source: https://github.com/hoopsmc/Chaos-Redux/blob/master/common/country_tags/chaosx_countries.txt
 - Design use: Current mod tag collision audit
 - Confidence: high
 - Rights or caution: Repository source
@@ -61,7 +61,7 @@ The full machine-readable register is `research/006_source_register.csv`. It cov
 
 - Creator or institution: Chaos Redux repository
 - Date or period: commit 8044d232376fef3a1a3ca1ea3e0d487523924cc6
-- Source: https://github.com/hoops-mccann-dev/Chaos-Redux/blob/master/docs/events/005_soviet_collapse/overview.md
+- Source: https://github.com/hoopsmc/Chaos-Redux/blob/master/docs/events/005_soviet_collapse/overview.md
 - Design use: Event 5 overlap and origin separation
 - Confidence: high
 - Rights or caution: Repository source

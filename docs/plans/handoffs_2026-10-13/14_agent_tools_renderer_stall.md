@@ -1,6 +1,6 @@
 # Handoff 14: HOI4 Agent Tools renderer stalls on the Chaos Redux workspace
 
-This handoff works in a DIFFERENT repo: `C:/Users/klimp/Documents/Projects/hoi4-agent-tools` (github.com/hoops-mccann-dev/hoi4-agent-tools). Read that repo's `AGENTS.md` first. Of `00_common_rules.md`, only these apply: work autonomously, no AI attribution, never force-push `main`. It can run at the same time as all the others.
+This handoff works in a DIFFERENT repo: `C:/Users/klimp/Documents/Projects/hoi4-agent-tools` (github.com/hoopsmc/hoi4-agent-tools). Read that repo's `AGENTS.md` first. Of `00_common_rules.md`, only these apply: work autonomously, no AI attribution, never force-push `main`. It can run at the same time as all the others.
 
 ## Why
 

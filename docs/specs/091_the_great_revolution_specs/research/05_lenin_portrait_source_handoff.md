@@ -26,7 +26,7 @@ The preferred existing-Lenin route preserves one authoritative body and characte
 
 ## Grounded portrait production
 
-Follow the current [portrait production reference](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/.agents/skills/chaos-redux-event-assets/references/portrait-production.md), with the implementation checkout's current owning workflow authoritative at production time.
+Follow the current [portrait production reference](https://github.com/hoopsmc/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/.agents/skills/chaos-redux-event-assets/references/portrait-production.md), with the implementation checkout's current owning workflow authoritative at production time.
 
 The future durable source package belongs under `docs/assets/portraits/091_the_great_revolution/leader_vladimir_lenin/`. Preserve an unchanged original, a lossless source crop, crop-coordinate JSON, a native-size preview, and a co-located provenance text record. Proposed filenames are `leader_vladimir_lenin_original.jpg`, `leader_vladimir_lenin_source_crop.png`, `leader_vladimir_lenin_source_crop.json`, `leader_vladimir_lenin_156x210.png`, and `leader_vladimir_lenin.txt`. Use the actual original extension when its bytes differ.
 

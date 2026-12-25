@@ -16,7 +16,7 @@ Path: `events/073_mongols_rise.txt`.
 Blob SHA reported: `57346d4f4a87561c8e9f1faa755a04fedd34825d`.
 Read status: full text.
 
-Source URL: `https://github.com/hoops-mccann-dev/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/events/073_mongols_rise.txt`
+Source URL: `https://github.com/hoopsmc/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/events/073_mongols_rise.txt`
 
 Findings are recorded in the event-engine handoff. The current implementation provides namespace and legacy behavior evidence. It does not validate the expanded design.
 
@@ -27,7 +27,7 @@ Blob SHA reported: `d285be8198639cbb2d3b8f24bdc4b78f4f8becce`.
 Snapshot's stated capture date: 19 September 2026.
 Read status: full text across the initial response and a follow-up range covering the truncated remainder.
 
-Source URL: `https://github.com/hoops-mccann-dev/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/paradox_wiki/Unit%20modding%20-%20Hearts%20of%20Iron%204%20Wiki.md`
+Source URL: `https://github.com/hoopsmc/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/paradox_wiki/Unit%20modding%20-%20Hearts%20of%20Iron%204%20Wiki.md`
 
 The snapshot describes custom subunits, cavalry categorization, groups, equipment requirements, terrain modifiers, separate offensive and defensive statistics, entity selection, and icon consumers. It supports the direction of a custom mounted category. It does not verify the exact current installed vanilla values or a universal country-specific division-designer prohibition.
 

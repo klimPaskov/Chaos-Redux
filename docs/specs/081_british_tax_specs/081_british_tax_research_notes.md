@@ -12,11 +12,11 @@ Pinned repository sources support project integration. Documentation excerpts id
 
 **P02: existing Event 81 event script.** `events/081_england_tax.txt`, repository `hoops-mccann-dev/Chaos-Redux`, commit `879b3007d3b6bf75c726c11635473fccda45c569`. Full file inspected through the connected GitHub read. The old root sends a British event, excludes allies and enemies from its demand loop, applies a one-year tax idea on acceptance, gives immediate Political Power and stability-related outcomes, and gives Britain an optional annexation-goal response to refusal. This is the superseded implementation baseline, not the requested new design.
 
-Source: `https://github.com/hoops-mccann-dev/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/events/081_england_tax.txt`
+Source: `https://github.com/hoopsmc/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/events/081_england_tax.txt`
 
 **P03: existing Event 81 idea.** `common/ideas/081_england_tax_ideas.txt` at the same commit. Full file inspected. It includes `consumer_goods_factor`, `extra_trade_to_target_factor`, `trade_cost_for_target_factor`, `cic_to_target_factor`, and `mic_to_target_factor` in the legacy setup. Their presence proves the existing implementation uses these names. It does not establish that the signs, scope, consumer-goods units, or independent-country transfers are correct for the redesigned system.
 
-Source: `https://github.com/hoops-mccann-dev/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/common/ideas/081_england_tax_ideas.txt`
+Source: `https://github.com/hoopsmc/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/common/ideas/081_england_tax_ideas.txt`
 
 **P04: offline HOI4 modifier documentation.** Targeted excerpts from `paradox_wiki/modifiers.md` at the same commit were inspected through repository search. The documented targeted civilian and military modifiers allocate portions of industry to the target. The documented trade-cost modifier describes the target's cost of purchasing the modifier owner's resources. Therefore seller and buyer direction must be checked separately. The whole offline wiki document was not read in this session.
 

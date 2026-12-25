@@ -24,7 +24,7 @@ Repository revision: `5212636eef9f9607691ddc1348bddade1bafe0dd`.
 
 Blob SHA: `19163ed24cf7038455849a2ae6db3fc5db282f11`.
 
-Source: `https://github.com/hoops-mccann-dev/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/events/093_portugal_galicia.txt`.
+Source: `https://github.com/hoopsmc/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/events/093_portugal_galicia.txt`.
 
 Fully fetched and read. The root is `chaosx.nr93.1`. The old event immediately gives Portugal a core on state 171, then asks the owner to accept or refuse. Its refusal branch can make Portugal declare a take-core-state war from the owner's response. The new design preserves the root identity while replacing those behaviors. State 171 is legacy evidence, not an approved universal map resolver.
 
@@ -34,7 +34,7 @@ Path: `localisation/english/093_portugal_galicia_l_english.yml`.
 
 Blob SHA: `955ccd2715eacfd00f5fd4c91b20605b525d5a46` at the same revision.
 
-Source: `https://github.com/hoops-mccann-dev/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/localisation/english/093_portugal_galicia_l_english.yml`.
+Source: `https://github.com/hoopsmc/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/localisation/english/093_portugal_galicia_l_english.yml`.
 
 Fully fetched and read. The main report descriptions are empty. The news wording and country-scope chain need replacement or review for the actual outcome. This is evidence of unfinished old content, not permission to copy its exact final strings into the new design.
 
@@ -44,7 +44,7 @@ Path: `events/086_world_claims.txt`.
 
 Blob SHA: `3756bb7b2f33a10c5f8afba2d567fb4e9345f68d` at the same revision.
 
-Source: `https://github.com/hoops-mccann-dev/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/events/086_world_claims.txt`.
+Source: `https://github.com/hoopsmc/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/events/086_world_claims.txt`.
 
 Fully fetched and read. The current inspected script selects Germany and grants claims on every state. It does not implement the newer neighboring-claims design discussed in the project. Event 093's compatibility must preserve source ownership without assuming that later rework is already present.
 
@@ -54,7 +54,7 @@ Path: `docs/systems/universal_cost_modifier.md`.
 
 Blob SHA: `f053e8d76ef5d7232fd622a18b7ae7d9faa77e83` at the same revision.
 
-Source: `https://github.com/hoops-mccann-dev/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/docs/systems/universal_cost_modifier.md`.
+Source: `https://github.com/hoopsmc/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/docs/systems/universal_cost_modifier.md`.
 
 Fully fetched and read. The contract separates current quotes, affordability, actual debits, receipts, refunds, and settlement. It explicitly does not establish universal coverage or live consumer proof. This specification therefore requires real owner adapters and actual-paid refunds, especially for multi-resource actions.
 

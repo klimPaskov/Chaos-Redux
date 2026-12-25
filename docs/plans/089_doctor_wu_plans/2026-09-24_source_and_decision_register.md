@@ -25,10 +25,10 @@ The files in the specification folder are proposed expansions of that brief. The
 
 Repository references:
 
-- R01: [Documentation index](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/master/docs/README.md), observed blob `de8a8bdb53a2b8d432a1ded905236f6cb1c2fc19`.
-- R02: [Existing Event 089](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/33b6946dd923b9fc90fbf29bc5798dce3c76a76f/events/089_tech_sharing_group.txt), blob `189ce6b6222f85e485a0e5193999ef6563f33137`.
-- R03: [Shared clone contract](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/33b6946dd923b9fc90fbf29bc5798dce3c76a76f/docs/systems/3d_model_pipeline/clone_equipment_and_infantry.md), blob `c00a6978287d7436e97acaecc6afaa304dcb1df9`.
-- R04: [Kruger overview, bounded excerpt](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/33b6946dd923b9fc90fbf29bc5798dce3c76a76f/docs/events/016_brilliant_scientist/overview.md#L1-L45), blob `b8f703b99737928b865b64367c8e30c493a0472b`.
+- R01: [Documentation index](https://github.com/hoopsmc/Chaos-Redux/blob/master/docs/README.md), observed blob `de8a8bdb53a2b8d432a1ded905236f6cb1c2fc19`.
+- R02: [Existing Event 089](https://github.com/hoopsmc/Chaos-Redux/blob/33b6946dd923b9fc90fbf29bc5798dce3c76a76f/events/089_tech_sharing_group.txt), blob `189ce6b6222f85e485a0e5193999ef6563f33137`.
+- R03: [Shared clone contract](https://github.com/hoopsmc/Chaos-Redux/blob/33b6946dd923b9fc90fbf29bc5798dce3c76a76f/docs/systems/3d_model_pipeline/clone_equipment_and_infantry.md), blob `c00a6978287d7436e97acaecc6afaa304dcb1df9`.
+- R04: [Kruger overview, bounded excerpt](https://github.com/hoopsmc/Chaos-Redux/blob/33b6946dd923b9fc90fbf29bc5798dce3c76a76f/docs/events/016_brilliant_scientist/overview.md#L1-L45), blob `b8f703b99737928b865b64367c8e30c493a0472b`.
 
 The pinned commit is the repository revision returned by the search results and used for the named follow-up reads. This record does not claim that a full checkout was reviewed or that the pin was independently verified as the current repository head. R01 was read on the default branch and has its own observed blob hash.
 

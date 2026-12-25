@@ -57,8 +57,8 @@ The archived author reports reading the supplied skills and role definitions for
 
 ## 4. Pinned repository inspection
 
-Repository: [hoops-mccann-dev/Chaos-Redux](https://github.com/hoops-mccann-dev/Chaos-Redux).
-Historical source pinned by the earlier research pass: [commit a3ef485c5da7e2337122eca04ac65c175050f251](https://github.com/hoops-mccann-dev/Chaos-Redux/commit/a3ef485c5da7e2337122eca04ac65c175050f251), dated 6 October 2026 at 15:21:52 UTC.
+Repository: [hoops-mccann-dev/Chaos-Redux](https://github.com/hoopsmc/Chaos-Redux).
+Historical source pinned by the earlier research pass: [commit a3ef485c5da7e2337122eca04ac65c175050f251](https://github.com/hoopsmc/Chaos-Redux/commit/a3ef485c5da7e2337122eca04ac65c175050f251), dated 6 October 2026 at 15:21:52 UTC.
 The commit description concerns folding the Event 097 architecture and improvement-loop work into its specs.
 Tree identity is `54b99057a99a548f148472bae900e31780475455`.
 The import mapping records repository HEAD `7db4f2fc6a0f5c413d7bf288d9e9c905f0bae389` and archive SHA-256 `023596ea9877eb7fe5dd1e2f0e995376ec2f2c4eda34e5b9bb0a231479977dc7`. Those are import provenance, not claims about the current working tree. The parent owns current root and shared-registry scans.

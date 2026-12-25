@@ -281,19 +281,19 @@ Promote actual runtime behavior, owner contracts, resolved IDs, accepted asset b
 
 These links preserve the imported author's inspected baseline at the source cutoff, not the version a future implementation must blindly restore. The referenced review companion was not supplied. Current source evidence and import hashes belong to the [dated import evidence record](../../plans/102_serial_killer_plans/102_import_evidence_2026-10-10.json).
 
-[registration]: https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/chaosx_logic_effects.txt#L228-L360
-[settings]: https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_triggers/chaosx_settings_triggers.txt#L1-L115
-[population]: https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/chaosx_dynamic_effects.txt#L628-L716
-[system-log]: https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/chaosx_events_log_effects.md
-[014-actors]: https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_triggers/014_cannibalism_triggers.txt#L2668-L2767
-[014-reveal]: https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/docs/events/014_cannibalism/overview.md#L44-L80
-[014-consumption]: https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/014_cannibalism_effects.txt#L3981-L4127
-[014-current-merge]: https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/docs/events/014_cannibalism/overview.md#L116-L138
-[039-runtime]: https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_triggers/039_murder_mystery_runtime_triggers.txt#L1-L25
-[039-cells]: https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/039_murder_mystery_runtime_effects.txt#L958-L1032
-[039-evidence]: https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/039_murder_mystery_runtime_effects.txt#L328-L339
-[death-identity]: https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_triggers/010_death_triggers.txt#L12-L41
-[death-evidence]: https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/010_death_effects.txt#L79-L145
-[death-consumption]: https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/010_death_effects.txt#L927-L980
-[wendigo-identity]: https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_triggers/014_cannibalism_triggers.txt#L5486-L5514
-[wendigo-anchor]: https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_triggers/014_cannibalism_triggers.txt#L5553-L5575
+[registration]: https://github.com/hoopsmc/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/chaosx_logic_effects.txt#L228-L360
+[settings]: https://github.com/hoopsmc/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_triggers/chaosx_settings_triggers.txt#L1-L115
+[population]: https://github.com/hoopsmc/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/chaosx_dynamic_effects.txt#L628-L716
+[system-log]: https://github.com/hoopsmc/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/chaosx_events_log_effects.md
+[014-actors]: https://github.com/hoopsmc/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_triggers/014_cannibalism_triggers.txt#L2668-L2767
+[014-reveal]: https://github.com/hoopsmc/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/docs/events/014_cannibalism/overview.md#L44-L80
+[014-consumption]: https://github.com/hoopsmc/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/014_cannibalism_effects.txt#L3981-L4127
+[014-current-merge]: https://github.com/hoopsmc/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/docs/events/014_cannibalism/overview.md#L116-L138
+[039-runtime]: https://github.com/hoopsmc/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_triggers/039_murder_mystery_runtime_triggers.txt#L1-L25
+[039-cells]: https://github.com/hoopsmc/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/039_murder_mystery_runtime_effects.txt#L958-L1032
+[039-evidence]: https://github.com/hoopsmc/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/039_murder_mystery_runtime_effects.txt#L328-L339
+[death-identity]: https://github.com/hoopsmc/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_triggers/010_death_triggers.txt#L12-L41
+[death-evidence]: https://github.com/hoopsmc/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/010_death_effects.txt#L79-L145
+[death-consumption]: https://github.com/hoopsmc/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/010_death_effects.txt#L927-L980
+[wendigo-identity]: https://github.com/hoopsmc/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_triggers/014_cannibalism_triggers.txt#L5486-L5514
+[wendigo-anchor]: https://github.com/hoopsmc/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_triggers/014_cannibalism_triggers.txt#L5553-L5575

@@ -104,13 +104,13 @@ No forum recollection or unrelated search result was used to declare an engine c
 
 events/078_border_war.txt
 
-`https://github.com/hoops-mccann-dev/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/events/078_border_war.txt`
+`https://github.com/hoopsmc/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/events/078_border_war.txt`
 
 .agents/skills/chaos-redux-mtth/SKILL.md
 
-`https://github.com/hoops-mccann-dev/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/.agents/skills/chaos-redux-mtth/SKILL.md`
+`https://github.com/hoopsmc/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/.agents/skills/chaos-redux-mtth/SKILL.md`
 
 paradox_wiki/effects.md
 
-`https://github.com/hoops-mccann-dev/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/paradox_wiki/Effects%20-%20Hearts%20of%20Iron%204%20Wiki.md`
+`https://github.com/hoopsmc/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/paradox_wiki/Effects%20-%20Hearts%20of%20Iron%204%20Wiki.md`
 

@@ -61,6 +61,6 @@ The user's current Event 086 brief overrides the supplied row's old Germany/Sovi
 ## Useful source paths
 
 Repository evidence can be reopened under:
-`https://github.com/hoops-mccann-dev/Chaos-Redux/tree/33b6946dd923b9fc90fbf29bc5798dce3c76a76f`.
+`https://github.com/hoopsmc/Chaos-Redux/tree/33b6946dd923b9fc90fbf29bc5798dce3c76a76f`.
 
 The specific path and blob identifiers in `source_manifest.json` allow precise recovery without assuming the current default branch still matches the reviewed snapshot. The uploaded archive hashes identify the actual supplied review basis.

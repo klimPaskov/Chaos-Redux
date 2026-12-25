@@ -89,7 +89,7 @@ The report acknowledgement adds war support.
 These are facts about the inspected old implementation, not the new specification.
 The rework must replace ownership transfer with proven wartime-control behavior and make material effects independent of report acknowledgement.
 
-Source: https://github.com/hoops-mccann-dev/Chaos-Redux/blob/master/events/074_japan_california.txt
+Source: https://github.com/hoopsmc/Chaos-Redux/blob/master/events/074_japan_california.txt
 
 ### R02. Portal Raider API documentation
 
@@ -102,7 +102,7 @@ The document warns that the known `teleport_armies` effect operates over a state
 This is a repository design precedent and a warning against broad movement effects.
 It does not prove that a defended multi-province Event 074 landing is already safe.
 
-Source: https://github.com/hoops-mccann-dev/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/docs/events/016_brilliant_scientist/systems/portal_raider_api.md
+Source: https://github.com/hoopsmc/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/docs/events/016_brilliant_scientist/systems/portal_raider_api.md
 
 ### R03. MTTH skill
 
@@ -113,7 +113,7 @@ Read in full at the search-referenced commit.
 This skill defines MTTH-backed values and requires the probability auditor's inspection, scenario evaluation, sweep, simulation and comparison workflow.
 Its referenced `common/mtth/chaosx_mtth_variables.txt` was not read in full in this session.
 
-Source: https://github.com/hoops-mccann-dev/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/.claude/skills/chaos-redux-mtth/SKILL.md
+Source: https://github.com/hoopsmc/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/.claude/skills/chaos-redux-mtth/SKILL.md
 
 ## Partial repository inspection
 

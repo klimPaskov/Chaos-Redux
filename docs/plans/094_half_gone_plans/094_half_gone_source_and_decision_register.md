@@ -23,7 +23,7 @@ All new sampling weights, rounding choices, recovery costs, achievement conditio
 | Abundance Parts 1, 2, 4, 7 | Full selected files, pinned commit | Semantic owner providers, read-only enumeration, current-value waves, owner-controlled outcomes and receipts |
 | Kruger overview | Full file, repaired bounded reads | Single fixed identity, multiple roles, institutional independence, bounded temporal actions, actual-equipment biological amendment, unresolved validation |
 
-Repository evidence pin: `https://github.com/hoops-mccann-dev/Chaos-Redux/tree/5212636eef9f9607691ddc1348bddade1bafe0dd`.
+Repository evidence pin: `https://github.com/hoopsmc/Chaos-Redux/tree/5212636eef9f9607691ddc1348bddade1bafe0dd`.
 
 Observed blob identities are recorded in `094_half_gone_repository_evidence.json`. No source snippet is presented as installed-engine proof.
 

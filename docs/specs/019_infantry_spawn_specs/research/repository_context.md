@@ -14,7 +14,7 @@ July 10, 2026.
 
 The current public repository file is:
 
-- [events/019_infrantry_spawn.txt](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/master/events/019_infrantry_spawn.txt)
+- [events/019_infrantry_spawn.txt](https://github.com/hoopsmc/Chaos-Redux/blob/master/events/019_infrantry_spawn.txt)
 
 The filename currently uses `infrantry` rather than `infantry`. The existing script is a small hidden global event followed by one report event. It creates one fixed template containing eight infantry battalions, loops through countries and fully controlled non-impassable states, and creates one unit in each valid state. It does not contain the decision, evolution, claimant, AI, derivative-country, or documentation layers planned in this package.
 
@@ -24,7 +24,7 @@ The stable event ID and namespace should be preserved. A filename correction or 
 
 The public `docs/events/` tree did not show a canonical Event 19 document during inspection:
 
-- [docs/events](https://github.com/hoops-mccann-dev/Chaos-Redux/tree/master/docs/events)
+- [docs/events](https://github.com/hoopsmc/Chaos-Redux/tree/master/docs/events)
 
 Implementation should create `docs/events/019_infantry_spawn/overview.md` and keep it aligned with final behavior.
 
@@ -32,7 +32,7 @@ Implementation should create `docs/events/019_infantry_spawn/overview.md` and ke
 
 The public shared trigger file includes central classification for special Chaos countries and actually nonhuman countries:
 
-- [common/scripted_triggers/chaosx_dynamic_triggers.txt](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/master/common/scripted_triggers/chaosx_dynamic_triggers.txt)
+- [common/scripted_triggers/chaosx_dynamic_triggers.txt](https://github.com/hoopsmc/Chaos-Redux/blob/master/common/scripted_triggers/chaosx_dynamic_triggers.txt)
 
 Event 19 derivative countries should use those shared classifications rather than create duplicate event-local classifiers.
 
@@ -40,7 +40,7 @@ Event 19 derivative countries should use those shared classifications rather tha
 
 The public zombie trigger package uses parent identity and dynamic-country logic that must be audited before derivative zombie states are implemented:
 
-- [common/scripted_triggers/002_zombie_outbreak_triggers.txt](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/master/common/scripted_triggers/002_zombie_outbreak_triggers.txt)
+- [common/scripted_triggers/002_zombie_outbreak_triggers.txt](https://github.com/hoopsmc/Chaos-Redux/blob/master/common/scripted_triggers/002_zombie_outbreak_triggers.txt)
 
 Public inspection showed parent zombie identification patterns that include the parent tag, original-tag checks, and zombie outbreak flags. Event 19 derivative countries therefore need distinct origin handling and explicit exclusion from parent counts, leagues, progression, and super-events.
 
@@ -48,7 +48,7 @@ Public inspection showed parent zombie identification patterns that include the 
 
 The public Death trigger package contains extensive actor, wasteland, state-consumption, and progression logic:
 
-- [common/scripted_triggers/010_death_triggers.txt](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/master/common/scripted_triggers/010_death_triggers.txt)
+- [common/scripted_triggers/010_death_triggers.txt](https://github.com/hoopsmc/Chaos-Redux/blob/master/common/scripted_triggers/010_death_triggers.txt)
 
 Event 19 ghost derivatives must not use the Death tag, original-tag identity, or parent country flag. Their slow population and wasteland effects need separate Event 19 origin checks and must not enter parent consumed-state or soul-style counts.
 

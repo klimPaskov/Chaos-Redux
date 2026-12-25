@@ -28,7 +28,7 @@ The public repository was inspected at commit `879b3007d3b6bf75c726c11635473fccd
 | Offline `paradox_wiki/event_modding.md` | Fetched, but response content truncated and not fully recovered | A limited inspected reference only. It does not justify claiming the entire required wiki set was read |
 | Repository metadata | Read | Repository and inspected revision identity, not a full implementation audit |
 
-Exact source locations use the pinned repository revision, for example `https://github.com/hoops-mccann-dev/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/events/084_pp.txt`. The source manifest covers the supplied archive only, not a fictitious local checkout of the whole repository.
+Exact source locations use the pinned repository revision, for example `https://github.com/hoopsmc/Chaos-Redux/blob/879b3007d3b6bf75c726c11635473fccda45c569/events/084_pp.txt`. The source manifest covers the supplied archive only, not a fictitious local checkout of the whole repository.
 
 ## Referenced material not fully read or unavailable
 

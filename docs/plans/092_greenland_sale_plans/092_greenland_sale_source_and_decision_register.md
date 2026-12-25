@@ -38,7 +38,7 @@ The exact source URLs follow the pinned repository pattern below, substituting t
 They are references to retrieve, not a claim that a complete local repository was delivered.
 
 ```text
-https://github.com/hoops-mccann-dev/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/<recorded-path>
+https://github.com/hoopsmc/Chaos-Redux/blob/5212636eef9f9607691ddc1348bddade1bafe0dd/<recorded-path>
 ```
 
 ## Choices made within the expansion request

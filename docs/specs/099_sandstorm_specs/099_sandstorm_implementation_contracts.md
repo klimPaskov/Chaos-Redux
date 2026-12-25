@@ -278,13 +278,13 @@ M2 requires a complete six-hour qualifying exposed interval, useful throughput a
 
 ## Shared owner links and accounting
 
-Use the [migration owner](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/docs/systems/migration_system.md) for evacuation, cohorts, route risk, destination safety, reception and exact transfer.
-Use the [protection owner](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/cbrn_scripted_effects.md) for real issue and owner acceptance of the proposed neutral dust adapter.
+Use the [migration owner](https://github.com/hoopsmc/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/docs/systems/migration_system.md) for evacuation, cohorts, route risk, destination safety, reception and exact transfer.
+Use the [protection owner](https://github.com/hoopsmc/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/cbrn_scripted_effects.md) for real issue and owner acceptance of the proposed neutral dust adapter.
 Repair links select actual native construction or railway work and remain blocked until the chosen interface and allocation consumer are inspected.
-The [cost owner](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/docs/systems/universal_cost_modifier.md) owns quote composition, actual-paid refunds and settlement.
+The [cost owner](https://github.com/hoopsmc/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/docs/systems/universal_cost_modifier.md) owns quote composition, actual-paid refunds and settlement.
 Famine receives proven access or pressure through its own accepted adapters without an event-owned stage meter.
 
-The [Air owner](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/docs/systems/air_cleanliness/natural_sources.md) requires a narrow accepted extension before 099 can submit dust pressure.
+The [Air owner](https://github.com/hoopsmc/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/docs/systems/air_cleanliness/natural_sources.md) requires a narrow accepted extension before 099 can submit dust pressure.
 The season admission allowance is at most two basis points of additional monthly reservoir pressure, subject to actual accepted room under the shared four-basis-point cap.
 Store only actual admitted pressure in the 099 allowance receipt and deduplicate cadence independently of movement updates.
 Do not impersonate an Event 013 sequence or create a new visible source category.

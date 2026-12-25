@@ -204,7 +204,7 @@ Existing weaponized zombie packages already contain family-specific night bonuse
 Record the baseline before applying any Sun delta.
 Eligibility needs actual survivors, current family ownership and the correct holder.
 Definitions, old flags, available templates and catalog rows cannot supply that proof.
-[Creature sources](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/docs/systems/cbrn_warfare/chaos_unit_family_registry.md), lines 67 to 86 and 114 to 150, establish the owner distinction.
+[Creature sources](https://github.com/hoopsmc/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/docs/systems/cbrn_warfare/chaos_unit_family_registry.md), lines 67 to 86 and 114 to 150, establish the owner distinction.
 
 Test a pure nocturnal country, a human country hosting a derivative lot, a country with an extinct family and a saved episode after capture.
 Human units keep their own modifiers.
@@ -216,7 +216,7 @@ Famine pressure, direct cold mortality and migration are separate receipts.
 The current famine gateway validates positive owner facts and consumes its request inputs.
 It does not provide an Event 124 episode replay guard.
 The Sun caller must prevent repeated pressure for one cause before delegation.
-See the [current gateway](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/famine_core_effects.txt), lines 695 to 721 and 783.
+See the [current gateway](https://github.com/hoopsmc/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/famine_core_effects.txt), lines 695 to 721 and 783.
 
 Test simultaneous callbacks, expiry during pause, capture during transit, Return during payment and stale reports answered after a new holder exists.
 Verify conserved stocks, exact population transfers, once-only deaths and complete removal of temporary effects.

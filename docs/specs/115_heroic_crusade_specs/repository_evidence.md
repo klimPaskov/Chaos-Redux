@@ -439,13 +439,13 @@ It supports source-grounded planning corrections and exact missing-owner require
 
 ## Primary pinned entry points
 
-- [Pinned repository snapshot](https://github.com/hoops-mccann-dev/Chaos-Redux/tree/a3ef485c5da7e2337122eca04ac65c175050f251)
-- [Exact-loss definition](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/chaosx_dynamic_effects.txt#L628-L716)
-- [Observed Camp death wrapper](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/camp_administration_effects.txt#L202-L249)
-- [Shared physical civilian transaction](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/civilian_transfer_effects.txt)
-- [Ordinary Chaos acceptance and mutation](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/chaos_meter_effects.txt#L4514-L4602)
-- [Ordinary producer](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/on_actions/chaosx_on_actions_system.txt#L170-L193)
-- [Queued dispatch](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/chaosx_event_cluster_effects.txt#L3407-L3610)
-- [World-end constants and legacy Fallout exclusion](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/script_constants/world_end_scenario_registry_constants.txt#L4-L34)
-- [Actual country reservation ledger](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/docs/specs/006_independence_wave_specs/matrices/006_candidate_country_registry.csv)
-- [Holy Realm ritual dependency](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_triggers/003_holy_realm_triggers.txt#L838-L864)
+- [Pinned repository snapshot](https://github.com/hoopsmc/Chaos-Redux/tree/a3ef485c5da7e2337122eca04ac65c175050f251)
+- [Exact-loss definition](https://github.com/hoopsmc/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/chaosx_dynamic_effects.txt#L628-L716)
+- [Observed Camp death wrapper](https://github.com/hoopsmc/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/camp_administration_effects.txt#L202-L249)
+- [Shared physical civilian transaction](https://github.com/hoopsmc/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/civilian_transfer_effects.txt)
+- [Ordinary Chaos acceptance and mutation](https://github.com/hoopsmc/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/chaos_meter_effects.txt#L4514-L4602)
+- [Ordinary producer](https://github.com/hoopsmc/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/on_actions/chaosx_on_actions_system.txt#L170-L193)
+- [Queued dispatch](https://github.com/hoopsmc/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_effects/chaosx_event_cluster_effects.txt#L3407-L3610)
+- [World-end constants and legacy Fallout exclusion](https://github.com/hoopsmc/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/script_constants/world_end_scenario_registry_constants.txt#L4-L34)
+- [Actual country reservation ledger](https://github.com/hoopsmc/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/docs/specs/006_independence_wave_specs/matrices/006_candidate_country_registry.csv)
+- [Holy Realm ritual dependency](https://github.com/hoopsmc/Chaos-Redux/blob/a3ef485c5da7e2337122eca04ac65c175050f251/common/scripted_triggers/003_holy_realm_triggers.txt#L838-L864)

@@ -81,21 +81,21 @@ The first GitHub tree connector attempts failed twice with a transport error. A 
 
 | Complete repository file | Reader | Bytes |
 |---|---|---:|
-| [common/scripted_effects/002_zombie_outbreak_effects.txt](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/002_zombie_outbreak_effects.txt) | systems_design | 82,850 |
-| [common/on_actions/002_zombie_outbreak_on_actions.txt](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/on_actions/002_zombie_outbreak_on_actions.txt) | systems_design | 11,368 |
-| [common/scripted_triggers/002_zombie_outbreak_triggers.txt](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_triggers/002_zombie_outbreak_triggers.txt) | systems_design | 31,680 |
-| [common/script_constants/002_zombie_constants.txt](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/script_constants/002_zombie_constants.txt) | systems_design | 11,112 |
-| [common/script_constants/world_end_scenario_registry_constants.txt](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/script_constants/world_end_scenario_registry_constants.txt) | systems_design | 2,657 |
-| [common/scripted_triggers/chaosx_world_end_scenario_triggers.txt](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_triggers/chaosx_world_end_scenario_triggers.txt) | systems_design | 3,360 |
-| [common/script_constants/chaosx_country_registry_constants.txt](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/script_constants/chaosx_country_registry_constants.txt) | country_design | 3,200 |
-| [common/script_constants/chaos_unit_family_registry_constants.txt](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/script_constants/chaos_unit_family_registry_constants.txt) | country_design | 1,638 |
-| [common/scripted_effects/chaos_unit_family_registry_effects.txt](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/chaos_unit_family_registry_effects.txt) | country_design | 11,190 |
-| [common/scripted_triggers/chaos_unit_family_registry_triggers.txt](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_triggers/chaos_unit_family_registry_triggers.txt) | country_design | 10,868 |
-| [common/scripted_effects/chaosx_dynamic_effects.txt](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/chaosx_dynamic_effects.txt) | root | 81,161 |
-| [common/scripted_triggers/chaosx_dynamic_triggers.txt](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_triggers/chaosx_dynamic_triggers.txt) | root | 3,738 |
-| [common/scripted_effects/zombie_special_project_effects.txt](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/zombie_special_project_effects.txt) | systems_design | 145,528 |
-| [common/scorers/country/002_zombie_outbreak_scorers.txt](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scorers/country/002_zombie_outbreak_scorers.txt) | systems_design | 1,367 |
-| [docs/testing/chaosx_test_country.md](https://github.com/hoops-mccann-dev/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/docs/testing/chaosx_test_country.md) | country_design | 64,108 |
+| [common/scripted_effects/002_zombie_outbreak_effects.txt](https://github.com/hoopsmc/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/002_zombie_outbreak_effects.txt) | systems_design | 82,850 |
+| [common/on_actions/002_zombie_outbreak_on_actions.txt](https://github.com/hoopsmc/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/on_actions/002_zombie_outbreak_on_actions.txt) | systems_design | 11,368 |
+| [common/scripted_triggers/002_zombie_outbreak_triggers.txt](https://github.com/hoopsmc/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_triggers/002_zombie_outbreak_triggers.txt) | systems_design | 31,680 |
+| [common/script_constants/002_zombie_constants.txt](https://github.com/hoopsmc/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/script_constants/002_zombie_constants.txt) | systems_design | 11,112 |
+| [common/script_constants/world_end_scenario_registry_constants.txt](https://github.com/hoopsmc/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/script_constants/world_end_scenario_registry_constants.txt) | systems_design | 2,657 |
+| [common/scripted_triggers/chaosx_world_end_scenario_triggers.txt](https://github.com/hoopsmc/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_triggers/chaosx_world_end_scenario_triggers.txt) | systems_design | 3,360 |
+| [common/script_constants/chaosx_country_registry_constants.txt](https://github.com/hoopsmc/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/script_constants/chaosx_country_registry_constants.txt) | country_design | 3,200 |
+| [common/script_constants/chaos_unit_family_registry_constants.txt](https://github.com/hoopsmc/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/script_constants/chaos_unit_family_registry_constants.txt) | country_design | 1,638 |
+| [common/scripted_effects/chaos_unit_family_registry_effects.txt](https://github.com/hoopsmc/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/chaos_unit_family_registry_effects.txt) | country_design | 11,190 |
+| [common/scripted_triggers/chaos_unit_family_registry_triggers.txt](https://github.com/hoopsmc/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_triggers/chaos_unit_family_registry_triggers.txt) | country_design | 10,868 |
+| [common/scripted_effects/chaosx_dynamic_effects.txt](https://github.com/hoopsmc/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/chaosx_dynamic_effects.txt) | root | 81,161 |
+| [common/scripted_triggers/chaosx_dynamic_triggers.txt](https://github.com/hoopsmc/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_triggers/chaosx_dynamic_triggers.txt) | root | 3,738 |
+| [common/scripted_effects/zombie_special_project_effects.txt](https://github.com/hoopsmc/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scripted_effects/zombie_special_project_effects.txt) | systems_design | 145,528 |
+| [common/scorers/country/002_zombie_outbreak_scorers.txt](https://github.com/hoopsmc/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/common/scorers/country/002_zombie_outbreak_scorers.txt) | systems_design | 1,367 |
+| [docs/testing/chaosx_test_country.md](https://github.com/hoopsmc/Chaos-Redux/blob/41bc4e5045a7b5c131be69dda2f08079d478634c/docs/testing/chaosx_test_country.md) | country_design | 64,108 |
 
 ### Findings grounded in those actual files
 
